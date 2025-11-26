@@ -1,0 +1,32 @@
+﻿l_french:
+ FOUNDER_BASED_NAME_POSTFIX: "$articleblank_article$"
+ ############################################################
+ # Préfixes
+ ############################################################
+ #dynnp__: "$articleblank_article$"
+ #dynnp_a: "A· "
+ 
+ ############################################################
+ # Noms
+ ############################################################
+ #dynn_Abazasdze: "Abazasdze"
+ dynn_ksHu: "Hu"
+ dynn_ksHu2: "Renard"
+ dynn_ksLinghu: "Linghu"
+ dynn_ksKitsne: "Kitsne"
+ dynn_ksKi: "Ki"
+ dynn_ksTsne: "Tsne"
+ dynn_ksFox: "Fouqi"
+ dynn_ksFo: "Fo"
+ dynn_ksRenard: "Renard"
+ dynn_ksRe: "Re"
+ dynn_ksNa: "Na"
+ dynn_ksFuchs: "Fuchs"
+ dynn_ksLisa: "Lisa"
+ dynn_ksLi: "Li"
+ dynn_ksLi2: "Lee"
+ dynn_ksLi3: "Lie"
+ dynn_ksTilki: "Tilki"
+ dynn_ksTi: "Ti"
+ dynn_ksUrnerg: "Urnerg"
+ dynn_ksUr: "Ur"

@@ -71,3 +71,132 @@
 		always = no # Only players can do this. AI vassals go through the normal court events/hold court activity.
 	}
 }
+
+convert_to_ks_huxian_culture_decision={
+	ai_check_interval = 0
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	desc = convert_to_ks_huxian_culture_decision_desc
+	selection_tooltip = convert_to_ks_huxian_culture_decision_tooltip
+	
+	is_shown = {
+		is_playable_character = yes
+		NOT = { culture = culture:huxian }
+		NOT = { culture = { has_cultural_tradition=tradition_ks_huxian } }
+		has_trait=huxian_blood
+		NAND = {
+			is_ai = yes
+			OR = {
+				has_character_flag = converted_culture_this_lifetime
+				has_character_flag = converted_culture_this_lifetime_ai
+			}
+		}
+	}
+	
+	is_valid_showing_failures_only = {
+		is_physically_able_adult = yes
+		is_at_war = no
+		custom_description = {
+			text = can_only_change_culture_once
+			NOT = { has_character_flag = converted_culture_this_lifetime }
+		}
+	}
+	
+	cost = {
+		prestige = 500
+		piety = 500
+		gold = 250
+	}
+	
+	effect={
+		if = {
+			limit = {
+				culture = {
+					has_cultural_parameter = less_likely_to_culture_convert
+				}
+				OR = {
+					has_trait = compassionate
+					has_trait = gregarious
+					has_trait = diligent
+					has_trait = fickle
+					has_trait = humble
+					has_trait = trusting
+				}
+			}
+			add_stress = medium_stress_gain
+		}
+		else_if = {
+			limit = {
+				culture = {
+					has_cultural_parameter = less_likely_to_culture_convert
+				}
+			}
+			add_stress = major_stress_gain
+		}
+		
+		set_culture = culture:huxian
+		add_character_flag = {
+					flag = converted_culture_this_lifetime
+				}
+		hidden_effect = {
+			add_piety_level = -1
+		}
+		show_as_tooltip = {
+			add_piety_level = -1
+		}
+		custom_tooltip = convert_to_ks_huxian_culture_decision_tt
+	}
+	
+	#ai_check_interval = 0
+
+	ai_potential = {
+		always = no # Only players can do this. AI vassals go through the normal court events/hold court activity.
+	}
+
+}
+
+ks_mod_gain_huxian_blood_decision = {
+	
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	desc = ks_mod_gain_huxian_blood_decision_desc
+	selection_tooltip = ks_mod_gain_huxian_blood_decision_tooltip
+
+	is_shown = {
+		#is_playable_character = yes
+		is_physically_able_adult = yes
+		OR = {
+		culture = culture:huxian
+		culture = {has_cultural_tradition=tradition_ks_huxian}
+		}
+		NOT = { has_trait = huxian_blood }
+		NOT = {
+			has_character_flag = gained_huxian_blood_this_lifetime
+		}
+	}
+
+	cost = {
+		piety = 100
+	}
+
+	effect = {
+		add_trait = huxian_blood
+		add_prestige = 100
+		add_character_flag = gained_huxian_blood_this_lifetime
+
+		custom_tooltip = ks_mod_gain_huxian_blood_decision_tt
+	}
+
+	ai_check_interval = 12
+
+	ai_potential = {
+		always = yes
+	}
+	
+	ai_will_do = {
+		base = 100		
+	}	
+	
+}

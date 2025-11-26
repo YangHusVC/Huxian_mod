@@ -1,9 +1,9 @@
-version="0.1"
+version="0.2.2"
 tags={
 	"Events"
 	"Portraits"
 	"Gameplay"
 }
-name="KHUSEN"
-supported_version="1.17.*"
+name="KHUSEN_LocalTest023"
+supported_version="1.18.*"
 remote_file_id="3578221891"

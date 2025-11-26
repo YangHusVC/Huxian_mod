@@ -1,0 +1,7 @@
+﻿l_english:
+ #DECISION_ON_COOLDOWN: "@warning_icon! #X $DECISION_NAME$ unavailable until [DATE.GetStringLong]#!"
+ trait_huxian_female: "Fox Spirit Bloodline"
+ trait_huxian: "Fox Spirit Bloodline"
+ trait_huxian_desc: "This character carries the blood of a fox spirit, inheriting the cunning of foxes and an attraction to the opposite sex. However, clergy and zealous followers may view them as an embodiment of demons or spirits. There is a chance for this trait to be inherited, and characters from the fox spirit culture may awaken this bloodline at a certain age."
+ huxian_blood: "Fox Spirit Bloodline"
+ trait_huxian_blood: "Fox Spirit Bloodline"

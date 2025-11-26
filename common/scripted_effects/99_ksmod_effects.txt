@@ -1,0 +1,367 @@
+﻿ks_cultivation_teacher_setup = {
+
+    # 保存修行地点
+    scope:activity.activity_location = { save_scope_as = location }
+
+    # 若没有 ks_teacher_1，则生成一个
+    if = {
+        limit = {
+            scope:activity = {
+                NOT = {
+                    any_attending_character = {
+                        has_character_flag = ks_teacher_1
+                    }
+                }
+            }
+        }
+
+        # 永远创建一个新师傅（你在模板里定义）
+        create_character = {
+            template = ks_cultivation_teacher_template   # ← 你的自定义模板
+            dynasty = none
+            location = scope:location
+            save_scope_as = ks_teacher_1
+
+            after_creation = {
+                add_character_flag = created
+            }
+        }
+
+        # 设置师傅状态
+        scope:ks_teacher_1 = {
+
+            # 清理冲突角色（避免继承到学生标记等）
+            if = { limit = { has_character_flag = student_1 } remove_character_flag = ks_student_1 }
+            if = { limit = { has_character_flag = student_2 } remove_character_flag = ks_student_2 }
+            if = { limit = { has_character_flag = teacher_1 } remove_character_flag = ks_teacher_1 } # 清除旧系统残留
+
+            # 加入活动
+            add_to_activity = scope:activity
+
+            # 设置新老师 flag
+            add_character_flag = ks_teacher_1
+        }
+    }
+}
+
+ks_cultivation_student_setup = {
+
+    # 保存活动地点
+    scope:activity.activity_location = { save_scope_as = location }
+
+    ########################
+    # 学生 1
+    ########################
+    if = {
+        limit = {
+            scope:activity = {
+                NOT = {
+                    any_attending_character = {
+                        has_character_flag = ks_student_1
+                    }
+                }
+            }
+        }
+
+        # 永远从模板生成
+        create_character = {
+            template = ks_cultivation_student_template  # ← 你的自定义学生模板
+            dynasty = none
+            location = scope:location
+            save_scope_as = ks_student_1
+
+            after_creation = {
+                add_character_flag = created
+				# add_character_flag = generated_character_uni  # 可选：原始大学系统标记
+            }
+        }
+
+        scope:ks_student_1 = {
+            # 清理冲突角色
+            if = { limit = { has_character_flag = ks_teacher_1 } remove_character_flag = ks_teacher_1 }
+            if = { limit = { has_character_flag = ks_student_2 } remove_character_flag = ks_student_2 }
+
+            # 加入活动
+            add_to_activity = scope:activity
+
+            # 设置 flag
+            add_character_flag = ks_student_1
+        }
+    }
+
+    ########################
+    # 学生 2
+    ########################
+    if = {
+        limit = {
+            scope:activity = {
+                NOT = {
+                    any_attending_character = {
+                        has_character_flag = ks_student_2
+                    }
+                }
+            }
+        }
+
+        # 永远从模板生成
+        create_character = {
+            template = ks_cultivation_student_template  # ← 同上模板
+            dynasty = none
+            location = scope:location
+            save_scope_as = ks_student_2
+
+            after_creation = {
+                add_character_flag = created
+            }
+        }
+
+        scope:ks_student_2 = {
+            # 清理冲突角色
+            if = { limit = { has_character_flag = ks_teacher_1 } remove_character_flag = ks_teacher_1 }
+            if = { limit = { has_character_flag = ks_student_1 } remove_character_flag = ks_student_1 }
+
+            # 加入活动
+            add_to_activity = scope:activity
+
+            # 设置 flag
+            add_character_flag = ks_student_2
+        }
+    }
+}
+
+
+resolve_ks_cultivation_success_reward_effect = {
+	involved_activity ?= {
+		#Perfect studies - 75-100
+		if = {
+			limit = { var:activity_special_type_progression >= 75 }
+			scope:host = {
+				add_character_flag = perfect_studies_reward
+				if = { #100% from 1 to 2
+					limit = { has_level_1_education_trait_trigger = yes }
+					add_character_flag = increase_education_level_1
+				}
+				else_if = { #100% chance from 2 to 3
+					limit = { has_level_2_education_trait_trigger = yes }
+					add_character_flag = increase_education_level_2
+				}
+				else_if = { #85% chance from 3 to 4
+					limit = { has_level_3_education_trait_trigger = yes }
+					random = {
+						chance = 85
+						add_character_flag = increase_education_level_3
+					}
+				}
+				else_if = { #60% chance from 4 to 5
+					limit = { has_level_4_education_trait_trigger = yes }
+					random = {
+						chance = 60
+						modifier = {
+							involved_activity = {
+								has_activity_option = {
+									category = adult_education_option_books
+									option = adult_education_books_normal
+								}
+							}
+							add = 5
+						}
+						add_character_flag = increase_education_level_4
+					}
+				}
+			}
+		}
+		#High-end studies - 50-75
+		else_if = {
+			limit = { 
+				var:activity_special_type_progression < 75
+				var:activity_special_type_progression >= 50
+			} 
+			scope:host = {
+				add_character_flag = high_studies_reward
+				if = { #100% from 1 to 2
+					limit = { has_level_1_education_trait_trigger = yes }
+					add_character_flag = increase_education_level_1
+				}
+				else_if = { #85% from 2 to 3
+					limit = { has_level_2_education_trait_trigger = yes }
+					random = {
+						chance = 85
+						add_character_flag = increase_education_level_2
+					}
+				}
+				else_if = { #65% from 3 to 4
+					limit = { has_level_3_education_trait_trigger = yes }
+					random = {
+						chance = 65
+						add_character_flag = increase_education_level_3
+					}
+				}
+				else_if = { #40% chance from 4 to 5
+					limit = { has_level_4_education_trait_trigger = yes }
+					random = {
+						chance = 40
+						modifier = {
+							involved_activity = {
+								has_activity_option = {
+									category = adult_education_option_books
+									option = adult_education_books_normal
+								}
+							}
+							add = 5
+						}
+						add_character_flag = increase_education_level_4
+					}
+				}
+			}
+		}
+		#OK studies - 25-50
+		else_if = {
+			limit = {
+				var:activity_special_type_progression < 50
+				var:activity_special_type_progression >= 25
+			}
+			scope:host = {
+				add_character_flag = mid_studies_reward
+				if = { #85% from 1 to 2
+					limit = { has_level_1_education_trait_trigger = yes }
+					random = {
+						chance = 85
+						add_character_flag = increase_education_level_1
+					}
+				}
+				else_if = { #65% from 2 to 3
+					limit = { has_level_2_education_trait_trigger = yes }
+					random = {
+						chance = 65
+						add_character_flag = increase_education_level_2
+					}
+				}
+				else_if = { #40% from 3 to 4
+					limit = { has_level_3_education_trait_trigger = yes }
+					random = {
+						chance = 40
+						add_character_flag = increase_education_level_3
+					}
+				}
+				else_if = { #15% chance from 4 to 5
+					limit = { has_level_4_education_trait_trigger = yes }
+					random = {
+						chance = 15
+						modifier = {
+							involved_activity = {
+								has_activity_option = {
+									category = adult_education_option_books
+									option = adult_education_books_normal
+								}
+							}
+							add = 5
+						}
+						add_character_flag = increase_education_level_4
+					}
+				}
+			}
+		}
+		#Lousy studies - 0-25
+		else = {
+			scope:host = {
+				add_character_flag = low_studies_reward
+				if = { #65% from 1 to 2
+					limit = { has_level_1_education_trait_trigger = yes }
+					random = {
+						chance = 65
+						add_character_flag = increase_education_level_1
+					}
+				}
+				else_if = { #40% from 2 to 3
+					limit = { has_level_2_education_trait_trigger = yes }
+					random = {
+						chance = 40
+						add_character_flag = increase_education_level_2
+					}
+				}
+				else_if = { #15% from 3 to 4
+					limit = { has_level_3_education_trait_trigger = yes }
+					random = {
+						chance = 15
+						add_character_flag = increase_education_level_3
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				activity_location = {
+					is_province_valid_confucian_education_trigger = yes
+				}
+			}
+			scope:host = {
+				if = {
+					limit = {
+						NOT = { has_trait = confucian_education }
+					}
+					add_trait = confucian_education
+					add_trait_xp = {
+						trait = confucian_education
+						value = {
+							value = scope:activity.var:activity_special_type_progression
+							multiply = {
+								value = 0
+								if = {
+									limit = {
+										scope:host = {
+											has_activity_intent = study_hard_intent
+										}
+									}
+									add = 0.25
+								}
+								if = {
+									limit = {
+										scope:activity = {
+											has_activity_option = {
+												category = adult_education_option_books
+												option = adult_education_books_good
+											}
+										}
+									}
+									add = 0.25
+								}
+							}
+							round = yes
+						}
+					}
+				}
+				else = {
+					add_trait_xp = {
+						trait = confucian_education
+						value = {
+							value = scope:activity.var:activity_special_type_progression
+							multiply = {
+								value = 0
+								if = {
+									limit = {
+										scope:host = {
+											has_activity_intent = study_hard_intent
+										}
+									}
+									add = 0.35
+								}
+								if = {
+									limit = {
+										scope:activity = {
+											has_activity_option = {
+												category = adult_education_option_books
+												option = adult_education_books_good
+											}
+										}
+									}
+									add = 0.35
+								}
+							}
+							round = yes
+						}
+					}
+				}
+			}
+		}
+	}
+}

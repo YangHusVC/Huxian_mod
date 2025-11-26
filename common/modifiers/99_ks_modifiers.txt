@@ -1,0 +1,10 @@
+﻿ks_night_cultivation_modifier = {
+	icon = health_negative
+	health = -1.0
+	stress_gain_mult = 0.25
+}
+
+ks_human_like_fox_modifier = {
+	icon = love_positive
+	general_opinion = 15
+}

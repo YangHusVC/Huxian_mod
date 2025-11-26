@@ -5,9 +5,13 @@
  huxian: "狐仙"
  huxian_prefix: "狐仙"
  huxian_collective_noun: "狐仙"
- 
  name_list_huxian: "狐仙"
- 
  huxian_group_coa_gfx: "狐仙coa"
- 
  huxian_clothing_gfx: "狐仙穿着"
+ 
+ persian_huxian_group: "波斯狐仙"
+ persian_huxian_group_collective_noun: "波斯狐仙"
+ persian_huxian: "波斯狐仙"
+ persian_huxian_prefix: "波斯狐仙"
+ persian_huxian_collective_noun: "波斯狐仙"
+ persian_huxian_group_coa_gfx: "波斯狐仙coa"

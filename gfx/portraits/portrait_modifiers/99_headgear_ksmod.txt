@@ -1,7 +1,7 @@
 ﻿# Tags:
 # rank_headgear: any headgear that signifies a certain title. crowns, pope hat etc.
 
-headgear_base = {
+headgear_ksmod = {
 
 	usage = game
 	selection_behavior = weighted_random

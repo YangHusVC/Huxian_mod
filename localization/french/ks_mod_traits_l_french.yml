@@ -1,0 +1,7 @@
+﻿l_french:
+ #DECISION_ON_COOLDOWN: "@warning_icon! #X $DECISION_NAME$ est indisponible jusqu'à [DATE.GetStringLong]#!"
+ trait_huxian_female: "Sang de renard esprit féminin"
+ trait_huxian: "Sang de renard esprit"
+ trait_huxian_desc: "Ce personnage porte le sang du renard esprit, héritant de l'astuce des renards et de leur attirance pour l'autre sexe. Cependant, les prêtres et les fervents croyants le considèrent comme l'incarnation d'un démon ou d'un esprit. Il y a une chance qu'il soit hérité, et les personnages de culture de renard esprit éveilleront ce sang à un âge spécifique."
+ huxian_blood: "Sang de renard esprit"
+ trait_huxian_blood: "Sang de renard esprit"
