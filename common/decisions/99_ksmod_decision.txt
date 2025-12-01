@@ -1,7 +1,7 @@
 ﻿ks_mod_listen_a_story_decision = {
 	ai_check_interval = 0
 	picture = {
-		reference = "gfx/interface/illustrations/decisions/decision_recruitment.dds"
+		reference = "gfx/interface/illustrations/decisions/decision_tale.dds"
 	}
 
 	sort_order = 1
@@ -75,7 +75,7 @@
 convert_to_ks_huxian_culture_decision={
 	ai_check_interval = 0
 	picture = {
-		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+		reference = "gfx/interface/illustrations/decisions/decision_culture.dds"
 	}
 	desc = convert_to_ks_huxian_culture_decision_desc
 	selection_tooltip = convert_to_ks_huxian_culture_decision_tooltip
@@ -159,7 +159,7 @@ convert_to_ks_huxian_culture_decision={
 ks_mod_gain_huxian_blood_decision = {
 	
 	picture = {
-		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+		reference = "gfx/interface/illustrations/decisions/decision_personal_religious.dds"
 	}
 	desc = ks_mod_gain_huxian_blood_decision_desc
 	selection_tooltip = ks_mod_gain_huxian_blood_decision_tooltip
@@ -198,5 +198,65 @@ ks_mod_gain_huxian_blood_decision = {
 	ai_will_do = {
 		base = 100		
 	}	
+	
+}
+
+ks_mod_weaken_effect_of_huxian_blood_decision = {
+	ai_check_interval = 0
+	sort_order = 1
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_black_plague.dds"
+	}
+	desc = ks_mod_weaken_effect_of_huxian_blood_decision_desc
+	selection_tooltip = ks_mod_weaken_effect_of_huxian_blood_decision_tooltip
+
+	is_shown = {
+		#is_playable_character = yes
+		is_physically_able_adult = yes
+		OR = {
+			culture = culture:huxian
+			culture = {has_cultural_tradition=tradition_ks_huxian}
+			has_trait = huxian_blood
+		}
+	}
+	
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+
+		custom_description = {
+			text = ks_must_be_human_like_fox
+			OR = { 
+				NOR={ #你不是狐仙才可以，神职人员不会招待狐仙
+					culture = culture:huxian
+					culture = {has_cultural_tradition=tradition_ks_huxian}
+				}		
+				#你装得像人类，也行
+				has_character_flag = ks_human_like_fox
+			}
+		}
+		custom_description = {
+			text = ks_you_have_tried_once
+			NOT = {has_character_flag = ks_weaken_effect_of_huxian_blood_cooldown}
+		}
+	}
+
+	cost = {	
+		
+	}
+
+	effect = {
+		add_character_flag = {
+			flag = ks_weaken_effect_of_huxian_blood_cooldown
+			years = 5
+		}
+		trigger_event = {
+			id = ks_mod_events.0002 
+			days = { 1 2 }
+		}
+	}
+
+	ai_potential = {
+		always = no
+	}
 	
 }

@@ -30,7 +30,7 @@
 	
 	random_traits_list = {
 		count = { 0 1 }
-		huxian_cultivation
+		huxian_cultivation = {}
 	}
 	
 	random_traits_list = {
@@ -46,7 +46,7 @@
 		education_martial_3 = {}
 		education_martial_4 = {}
 	}
-	trait=huxian_blood
+	trait = huxian_blood
 	
 	# Lowborn from the local populace
 	dynasty = none
@@ -101,8 +101,8 @@ ks_cultivation_teacher_template= {
 	
 	random_traits_list = {
 		count = { 0 1 }
-		lifestyle_herbalist
-		lifestyle_mystic
+		lifestyle_herbalist = {}
+		lifestyle_mystic = {}
 	}
 	
 	trait=huxian_blood

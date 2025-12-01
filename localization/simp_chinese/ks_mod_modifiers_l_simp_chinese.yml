@@ -5,3 +5,17 @@
  PORTRAIT_MODIFIER_custom_ksmod_fox_ears_m_01: "男性狐耳"
  PORTRAIT_MODIFIER_custom_ksmod_female_empty: "无"
  PORTRAIT_MODIFIER_custom_ksmod_fox_ears_01: "女性狐耳"
+ 
+  
+ night_cultivation_modifier: "彻夜修行"
+ night_cultivation_modifier_desc: "因彻夜修行的疲惫而身体欠佳"
+ ks_human_like_fox_modifier: "混迹人群"
+ ks_human_like_fox_modifier_desc: "作为狐仙，你熟练掌握了化形之术，能混迹人群不被识破"
+ ks_good_sexual_dream_modifier: "春梦无痕"
+ ks_good_sexual_dream_modifier_desc: "梦中你与一位狐仙交欢"
+ ks_possessed_by_a_huxian_modifier: "被狐仙附身"
+ ks_possessed_by_a_huxian_modifier_desc: "你曾被狐仙附身，被吸取了精气"
+ ks_amulet_modifier: "佩戴护身符"
+ ks_amulet_modifier_desc: "掩盖狐仙之血的效果，神职人员把你视作钱袋子"
+ ks_ritual_modifier: "举办了驱魔仪式"
+ ks_ritual_modifier_desc: "几乎消除了狐仙之血的效果，神职人员把你视作冤大头"

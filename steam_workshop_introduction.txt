@@ -1,0 +1,131 @@
+Fox Spirits (Beta ver. 0.2.2)
+
+[h1]Introduces a new fantasy race in the world of CK3 — Huxian / Fox Spirits[/h1]
+
+
+[h1]V0.2 Update – Traits:[/h1]
+V0.2.2 update，A bug has been fixed and now everyone wear their headgear properly
+V0.2.1 update，Now compatible for 1.18
+
+[h2]V0.2.0 update[/h2]
+This version introduces the exclusive trait of the Fox Spirit – Fox Spirit Bloodline. The description of this trait reveals its effects: "This character carries the blood of a Fox Spirit, inheriting the cunning of foxes and their attraction to the opposite sex, but clergy and fanatical believers will view them as the incarnation of demons and spirits."
+
+This update also adds two new decisions: If you are already part of the Fox Spirit culture, you can spend a small cost to awaken the Fox Spirit Bloodline trait. If you are an ordinary person with the Fox Spirit Bloodline, you can choose to adopt the Fox Spirit culture (which means abandoning your human identity, but at a great cost!).
+
+[h2]Features：[/h2]
+（1） Added a new “Huxian” （fox spirit） culture and its unique inheritable trait.
+
+（2） Added related decisions and events, including obtaining a fox spirit, and transforming a character’s identity into a fox spirit.
+
+（3） Adds a new head accessory — fox ears, linked to characters of Huxian culture or with huxian trait, but also available for regular characters in the barber tool
+
+[h2]Q&A[/h2]
+[h3]1. How do I obtain a fox spirit?[/h3]
+You can find a “Listen to a story” decision in the decision tab. Click it and follow the event chain.
+
+[h3]2. How do I make my descendants become fox spirits?[/h3]
+In the current version, the fastest method is to have children with a character who has the “Fox Spirit Bloodline” trait (usually a fox spirit). The child has a chance to inherit the trait, and once they have “Fox Spirit Bloodline”, they can use a decision to convert to the fox spirit culture.
+
+[h3]3. What are the benefits of converting to the fox spirit culture? It seems the drawbacks are greater.[/h3]
+In this version there are no major advantages yet, other than reliably obtaining the trait. In future updates there will be fox-spirit-exclusive cultivation decisions and powerful buffs.
+
+[h3]S1. Why is this a Beta version?[/h3]
+Because this version does not yet include all the planned features. The mod will continue receiving new content. Once the content is basically complete, the “test version” label will be removed.
+
+[h3]S2. I encountered issues and want to help improve the mod, but I don’t know how / it’s hard to describe in the comments[/h3]
+Thank you! If it’s difficult to describe your issue clearly in the comment section, you can send relevant materials to my email: 1748143691@qq.com.
+Relevant materials include: a detailed description of the error, screenshots, the other mods you enabled at the same time, and the relevant files under ~\Documents\Paradox Interactive\Crusader Kings III\logs (the last item is highly recommended).
+
+[h2]Compatibility[/h2]
+May conflict with other clothing mods, especially those that add additional head accessories (like wreaths that can be worn over hats)
+
+[h2]Translation[/h2]
+Currently includes Chinese, English, Russian and French
+
+[h2]Credits[/h2]
+The fox ears model is a modified version of a cat ear model originally created by other authors.
+The original cat ear model comes from the Steam Workshop mod Catnip Kings: Elder Kings 2 Edition (Outdated), which was released by stalindlrp from LoversLab.
+The cat ear model itself was made by AmishCyborg.
+Special thanks to stalindlrp and AmishCyborg for their excellent work and for making this possible!
+
+
+狐仙 (ver. 1.0.0)
+
+[h1]为CK3的世界引入了一种新的幻想种族——狐仙/狐狸精[/h1]
+
+
+[h1]V1.0更新——狐仙修炼：[/h1]
+
+[h2]V1.0.0 update[/h2]
+此版本引入了狐仙修炼相关机制，为狐仙及其融合文化的角色增加了新的活动、交互和事件。
+
+对于想成为强大狐仙的野心勃勃的玩家，可以通过修炼活动、狐仙间的双修提升经验，获得能力、声誉、健康等方面的巨大增益；
+
+对于喜爱角色扮演的安于现状的玩家，新的文化设置将允许更容易地创建狐仙融合文化，保持狐仙文化的所有特色，拓展了自由度；
+
+此外还允许对任何符合性取向的角色发动”狐仙双修“交互，允许附身特定的角色并与之开展床上战斗（小游戏）。
+
+对于仅像保留狐仙血脉特质而不想转变文化的玩家，增加了决议，可以部分抵消狐仙血脉的负面影响。
+
+
+[h2]特色：[/h2]
+（1）为CK3添加狐仙这一中国/东亚神话中的传说物种，加入了狐仙文化和专有特质
+
+（2）新的活动、人物交互、数个决议、数十个事件，涉及获得狐仙廷臣、进行修炼、像狐仙一样附身异性角色并吸取精气等
+
+（3）加入了新的头饰——狐狸耳朵，和狐仙文化/特质的人物绑定，其它正常角色也可在理发器中佩戴
+
+[h2]Q&A[/h2]
+[h3]1.我该如何获得一个狐仙[/h3]
+在决议栏可以找到一个“听一个故事”的决议，点击进入相关事件即可
+
+[h3]2.我该如何让后代成为狐仙[/h3]
+当前版本最快捷的办法是和一位有“狐仙血脉”特质的角色（通常是一个狐仙）生育，子女有概率继承特质，有“狐仙血脉”的子女可以点击决议转变文化
+
+[h3]3.我有狐仙特质，但没有转变为狐仙文化，可以进行修炼吗[/h3]
+可以！只有你有“狐仙修炼”特质就可进行狐仙相关的所有活动和交互，尽管对于你的情况这不太容易。
+当一位狐仙对你使用“双修”交互，在小游戏的结束你会得到“狐仙修炼”这一特质的奖励；
+此外，进行“尝试消除狐仙血脉影响”决议，选择什么都不做，有小概率触发后续事件得到“狐仙修炼”特质
+
+[h3]4.关于融合狐仙文化[/h3]
+务必融合了“狐仙认同”的文化传统，以保证融合后的文化拥有狐仙文化的所有特色（例：狐耳、修炼活动）。“狐仙认同”只能通过融合有该传统的文化获得
+
+[h3]5.为什么狐仙修炼特质最高是“八尾”[/h3]
+因为“九尾”代表着极为强大的狐仙，在未来版本中将允许你踏上更为艰巨的成为九尾狐仙之路
+
+[h3]S1.MOD还会继续更新新内容吗[/h3]
+MOD将持续增添新的内容，至少包含两次大的更新
+1.1.0版本将细化你（包括作为人类的情况）与狐仙的关系等级，并允许通过约会等活动实现人妖之恋
+1.2.0版本将允许你成为“最伟大的狐”——九尾狐，以及引入一位狐仙伟大征服者（在传说中？她活跃于CK3的时期）
+此外将持续进行内容增加和细化，美化调整等工作，美化包括引入多种狐耳、狐狸尾巴和狐仙文化专属基因库等
+
+[h3]S2.我遇到了问题，并希望帮助MOD改进，但不知道该怎么做/在评论区难以准确描述问题[/h3]
+感谢！如果评论区难以描述你遇到的问题，您可以发送：报错的详细描述，图片，同时启用的MOD，以及~\Documents\Paradox Interactive\Crusader Kings III\logs下的相关文件（最后一项非常推荐）
+
+[h3]S3.联系作者和讨论[/h3]
+邮箱：1748143691@qq.com
+论坛：https://tieba.baidu.com/p/10089548149?pid=152690624513&cid=0#152690624513
+
+[h2]兼容性[/h2]
+和其它服饰MOD，特别是增加了附属头饰的MOD会出现附属头饰的覆盖（例：狐耳不能显示）
+若与其它MOD出现兼容性问题，请尝试调整MOD顺序
+
+
+[h2]翻译[/h2]
+目前包括汉语、英语、俄语、法语、日语和韩语（汉语外均为AI翻译），希望募集更好的人工翻译
+
+[h2]致谢[/h2]
+狐狸耳朵的模型是基于他人制作的猫耳模型修改得到，猫耳模组直接来自创意工坊的Catnip Kings: Elder Kings 2 Edition (Outdated)，该模组来自loverslab的stalindlrp，猫耳模型由AmishCyborg制作
+感谢stalindlrp和AmishCyborg的工作！
+
+[h2]更新内容(v1.0.0)[/h2]
+“狐仙修炼”活动及事件链
+“狐仙双修”交互及事件链
+“狐仙修炼”特质
+“消除狐仙血脉的影响”决议
+狐仙文化调整，修改了传统，新增“狐仙认同”传统，现在狐仙文化可以剥夺继承权、成为冒险者了
+修改了狐仙文化的基因池
+新增波斯狐仙文化，用于调试
+“狐仙血脉”现在是正面特质
+“听故事”决议额外产生一位符合性取向的狐仙可供招募，优化了人物生成机制
+优化MOD内存占用
