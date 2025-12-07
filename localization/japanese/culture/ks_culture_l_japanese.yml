@@ -1,0 +1,21 @@
+﻿l_japanese:
+ #Huxian
+ huxian_group: "仙狐"
+ huxian_group_collective_noun: "仙狐"
+ huxian: "仙狐"
+ huxian_prefix: "仙狐"
+ huxian_collective_noun: "仙狐"
+ name_list_huxian: "仙狐"
+ huxian_group_coa_gfx: "仙狐coa"
+ huxian_clothing_gfx: "仙狐の衣装"
+ 
+ persian_huxian_group: "ペルシア仙狐"
+ persian_huxian_group_collective_noun: "ペルシア仙狐"
+ persian_huxian: "ペルシア仙狐"
+ persian_huxian_prefix: "ペルシア仙狐"
+ persian_huxian_collective_noun: "ペルシア仙狐"
+ persian_huxian_group_coa_gfx: "ペルシア仙狐coa"
+ 
+ tradition_ks_huxian_name: "仙狐認同"
+ tradition_ks_huxian_desc: "この文化のキャラクターは人間ではなく仙狐として自認し、定期的に修行し、人間に憑依して精気を得ることがある。"
+

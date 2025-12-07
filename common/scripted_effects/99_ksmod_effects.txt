@@ -132,242 +132,6 @@ ks_cultivation_student_setup = {
 
 resolve_ks_cultivation_success_reward_effect = {
 	involved_activity ?= {
-		#Perfect studies - 75-100
-		if = {
-			limit = { var:activity_special_type_progression >= 75 }
-			scope:host = {
-				add_character_flag = perfect_studies_reward
-				if = { #100% from 1 to 2
-					limit = { has_level_1_education_trait_trigger = yes }
-					add_character_flag = increase_education_level_1
-				}
-				else_if = { #100% chance from 2 to 3
-					limit = { has_level_2_education_trait_trigger = yes }
-					add_character_flag = increase_education_level_2
-				}
-				else_if = { #85% chance from 3 to 4
-					limit = { has_level_3_education_trait_trigger = yes }
-					random = {
-						chance = 85
-						add_character_flag = increase_education_level_3
-					}
-				}
-				else_if = { #60% chance from 4 to 5
-					limit = { has_level_4_education_trait_trigger = yes }
-					random = {
-						chance = 60
-						modifier = {
-							involved_activity = {
-								has_activity_option = {
-									category = adult_education_option_books
-									option = adult_education_books_normal
-								}
-							}
-							add = 5
-						}
-						add_character_flag = increase_education_level_4
-					}
-				}
-			}
-		}
-		#High-end studies - 50-75
-		else_if = {
-			limit = { 
-				var:activity_special_type_progression < 75
-				var:activity_special_type_progression >= 50
-			} 
-			scope:host = {
-				add_character_flag = high_studies_reward
-				if = { #100% from 1 to 2
-					limit = { has_level_1_education_trait_trigger = yes }
-					add_character_flag = increase_education_level_1
-				}
-				else_if = { #85% from 2 to 3
-					limit = { has_level_2_education_trait_trigger = yes }
-					random = {
-						chance = 85
-						add_character_flag = increase_education_level_2
-					}
-				}
-				else_if = { #65% from 3 to 4
-					limit = { has_level_3_education_trait_trigger = yes }
-					random = {
-						chance = 65
-						add_character_flag = increase_education_level_3
-					}
-				}
-				else_if = { #40% chance from 4 to 5
-					limit = { has_level_4_education_trait_trigger = yes }
-					random = {
-						chance = 40
-						modifier = {
-							involved_activity = {
-								has_activity_option = {
-									category = adult_education_option_books
-									option = adult_education_books_normal
-								}
-							}
-							add = 5
-						}
-						add_character_flag = increase_education_level_4
-					}
-				}
-			}
-		}
-		#OK studies - 25-50
-		else_if = {
-			limit = {
-				var:activity_special_type_progression < 50
-				var:activity_special_type_progression >= 25
-			}
-			scope:host = {
-				add_character_flag = mid_studies_reward
-				if = { #85% from 1 to 2
-					limit = { has_level_1_education_trait_trigger = yes }
-					random = {
-						chance = 85
-						add_character_flag = increase_education_level_1
-					}
-				}
-				else_if = { #65% from 2 to 3
-					limit = { has_level_2_education_trait_trigger = yes }
-					random = {
-						chance = 65
-						add_character_flag = increase_education_level_2
-					}
-				}
-				else_if = { #40% from 3 to 4
-					limit = { has_level_3_education_trait_trigger = yes }
-					random = {
-						chance = 40
-						add_character_flag = increase_education_level_3
-					}
-				}
-				else_if = { #15% chance from 4 to 5
-					limit = { has_level_4_education_trait_trigger = yes }
-					random = {
-						chance = 15
-						modifier = {
-							involved_activity = {
-								has_activity_option = {
-									category = adult_education_option_books
-									option = adult_education_books_normal
-								}
-							}
-							add = 5
-						}
-						add_character_flag = increase_education_level_4
-					}
-				}
-			}
-		}
-		#Lousy studies - 0-25
-		else = {
-			scope:host = {
-				add_character_flag = low_studies_reward
-				if = { #65% from 1 to 2
-					limit = { has_level_1_education_trait_trigger = yes }
-					random = {
-						chance = 65
-						add_character_flag = increase_education_level_1
-					}
-				}
-				else_if = { #40% from 2 to 3
-					limit = { has_level_2_education_trait_trigger = yes }
-					random = {
-						chance = 40
-						add_character_flag = increase_education_level_2
-					}
-				}
-				else_if = { #15% from 3 to 4
-					limit = { has_level_3_education_trait_trigger = yes }
-					random = {
-						chance = 15
-						add_character_flag = increase_education_level_3
-					}
-				}
-			}
-		}
-		if = {
-			limit = {
-				activity_location = {
-					is_province_valid_confucian_education_trigger = yes
-				}
-			}
-			scope:host = {
-				if = {
-					limit = {
-						NOT = { has_trait = confucian_education }
-					}
-					add_trait = confucian_education
-					add_trait_xp = {
-						trait = confucian_education
-						value = {
-							value = scope:activity.var:activity_special_type_progression
-							multiply = {
-								value = 0
-								if = {
-									limit = {
-										scope:host = {
-											has_activity_intent = study_hard_intent
-										}
-									}
-									add = 0.25
-								}
-								if = {
-									limit = {
-										scope:activity = {
-											has_activity_option = {
-												category = adult_education_option_books
-												option = adult_education_books_good
-											}
-										}
-									}
-									add = 0.25
-								}
-							}
-							round = yes
-						}
-					}
-				}
-				else = {
-					add_trait_xp = {
-						trait = confucian_education
-						value = {
-							value = scope:activity.var:activity_special_type_progression
-							multiply = {
-								value = 0
-								if = {
-									limit = {
-										scope:host = {
-											has_activity_intent = study_hard_intent
-										}
-									}
-									add = 0.35
-								}
-								if = {
-									limit = {
-										scope:activity = {
-											has_activity_option = {
-												category = adult_education_option_books
-												option = adult_education_books_good
-											}
-										}
-									}
-									add = 0.35
-								}
-							}
-							round = yes
-						}
-					}
-				}
-			}
-		}
-	}
-}
-
-resolve_ks_cultivation_success_reward_effect = {
-	involved_activity ?= {
 		scope:host = {
 				if = {
 					limit = {
@@ -467,10 +231,11 @@ ks_cultivation_completed_log_entry_effect = {
 		add_activity_log_entry = {
 			key = ks_cultivation_studies_completed_log
 			tags = { completed }
-			score = 100
+			score = 10
 			show_in_conclusion = yes
 			character = root
 			#Effects
+			custom_tooltip = ks_end_add_huxian_xp
 			#暂时没有
 			#root = {
 			#	disburse_adult_education_reward_effect = yes
@@ -480,7 +245,7 @@ ks_cultivation_completed_log_entry_effect = {
 }
 
 ##########
-bed_game
+#bed_game
 ##########
 
 
@@ -608,15 +373,15 @@ ks_configure_start_bed_game_effect = {
 	if = {
 		limit = { scope:ks_bg_system = flag:hu2hu }
 		save_scope_value_as = {
-			name = bg_skill_a
+			name = ks_bg_skill_a
 			value = flag:prowess
 		}
 		save_scope_value_as = {
-			name = bg_skill_b
+			name = ks_bg_skill_b
 			value = flag:intrigue
 		}
 		save_scope_value_as = {
-			name = bg_skill_c
+			name = ks_bg_skill_c
 			value = flag:diplomacy
 		}
 	}
@@ -625,15 +390,15 @@ ks_configure_start_bed_game_effect = {
 	else_if = {
 		limit = { scope:ks_bg_system = flag:hu2pe }
 		save_scope_value_as = {
-			name = bg_skill_a
+			name = ks_bg_skill_a
 			value = flag:prowess
 		}
 		save_scope_value_as = {
-			name = bg_skill_b
+			name = ks_bg_skill_b
 			value = flag:intrigue
 		}
 		save_scope_value_as = {
-			name = bg_skill_c
+			name = ks_bg_skill_c
 			value = flag:diplomacy
 		}
 	}
@@ -770,8 +535,8 @@ ks_remove_bed_game_variables_effect = {
 	#	scope:ks_bg_stake_land_actor = { remove_variable = wagered_county }
 	#}
 	# Remove any debug variables.
-	remove_variable = ks_bg_gib_only_losing_locs
-	remove_variable = ks_bg_gib_only_winning_locs
+	#remove_variable = ks_bg_gib_only_losing_locs
+	#remove_variable = ks_bg_gib_only_winning_locs
 	# Note, we don't remove var:engaged_in_board_game here, as we run this effect at the start of games for clean-up also.
 }
 
@@ -885,8 +650,8 @@ ks_bg_calc_current_scores_effect = {
 					if = {
 						limit = { $CURRENT_PLAYER$.var:ks_bg_move_result = flag:crit_success }
 						add = {
-							value = bg_crit_success_add_value
-							multiply = bg_counter_mult_value
+							value = ks_bg_crit_success_add_value
+							multiply = ks_bg_counter_mult_value
 							round = yes
 						}
 					}
@@ -894,8 +659,8 @@ ks_bg_calc_current_scores_effect = {
 					if = {
 						limit = { $CURRENT_PLAYER$.var:ks_bg_move_result = flag:success }
 						add = {
-							value = bg_success_add_value
-							multiply = bg_counter_mult_value
+							value = ks_bg_success_add_value
+							multiply = ks_bg_counter_mult_value
 							round = yes
 						}
 					}
@@ -903,8 +668,8 @@ ks_bg_calc_current_scores_effect = {
 					if = {
 						limit = { $CURRENT_PLAYER$.var:ks_bg_move_result = flag:failure }
 						add = {
-							value = bg_failure_add_value
-							multiply = bg_counter_mult_value
+							value = ks_bg_failure_add_value
+							multiply = ks_bg_counter_mult_value
 							round = yes
 						}
 					}
@@ -912,8 +677,8 @@ ks_bg_calc_current_scores_effect = {
 					if = {
 						limit = { $CURRENT_PLAYER$.var:ks_bg_move_result = flag:crit_failure }
 						add = {
-							value = bg_crit_failure_add_value
-							multiply = bg_counter_mult_value
+							value = ks_bg_crit_failure_add_value
+							multiply = ks_bg_counter_mult_value
 							round = yes
 						}
 					}
@@ -922,27 +687,27 @@ ks_bg_calc_current_scores_effect = {
 				if = {
 					limit = {
 						exists = scope:ks_bg_counterer
-						scope:bg_counterer = $CURRENT_PLAYER$
+						scope:ks_bg_counterer = $CURRENT_PLAYER$
 					}
 					# Lots'n'lots for crit successes.
 					if = {
 						limit = { $CURRENT_PLAYER$.var:ks_bg_move_result = flag:crit_success }
-						add = bg_crit_success_add_value
+						add = ks_bg_crit_success_add_value
 					}
 					# Lots for successes.
 					if = {
 						limit = { $CURRENT_PLAYER$.var:ks_bg_move_result = flag:success }
-						add = bg_success_add_value
+						add = ks_bg_success_add_value
 					}
 					# Less for fails.
 					if = {
 						limit = { $CURRENT_PLAYER$.var:ks_bg_move_result = flag:failure }
-						add = bg_failure_add_value
+						add = ks_bg_failure_add_value
 					}
 					#  for crit fails.
 					if = {
 						limit = { $CURRENT_PLAYER$.var:ks_bg_move_result = flag:crit_failure }
-						add = bg_crit_failure_add_value
+						add = ks_bg_crit_failure_add_value
 					}
 				}
 			}
@@ -1103,9 +868,9 @@ ks_bg_loser_end_result_tooltip_effect = {
 }
 
 ks_perk_interaction_0122_apply_effects_effect = {
-	fp2_bg_stake_friendly_effect = {
-			VICTOR = scope:bg_victor
-			LOSER = scope:bg_loser
+	ks_bg_stake_friendly_effect = {
+			VICTOR = scope:ks_bg_victor
+			LOSER = scope:ks_bg_loser
 	}
 	send_interface_toast = {
 		type = event_toast_effect_neutral
@@ -1127,7 +892,7 @@ ks_perk_interaction_0122_apply_effects_effect = {
 							has_trait = huxian_cultivation
 						}
 					}
-					add_trait = huxian_cultivation
+						add_trait = huxian_cultivation
 					}
 				else = {
 					add_trait_xp = {
@@ -1142,11 +907,11 @@ ks_perk_interaction_0122_apply_effects_effect = {
 				}
 			}
 			else = {	#是人
-			add_character_modifier = {
-				modifier = ks_good_sexual_dream_modifier
-				years = 5
+				add_character_modifier = {
+					modifier = ks_good_sexual_dream_modifier
+					years = 5
+				}
 			}
-		}
 		}
 		
 		scope:ks_bg_loser = {
@@ -1196,29 +961,3 @@ ks_perk_interaction_0122_apply_effects_effect = {
 	}
 }
 
-ks_bg_stake_friendly_effect = {
-	$VICTOR$ = {
-		if = {
-			# Obscure opinion adds from players.
-			limit = { is_ai = yes }
-			add_opinion = {
-				target = $LOSER$
-				modifier = pleased_opinion
-				opinion = 25
-			}
-		}
-		add_stress = minor_stress_loss
-	}
-	$LOSER$ = {
-		if = {
-			# Obscure opinion adds from players.
-			limit = { is_ai = yes }
-			add_opinion = {
-				target = $VICTOR$
-				modifier = pleased_opinion
-				opinion = 10
-			}
-		}
-		add_stress = minor_stress_gain
-	}	
-}

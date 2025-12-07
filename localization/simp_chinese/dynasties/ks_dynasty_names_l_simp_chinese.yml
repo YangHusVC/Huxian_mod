@@ -1,5 +1,5 @@
 ﻿l_simp_chinese:
- FOUNDER_BASED_NAME_POSTFIX: "$articleblank_article$"
+ #FOUNDER_BASED_NAME_POSTFIX: "$articleblank_article$"
  ############################################################
  #Prefixes
  ############################################################

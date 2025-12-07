@@ -1,9 +1,5 @@
 ﻿# Character Interactions for KS MOD
 
-##################################################
-# Challenge to Chess
-# by Ewan Cowhig Croft
-##################################################
 
 #	Play someone at a game of chess, perhaps with a small wager.
 ks_challenge_to_2p_bed_interaction = {
@@ -11,23 +7,31 @@ ks_challenge_to_2p_bed_interaction = {
 	icon = icon_scheme_seduce
 	category = interaction_category_friendly
 	desc = {
-		desc = ks_challenge_to_2p_bed_interaction_desc.opening
-
-		first_valid = {
 			triggered_desc = {
 				trigger = {
-					scope:ks_bg_interaction_game_type = flag:hu2hu
+					scope:recipient={
+						OR={
+							culture = { has_cultural_tradition=tradition_ks_huxian }
+							has_trait=huxian_blood
+							has_trait=huxian_cultivation
+						}
+					}
 				}
 				desc = ks_challenge_to_2p_bed_interaction_desc.hu2hu
 			}
 
 			triggered_desc = {
 				trigger = {
-					NOT = { scope:ks_bg_interaction_game_type = flag:hu2hu }
+					scope:recipient={
+						NOR={
+							culture = { has_cultural_tradition=tradition_ks_huxian }
+							has_trait=huxian_blood
+							has_trait=huxian_cultivation
+						}
+					}
 				}
 				desc = ks_challenge_to_2p_bed_interaction_desc.hu2pe
 			}
-		}
 	}
 	common_interaction = no
 
@@ -35,7 +39,7 @@ ks_challenge_to_2p_bed_interaction = {
 	notification_text = KS_CHALLENGE_TO_2P_BEDGAME_INTERACTION_NOTIFICATION
 	ai_maybe = yes
 
-	cooldown = { years = 1 }
+	cooldown = { years = 2 }
 	cooldown_against_recipient = { years = 10 }
 
 	is_shown = {
@@ -141,19 +145,26 @@ ks_challenge_to_2p_bed_interaction = {
 					scope:recipient.age >= scope:actor.age_minus_10
 				}
 			}
-			trigger_else = {
-			}
+			#trigger_else = {
+			#}
 		}
 	}
 
 	is_valid_showing_failures_only = {
+		custom_tooltip = {
+			text = ks_unmatched_gender_and_sexuality_tt
+			matching_gender_and_sexuality_trigger = {
+				CHARACTER_1 = scope:actor
+				CHARACTER_2 = scope:recipient
+			}
+		}
 		scope:actor = {
 			NOT = { is_at_war_with = scope:recipient }
-			is_attracted_to_gender_of = scope:recipient	
+			#is_attracted_to_gender_of = scope:recipient	
 		}
-		scope:recipient = {
-			is_attracted_to_gender_of = scope:actor
-		}
+		#scope:recipient = {
+		#	is_attracted_to_gender_of = scope:actor
+		#}
 		trigger_if = {
 			limit = {
 				scope:recipient = { exists = primary_spouse }
@@ -374,19 +385,19 @@ ks_challenge_to_2p_bed_interaction = {
 		modifier = {
 			add = 50
 			scope:recipient = { has_trait = huxian_blood }
-			always = scope:chess_friendly
+			always = scope:bedgame_friendly
 			desc = KS_BG_OPINION_FRIENDLY_TRAIT_HUXIANBLOOD
 		}
 		modifier = {
 			add = 50
 			scope:recipient = { has_trait = huxian_cultivation }
-			always = scope:chess_friendly
+			always = scope:bedgame_friendly
 			desc = KS_BG_OPINION_FRIENDLY_TRAIT_HUXIANCULTIVATION
 		}
 		modifier = {
 			add = 20
 			scope:recipient = { culture = { has_cultural_tradition=tradition_ks_huxian } }
-			always = scope:chess_friendly
+			always = scope:bedgame_friendly
 			desc = KS_BG_OPINION_FRIENDLY_HUXIANCULTURE
 		}
 		# Apply tier differences.

@@ -1,4 +1,4 @@
-﻿l_simp_chinese:
+﻿﻿l_simp_chinese:
  #DECISION_ON_COOLDOWN: "@warning_icon! #X $DECISION_NAME$不可用，直至[DATE.GetStringLong]#!"
  trait_huxian_female: "狐仙血脉"
  trait_huxian: "狐仙血脉"
@@ -27,3 +27,4 @@
  trait_track_huxian_cultivation_4_desc: "这位狐仙已成为远近闻名的大狐仙"
  trait_track_huxian_cultivation_5: "狐仙修炼-八尾"
  trait_track_huxian_cultivation_5_desc: "这位狐仙达到了修行的顶峰，距离成为最伟大的狐仙只有一步之遥"
+

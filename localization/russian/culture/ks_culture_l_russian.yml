@@ -1,13 +1,21 @@
 ﻿l_russian:
  #Huxian
- huxian_group: "Лисий дух"
- huxian_group_collective_noun: "Лисьи духи"
- huxian: "Лисий дух"
- huxian_prefix: "Лисий дух"
- huxian_collective_noun: "Лисьи духи"
+ huxian_group: "Лисьий Дух"
+ huxian_group_collective_noun: "Лисьий Дух"
+ huxian: "Лисьий Дух"
+ huxian_prefix: "Лисьий Дух"
+ huxian_collective_noun: "Лисьий Дух"
+ name_list_huxian: "Лисьий Дух"
+ huxian_group_coa_gfx: "Лисьий Дух coa"
+ huxian_clothing_gfx: "Одежда Лисьего Духа"
  
- name_list_huxian: "Лисий дух"
+ persian_huxian_group: "Персидский Лисьий Дух"
+ persian_huxian_group_collective_noun: "Персидский Лисьий Дух"
+ persian_huxian: "Персидский Лисьий Дух"
+ persian_huxian_prefix: "Персидский Лисьий Дух"
+ persian_huxian_collective_noun: "Персидский Лисьий Дух"
+ persian_huxian_group_coa_gfx: "Персидский Лисьий Дух coa"
  
- huxian_group_coa_gfx: "Гербы Лисьих духов"
- 
- huxian_clothing_gfx: "Одежда Лисьих духов"
+ tradition_ks_huxian_name: "Идентичность Лисьего Духа"
+ tradition_ks_huxian_desc: "Персонажи этой культуры идентифицируют себя как Лисьих Духов, а не как людей. Они регулярно практикуют и иногда вселяются в людей, чтобы поглощать жизненную силу."
+

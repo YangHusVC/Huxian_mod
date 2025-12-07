@@ -1,8 +1,0 @@
-﻿l_french:
- #DECISION_ON_COOLDOWN: "@warning_icon! #X $DECISION_NAME$ est indisponible jusqu'à [DATE.GetStringLong]#!"
- PORTRAIT_MODIFIER_custom_ksmod: "Nouveau HuxianMOD"
- PORTRAIT_MODIFIER_custom_ksmod_male_empty: "Aucun"
- PORTRAIT_MODIFIER_custom_ksmod_fox_ears_m_01: "Oreilles de renard masculines"
- PORTRAIT_MODIFIER_custom_ksmod_female_empty: "Aucun"
- PORTRAIT_MODIFIER_custom_ksmod_fox_ears_01: "Oreilles de renard féminines"
-

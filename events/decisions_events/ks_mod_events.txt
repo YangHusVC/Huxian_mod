@@ -252,7 +252,7 @@ ks_mod_events.0002 = {
 		hidden_effect = {
 			random = {
 				chance = 10	
-				trigger_event = ks_mod_events.0002
+				trigger_event = ks_mod_events.0003
 			}
 		}
 	}
@@ -286,7 +286,7 @@ ks_mod_events.0003 = {
 				template = fox_template
 				age = { 46 55 }
 				faith = root.faith
-				save_scope_as = ks_cultivation_teacher_template
+				save_scope_as = fox_spirit
 			}						
 		}
 	}

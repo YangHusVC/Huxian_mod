@@ -97,8 +97,8 @@ convert_to_ks_huxian_culture_decision={
 	is_valid_showing_failures_only = {
 		is_physically_able_adult = yes
 		is_at_war = no
-		custom_description = {
-			text = can_only_change_culture_once
+		custom_tooltip = {
+			text = ks_can_only_change_culture_once_tt
 			NOT = { has_character_flag = converted_culture_this_lifetime }
 		}
 	}
@@ -223,8 +223,8 @@ ks_mod_weaken_effect_of_huxian_blood_decision = {
 	is_valid_showing_failures_only = {
 		is_imprisoned = no
 
-		custom_description = {
-			text = ks_must_be_human_like_fox
+		custom_tooltip = {
+			text = ks_must_be_human_like_fox_tt
 			OR = { 
 				NOR={ #你不是狐仙才可以，神职人员不会招待狐仙
 					culture = culture:huxian
@@ -234,8 +234,8 @@ ks_mod_weaken_effect_of_huxian_blood_decision = {
 				has_character_flag = ks_human_like_fox
 			}
 		}
-		custom_description = {
-			text = ks_you_have_tried_once
+		custom_tooltip = {
+			text = ks_you_have_tried_once_tt
 			NOT = {has_character_flag = ks_weaken_effect_of_huxian_blood_cooldown}
 		}
 	}

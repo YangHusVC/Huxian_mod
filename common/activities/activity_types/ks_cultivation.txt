@@ -37,25 +37,30 @@
 	}
 
 	can_start_showing_failures_only = {
-		NOT = { is_activity_type_on_cooldown = ks_cultivation }
+		NOT = { is_activity_type_on_cooldown = activity_ks_cultivation }
 		is_available_adult = yes
-		trigger_if = {
-			limit = {
-				
-					scope:host = {
-						OR={
-							culture = { has_cultural_tradition=tradition_ks_huxian }
-							culture = culture:huxian
-							has_trait = huxian_cultivation
-						}
-					}
-				
-			}
-			custom_tooltip = {
-				text = REASON_NOT_A_REAL_HUXIAN
-				always = no
+		custom_tooltip = {
+			text = REASON_NOT_A_REAL_HUXIAN
+			OR={
+					culture = { has_cultural_tradition=tradition_ks_huxian }
+					culture = culture:huxian
+					has_trait = huxian_cultivation
 			}
 		}
+		#trigger_if = {
+		#	limit = {
+		#		is_ai = no
+		#	}
+		#	custom_tooltip = {
+		#		text = REASON_NOT_A_REAL_HUXIAN
+		#		NOR={
+		#			culture = { has_cultural_tradition=tradition_ks_huxian }
+		#			culture = culture:huxian
+		#			has_trait = huxian_cultivation
+		#		}
+		#	}
+		#}
+
 	}
 
 	is_valid = {
@@ -196,14 +201,14 @@
 	province_description = {
 		desc = activity_ks_cultivation_province_desc
 		# Double good / ++
-		triggered_desc = {
-			trigger = {
-				barony = {
-					is_holy_site_of = scope:host.faith
-				}
-			}
-			desc = activity_ks_cultivation_holy_site
-		}
+		#triggered_desc = {
+		#	trigger = {
+		#		barony = {
+		#			is_holy_site_of = scope:host.faith
+		#		}
+		#	}
+		#	desc = activity_ks_cultivation_holy_site
+		#}
 		# Good / +
 		triggered_desc = {
 			trigger = {
@@ -230,14 +235,14 @@
 	province_score = {
 		value = 0
 		# Double good / ++
-		if = {
-			limit = {
-				barony = {
-					is_holy_site_of = scope:host.faith
-				}
-			}
-			add = 50
-		}
+		#if = {
+		#	limit = {
+		#		barony = {
+		#			is_holy_site_of = scope:host.faith
+		#		}
+		#	}
+		#	add = 50
+		#}
 		# Good / +
 		if = {
 			limit = {
@@ -312,7 +317,8 @@
 
 	is_single_location = yes
 
-	province_filter = all
+	province_filter = domicile_realm
+	#ai_province_filter = domicile_domain
 
 	ai_province_filter = capital
 
@@ -545,7 +551,7 @@
 					limit = { this = scope:host }
 					scope:activity = {
 						#Phase progression
-						progress_activity_phase_after = { months = 2 }
+						progress_activity_phase_after = { months = 3 }
 						#Loc
 						activity_location = { save_scope_as = location }
 					}
@@ -576,16 +582,16 @@
 			on_end = {
 				if = {
 					limit = { this = scope:host }
-					create_character_memory = {
-						type = completed_ks_cultivation
-					}
-					
-					scope:new_memory = {
-						set_variable = {
-							name = education_destination
-							value = scope:activity.activity_location
-						}
-					}
+					#create_character_memory = {
+					#	type = completed_ks_cultivation	#这里有BUG，未定义
+					#}
+					#
+					#scope:new_memory = {
+					#	set_variable = {
+					#		name = education_destination
+					#		value = scope:activity.activity_location
+					#	}
+					#}
 					#Resolve how how successful we were so we can bake that into the total reward
 					resolve_ks_cultivation_success_reward_effect = yes 
 					#Conclusion event

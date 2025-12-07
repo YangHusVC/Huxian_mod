@@ -338,12 +338,12 @@ ks_bed_games.0001 = {
 		first_valid = {
 			# I'm winning by miles.
 			triggered_desc = {
-				trigger = { var:ks_bg_current_score >= bg_relative_score_heavy_difference_threshold_value }
+				trigger = { var:ks_bg_current_score >= ks_bg_relative_score_heavy_difference_threshold_value }
 				desc = ks_bed_games.0001.desc.relative_victory.winning_heavily
 			}
 			# I'm winning.
 			triggered_desc = {
-				trigger = { var:ks_bg_current_score >= bg_relative_score_light_difference_threshold_value }
+				trigger = { var:ks_bg_current_score >= ks_bg_relative_score_light_difference_threshold_value }
 				desc = ks_bed_games.0001.desc.relative_victory.winning_somewhat
 			}
 			# We're essentially equal.
@@ -355,12 +355,12 @@ ks_bed_games.0001 = {
 			}
 			# I'm losing.
 			triggered_desc = {
-				trigger = { var:ks_bg_current_score <= bg_relative_score_heavy_difference_threshold_value }
+				trigger = { var:ks_bg_current_score <= ks_bg_relative_score_heavy_difference_threshold_value }
 				desc = ks_bed_games.0001.desc.relative_victory.losing_somewhat
 			}
 			# I'm losing by miles.
 			triggered_desc = {
-				trigger = { var:ks_bg_current_score <= bg_relative_score_light_difference_threshold_value }
+				trigger = { var:ks_bg_current_score <= ks_bg_relative_score_light_difference_threshold_value }
 				desc = ks_bed_games.0001.desc.relative_victory.losing_heavily
 			}
 		}
@@ -369,26 +369,26 @@ ks_bed_games.0001 = {
 			# Either of us could win.
 			triggered_desc = {
 				trigger = {
-					var:ks_bg_current_score >= bg_close_to_winning_threshold_value
-					scope:ks_bg_opponent.var:ks_bg_current_score >= bg_close_to_winning_threshold_value
+					var:ks_bg_current_score >= ks_bg_close_to_winning_threshold_value
+					scope:ks_bg_opponent.var:ks_bg_current_score >= ks_bg_close_to_winning_threshold_value
 				}
 				desc = ks_bed_games.0001.desc.actual_victory.both_close
 			}
 			# I could win.
 			triggered_desc = {
-				trigger = { var:ks_bg_current_score >= bg_close_to_winning_threshold_value }
+				trigger = { var:ks_bg_current_score >= ks_bg_close_to_winning_threshold_value }
 				desc = ks_bed_games.0001.desc.actual_victory.i_am_close
 			}
 			# They could win.
 			triggered_desc = {
-				trigger = { scope:ks_bg_opponent.var:ks_bg_current_score >= bg_close_to_winning_threshold_value }
+				trigger = { scope:ks_bg_opponent.var:ks_bg_current_score >= ks_bg_close_to_winning_threshold_value }
 				desc = ks_bed_games.0001.desc.actual_victory.they_are_close
 
 			}
 			# Sudden death is about to kick in.
 			triggered_desc = {
 				trigger = {
-					scope:ks_bg_defender.var:ks_bg_current_round >= bg_round_cap_value
+					scope:ks_bg_defender.var:ks_bg_current_round >= ks_bg_round_cap_value
 				}
 				desc = ks_bed_games.0001.desc.actual_victory.sudden_death
 			}
@@ -402,11 +402,11 @@ ks_bed_games.0001 = {
 				# Since we're processing a whole mess o'random valids here, and they're *all* fluff, we restrict this to AI only.
 				is_ai = no
 				# We let the other player be haughty by making them the tie-breaker.
+				#trigger_if = {
+				#	limit = { has_variable = ks_bg_gib_only_losing_locs }
+				#	always = yes
+				#}
 				trigger_if = {
-					limit = { has_variable = ks_bg_gib_only_losing_locs }
-					always = yes
-				}
-				trigger_else = {
 					var:ks_bg_current_score <= scope:ks_bg_opponent.var:ks_bg_current_score
 				}
 			}
@@ -542,11 +542,11 @@ ks_bed_games.0001 = {
 				# Since we're processing a whole mess o'random valids here, and they're *all* fluff, we restrict this to AI only.
 				is_ai = no
 				# We let the other player be haughty by making them the tie-breaker.
+				#trigger_if = {
+				#	limit = { has_variable = ks_bg_gib_only_winning_locs }#这是debug标志
+				#	always = yes
+				#}
 				trigger_if = {
-					limit = { has_variable = ks_bg_gib_only_winning_locs }#这是debug标志
-					always = yes
-				}
-				trigger_else = {
 					var:ks_bg_current_score > scope:ks_bg_opponent.var:ks_bg_current_score
 				}
 			}
@@ -688,8 +688,8 @@ ks_bed_games.0001 = {
 				scope:ks_bg_myself = {
 					NOT = { has_trait = humble }
 					OR = {
-						var:ks_bg_current_score >= bg_relative_score_heavy_difference_threshold_value
-						var:ks_bg_current_score >= bg_close_to_winning_threshold_value
+						var:ks_bg_current_score >= ks_bg_relative_score_heavy_difference_threshold_value
+						var:ks_bg_current_score >= ks_bg_close_to_winning_threshold_value
 					}
 				}
 			}
@@ -699,7 +699,7 @@ ks_bed_games.0001 = {
 			trigger = {
 				scope:ks_bg_myself = {
 					NOT = { has_trait = humble }
-					var:ks_bg_current_score >= bg_relative_score_light_difference_threshold_value
+					var:ks_bg_current_score >= ks_bg_relative_score_light_difference_threshold_value
 				}
 			}
   			animation = flirtation
@@ -714,7 +714,7 @@ ks_bed_games.0001 = {
 					NOT = { has_trait = humble }
 				}
 				scope:ks_bg_myself.var:ks_bg_current_score < scope:ks_bg_opponent.var:ks_bg_current_score
-				scope:ks_bg_myself.var:ks_bg_current_score <= bg_relative_score_heavy_difference_threshold_value
+				scope:ks_bg_myself.var:ks_bg_current_score <= ks_bg_relative_score_heavy_difference_threshold_value
 			}
   			animation = scheme
   		}
@@ -725,8 +725,8 @@ ks_bed_games.0001 = {
 				}
 				scope:ks_bg_myself.var:ks_bg_current_score < scope:ks_bg_opponent.var:ks_bg_current_score
 				OR = {
-					scope:ks_bg_myself.var:ks_bg_current_score <= bg_relative_score_light_difference_threshold_value
-					scope:ks_bg_opponent.var:ks_bg_current_score >= bg_close_to_winning_threshold_value
+					scope:ks_bg_myself.var:ks_bg_current_score <= ks_bg_relative_score_light_difference_threshold_value
+					scope:ks_bg_opponent.var:ks_bg_current_score >= ks_bg_close_to_winning_threshold_value
 				}
 			}
   			animation = ecstasy
@@ -1052,7 +1052,7 @@ ks_bed_games.0011 = {
 		## First we check scope:bg_defender.
 		if = {
 			limit = {
-				scope:ks_bg_defender.var:ks_bg_current_score > bg_winning_threshold_value
+				scope:ks_bg_defender.var:ks_bg_current_score > ks_bg_winning_threshold_value
 				scope:ks_bg_defender.var:ks_bg_current_score >= scope:ks_bg_attacker.var:ks_bg_current_score
 			}
 			scope:ks_bg_defender = { save_scope_as = ks_bg_victor }
@@ -1066,7 +1066,7 @@ ks_bed_games.0011 = {
 		## Then scope:bg_attacker.
 		else_if = {
 			limit = {
-				scope:ks_bg_attacker.var:ks_bg_current_score > bg_winning_threshold_value
+				scope:ks_bg_attacker.var:ks_bg_current_score > ks_bg_winning_threshold_value
 				scope:ks_bg_attacker.var:ks_bg_current_score > scope:ks_bg_defender.var:ks_bg_current_score
 			}
 			scope:ks_bg_attacker = { save_scope_as = ks_bg_victor }
@@ -1080,7 +1080,7 @@ ks_bed_games.0011 = {
 		## Then see if we're above the round limit and should default.
 		else_if = {
 			limit = {
-				scope:ks_bg_defender.var:ks_bg_current_round >= bg_round_cap_value
+				scope:ks_bg_defender.var:ks_bg_current_round >= ks_bg_round_cap_value
 			}
 			scope:ks_bg_defender = { save_scope_as = ks_bg_victor }
 			scope:ks_bg_attacker = { save_scope_as = ks_bg_loser }
@@ -1172,7 +1172,7 @@ ks_bed_games.0021 = {
 ks_bed_games.0031 = {
 	type = character_event
 	window = duel_event
-	title = bed_games.0031.t
+	title = ks_bed_games.0031.t
 	desc = {
 		triggered_desc = { # This can be expanded upon with further content if desired, see MR/TIT-34157 comments for more details
 			trigger = { always = yes }
@@ -1332,9 +1332,9 @@ ks_bed_games.0031 = {
 		# Display ending type.
 		ks_bg_victor_end_result_tooltip_effect = yes
 
-		stress_impact = {
-			base = minor_stress_impact_gain
-		}
+		#stress_impact = {
+		#	base = minor_stress_impact_gain
+		#}
 		ai_chance = {
 			base = 100
 			ai_value_modifier = {
@@ -1499,9 +1499,9 @@ ks_bed_games.0041 = {
 		# Display ending type.
 		ks_bg_loser_end_result_tooltip_effect = yes
 
-		stress_impact = {
-			base = minor_stress_impact_loss
-		}
+		#stress_impact = {
+		#	base = minor_stress_impact_loss
+		#}
 		ai_chance = {
 			base = 100
 			ai_value_modifier = {
@@ -1513,38 +1513,5 @@ ks_bed_games.0041 = {
 
 }
 
-##################################################
-# Playing Chess
-# by Ewan Cowhig Croft
-# 0121 - 0140
-##################################################
 
-#	Follow-up event.
-ks_perk_interaction.0121 = {
-	hidden = yes
-
-	immediate = {
-		# We don't bother with a delay here because there's no risk of death, and we want to transfer counties and such immediately.
-		# Send out a toast to the victor.
-		scope:ks_bg_victor = {
-			send_interface_toast = {
-				title = ks_perk_interaction.0122.victor_toast.t
-				left_icon = scope:ks_bg_victor
-				right_icon = scope:ks_bg_loser
-				show_as_tooltip = { ks_perk_interaction_0122_apply_effects_effect = yes }
-			}
-		}
-		# And to the loser.
-		scope:ks_bg_loser = {
-			send_interface_toast = {
-				title = ks_perk_interaction.0122.loser_toast.t
-				left_icon = scope:ks_bg_loser
-				right_icon = scope:ks_bg_victor
-				show_as_tooltip = { ks_perk_interaction_0122_apply_effects_effect = yes }
-			}
-		}
-		# Then execute the actual effects.
-		ks_perk_interaction_0122_apply_effects_effect = yes
-	}
-}
 
