@@ -36,7 +36,7 @@
  ks_mod_weaken_effect_of_huxian_blood_decision_confirm: "I Will Try"
  ks_mod_weaken_effect_of_huxian_blood_decision_tooltip: "You will attempt to weaken the influence of your Fox Spirit blood. This does not affect heredity."
  ks_mod_events.0002.t: "Attempt to Suppress Fox Spirit Blood"
- ks_mod_events.0002.desc: "You arrive at the temple of [realm_priest.GetTitledFirstName].\n“I’ve had enough! I am human! I no longer want to be seen as a monster. I will do anything to diminish the influence of my Fox Spirit blood!”\n[realm_priest.GetFirstNameNoTooltip] grins slyly and offers several options:\n“I can perform a grand ritual to banish the Fox Spirit from your body. It will be expensive.”\n“Or you may buy this… ah, amulet. It works only for a time. You must return each year for renewal, and after ten years, you will need a new one.”"
+ ks_mod_events.0002.desc: "You arrive at the temple of [realm_priest.GetTitledFirstName].\n“I’ve had enough! I am human! I no longer want to be seen as a monster. I will do anything to diminish the influence of my Fox Spirit blood!”\n[realm_priest.GetFirstNameNoTooltip] grins slyly and offers several options:\n“I can perform a grand ritual to banish the Spirit of Fox from your body. It will be expensive.”\n“Or you may buy this… ah, amulet. It works only for a time. You must return each year for renewal, and after ten years, you will need a new one.”"
  ks_mod_events.0002.a: "Perform the ritual."
  ks_mod_events.0002.a.tt: "This is very expensive."
  ks_mod_events.0002.b: "Perhaps the amulet is better."
@@ -46,7 +46,7 @@
  ks_mod_events.0003.t: "Attempt to Suppress Fox Spirit Blood"
  ks_mod_events.0003.desc: "On your way back, an old person calls out to you. The fox ears atop [fox_spirit.GetHerHis] head reveal a Fox Spirit:\n“Child, why reject your Fox Spirit blood? Embrace it. Life as a Fox Spirit is carefree and liberating.”"
  ks_mod_events.0003.a: "Perhaps it is so."
- ks_mod_events.0003.a.tt: "You begin the path of Fox Spirit cultivation."
+ ks_mod_events.0003.a.tt: "You begin the path of cultivation as a Fox Spirit ."
  ks_mod_events.0003.b: "No! Never!"
  ks_mod_events.0003.b.tt: "You run away—just as you flee from your own heritage."
 

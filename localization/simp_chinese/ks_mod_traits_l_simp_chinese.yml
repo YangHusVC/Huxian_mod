@@ -1,4 +1,4 @@
-﻿﻿l_simp_chinese:
+﻿l_simp_chinese:
  #DECISION_ON_COOLDOWN: "@warning_icon! #X $DECISION_NAME$不可用，直至[DATE.GetStringLong]#!"
  trait_huxian_female: "狐仙血脉"
  trait_huxian: "狐仙血脉"
