@@ -1,20 +1,24 @@
-狐仙 (ver. 1.0.0)
+狐仙 (ver. 1.0.9)
 
 [h1]为CK3的世界引入了一种新的幻想种族——狐仙/狐狸精[/h1]
 
 
-[h1]V1.0更新——狐仙修炼：[/h1]
+[h1]V1.1更新——狐仙外观重置：[/h1]
 
-[h2]V1.0.0 update[/h2]
-此版本引入了狐仙修炼相关机制，为狐仙及其融合文化的角色增加了新的活动、交互和事件。
+[h2]V1.0.9 update[/h2]
+此版本适配了CK3 1.19，重置了狐仙的外观，及进行了一些平衡调整。
 
-对于想成为强大狐仙的野心勃勃的玩家，可以通过修炼活动、狐仙间的双修提升经验，获得能力、声誉、健康等方面的巨大增益；
+调整了狐仙的默认角色DNA，内置了"东亚女性美化"MOD的基因（已征得作者同意），使得默认角色更好看
 
-对于喜爱角色扮演的安于现状的玩家，新的文化设置将允许更容易地创建狐仙融合文化，保持狐仙文化的所有特色，拓展了自由度；
+设置了一个游戏规则选项，可以选择狐仙角色是采用随机任何发型还是中华发型
 
-此外还允许对任何符合性取向的角色发动”狐仙双修“交互，允许附身特定的角色并与之开展床上战斗（小游戏）。
+增加了一些狐仙文化默认的家族名和名字
 
-对于仅像保留狐仙血脉特质而不想转变文化的玩家，增加了决议，可以部分抵消狐仙血脉的负面影响。
+待完成：
+
+狐狸尾巴的模型，已经在做了。我打算使用P社马的模型改一下，不过这样我能先得到一个马尾巴和马耳的模型，如果有人想要马娘模组，欢迎在评论区告诉我
+
+一个小决议，可以花费狐仙修炼的经验来换取增益，不过也请小心走火入魔
 
 
 [h2]特色：[/h2]
@@ -42,16 +46,10 @@
 [h3]5.为什么狐仙修炼特质最高是“八尾”[/h3]
 因为“九尾”代表着极为强大的狐仙，在未来版本中将允许你踏上更为艰巨的成为九尾狐仙之路
 
-[h3]S1.MOD还会继续更新新内容吗[/h3]
-MOD将持续增添新的内容，至少包含两次大的更新
-1.1.0版本将细化你（包括作为人类的情况）与狐仙的关系等级，并允许通过约会等活动实现人妖之恋
-1.2.0版本将允许你成为“最伟大的狐”——九尾狐，以及引入一位狐仙伟大征服者（在传说中？她活跃于CK3的时期）
-此外将持续进行内容增加和细化，美化调整等工作，美化包括引入多种狐耳、狐狸尾巴和狐仙文化专属基因库等
-
-[h3]S2.我遇到了问题，并希望帮助MOD改进，但不知道该怎么做/在评论区难以准确描述问题[/h3]
+[h3]S1.我遇到了问题，并希望帮助MOD改进，但不知道该怎么做/在评论区难以准确描述问题[/h3]
 感谢！如果评论区难以描述你遇到的问题，您可以发送：报错的详细描述，图片，同时启用的MOD，以及~\Documents\Paradox Interactive\Crusader Kings III\logs下的相关文件（最后一项非常推荐）
 
-[h3]S3.联系作者和讨论[/h3]
+[h3]S2.联系作者和讨论[/h3]
 邮箱：1748143691@qq.com
 论坛：https://tieba.baidu.com/p/10089548149?pid=152690624513&cid=0#152690624513
 
@@ -66,112 +64,109 @@ MOD将持续增添新的内容，至少包含两次大的更新
 [h2]致谢[/h2]
 狐狸耳朵的模型是基于他人制作的猫耳模型修改得到，猫耳模组直接来自创意工坊的Catnip Kings: Elder Kings 2 Edition (Outdated)，该模组来自loverslab的stalindlrp，猫耳模型由AmishCyborg制作
 感谢stalindlrp和AmishCyborg的工作！
+狐仙文化的基因组来自[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3035543804 ]东亚女性美化Oriental Beauty[/url]模组，感谢雪里圣下和其它贡献者
 
-[h2]更新内容(v1.0.0)[/h2]
-“狐仙修炼”活动及事件链
-“狐仙双修”交互及事件链
-“狐仙修炼”特质
-“消除狐仙血脉的影响”决议
-狐仙文化调整，修改了传统，新增“狐仙认同”传统，现在狐仙文化可以剥夺继承权、成为冒险者了
-修改了狐仙文化的基因池
-新增波斯狐仙文化，用于调试
-“狐仙血脉”现在是正面特质
-“听故事”决议额外产生一位符合性取向的狐仙可供招募，优化了人物生成机制
-优化MOD内存占用
+[h2]更新内容(v1.0.9)[/h2]
+调整了狐仙的默认角色DNA，内置了"东亚女性美化"MOD的基因
+设置了一个游戏规则选项，可以选择狐仙角色是采用随机任何发型还是中华发型
+增加了一些狐仙文化默认的家族名和名字
+略微缩短了狐仙修炼活动的时间
+为狐仙文化添加了默认科技
+优化了部分语言的本地化
 
 
-Fox Spirit (ver. 1.0.0)
+Fox Spirit (ver. 1.0.9)
 
-[h1]Introduces a New Fantasy Race to CK3 — Fox Spirits / Kitsune[/h1]
+[h1]Introduces a New Fantasy Race to CK3 — Fox Spirits/Huxian[/h1]
 
-[h1]V1.0 Update — Fox Spirit Cultivation:[/h1]
 
-[h2]V1.0.0 update[/h2]
-This version introduces fox spirit cultivation mechanics, adding new activities, interactions, and events for fox spirits and characters with hybrid cultures.
+[h1]V1.1 Update — Fox Spirit Appearance Rework:[/h1]
 
-For ambitious players aiming to become powerful fox spirits, you can gain massive benefits to abilities, reputation, and health through cultivation activities and dual cultivation with other fox spirits.
+[h2]V1.0.9 update[/h2]
+This version is compatible with CK3 1.19. It reworks the appearance of Fox Spirits and includes several balance adjustments.
 
-For roleplay-focused players who prefer a stable experience, the new cultural settings make it easier to create a hybrid fox spirit culture, preserving all fox spirit cultural traits while expanding freedom.
+The default Fox Spirit DNA has been adjusted, integrating genes from the "Oriental Beauty" mod (used with permission), making default characters more visually appealing.
 
-Additionally, the “Fox Spirit Dual Cultivation” interaction can be used on any character of a compatible orientation, allowing possession of specific characters and engaging in a mini-game battle in bed.
+A new game rule has been added, allowing you to choose whether Fox Spirit characters use all hairstyles randomly or only Chinese hairstyles.
 
-For players who only wish to retain fox spirit bloodline traits without changing culture, new resolutions are available to partially offset the negative effects of fox spirit lineage.
+Additional default dynasty names and given names have been added for Fox Spirit culture.
+
+To be completed:
+
+Fox tail model — currently in development. I plan to modify Paradox horse models, which will initially result in horse tails and ears. If anyone is interested in a “horse girl/Umamusume” mod, mention it in the comments, please.
+
+A minor decision that allows you to spend Fox Spirit Cultivation experience for bonuses — but beware of cultivation deviation.
+
 
 [h2]Features:[/h2]
 
-Adds the fox spirit, a legendary creature from Chinese/East Asian mythology, including fox spirit culture and unique traits.
+Adds the Fox Spirit, a legendary creature from Chinese/East Asian mythology, including Fox Spirit culture and unique traits.
 
-New activities, character interactions, several decisions, and dozens of events covering recruitment of fox spirit courtiers, cultivation, and possession of opposite-sex characters to absorb vital energy.
+New activities, character interactions, several decisions, and dozens of events covering recruitment of Fox Spirit courtiers, cultivation, and possession of opposite-sex characters to absorb vital energy.
 
-Adds a new head accessory — fox ears — bound to characters with fox spirit culture/traits, but also wearable by normal characters via the barber interface.
+Adds a new head accessory — fox ears — bound to characters with Fox Spirit culture/traits, but also wearable by normal characters via the barber interface.
+
 
 [h2]Q&A[/h2]
 
-[h3]1. How do I obtain a fox spirit?[/h3]
+[h3]1. How do I obtain a Fox Spirit?[/h3]
 Look for the “Listen to a Story” decision; clicking it will trigger the relevant event.
 
-[h3]2. How do I make my offspring fox spirits?[/h3]
-The fastest method in the current version is to have children with a character who has the “Fox Spirit Bloodline” trait (usually a fox spirit). Offspring have a chance to inherit the trait, and children with “Fox Spirit Bloodline” can use a decision to convert their culture.
+[h3]2. How do I make my offspring Fox Spirits?[/h3]
+The fastest method in the current version is to have children with a character who has the “Fox Spirit Bloodline” trait (usually a Fox Spirit). Offspring have a chance to inherit the trait, and children with “Fox Spirit Bloodline” can use a decision to convert their culture.
 
-[h3]3. I have the fox spirit trait but haven’t converted to fox spirit culture. Can I cultivate?[/h3]
-Yes! As long as you have the “Fox Spirit Cultivation” trait, you can engage in all fox spirit activities and interactions, though it may be more challenging for your situation.
-When a fox spirit uses the “Dual Cultivation” interaction on you, completing the mini-game grants the “Fox Spirit Cultivation” trait.
+[h3]3. I have Fox Spirit traits but haven’t converted to Fox Spirit culture. Can I cultivate?[/h3]
+Yes! As long as you have the “Fox Spirit Cultivation” trait, you can engage in all Fox Spirit activities and interactions, though it may be more challenging.
+
+When a Fox Spirit uses the “Dual Cultivation” interaction on you, completing the mini-game grants the “Fox Spirit Cultivation” trait.
+
 Additionally, using the “Attempt to Remove Fox Spirit Bloodline Effects” decision and choosing to do nothing has a small chance to trigger a follow-up event granting the “Fox Spirit Cultivation” trait.
 
-[h3]4. About hybrid fox spirit cultures[/h3]
-Make sure to incorporate the “Fox Spirit Identity” cultural tradition to ensure the hybrid culture retains all features of fox spirit culture (e.g., fox ears, cultivation activities). “Fox Spirit Identity” can only be obtained by merging cultures that include this tradition.
+[h3]4. About hybrid Fox Spirit cultures[/h3]
+Make sure to include the “Fox Spirit Identity” cultural tradition to ensure the hybrid culture retains all features of Fox Spirit culture (e.g., fox ears, cultivation activities). This tradition can only be obtained by hybridizing with a culture that already has it.
 
-[h3]5. Why is “Eight Tails” the maximum for the fox spirit cultivation trait?[/h3]
-Because “Nine Tails” represents an extremely powerful fox spirit. Future versions will allow players to pursue the more challenging path to become a Nine-Tailed Fox Spirit.
+[h3]5. Why is “Eight Tails” the maximum for the Fox Spirit cultivation trait?[/h3]
+Because “Nine Tails” represents an extremely powerful Fox Spirit. Future versions will allow players to pursue the more challenging path to become a Nine-Tailed Fox Spirit.
 
-[h3]S1. Will the MOD continue to receive updates?[/h3]
-The MOD will continue to add new content, including at least two major updates:
+[h3]S1. I encountered an issue and want to help improve the MOD, but can’t describe it clearly[/h3]
+Thank you! If the issue is difficult to describe in comments, please provide: a detailed description of the error, screenshots, active MODs, and relevant files from ~\Documents\Paradox Interactive\Crusader Kings III\logs (highly recommended).
 
-Version 1.1.0 will refine relationships between you (including as a human) and fox spirits, allowing for human-demon romance through dating and other activities.
-
-Version 1.2.0 will allow you to become the “Greatest Fox” — the Nine-Tailed Fox — and introduce a legendary fox spirit conqueror active during the CK3 era.
-Additionally, the MOD will continue content expansions, fine-tuning, and aesthetic improvements, including multiple fox ears, fox tails, and a fox spirit-exclusive gene pool.
-
-[h3]S2. I encountered an issue and want to help improve the MOD, but don’t know how to describe it properly[/h3]
-Thank you! If the issue is hard to describe in comments, you can send: a detailed description of the error, screenshots, active MODs, and relevant files from ~\Documents\Paradox Interactive\Crusader Kings III\logs (highly recommended).
-
-[h3]S3. Contact and Discussion[/h3]
-Email: 1748143691@qq.com
-
+[h3]S2. Contact and Discussion[/h3]
+Email: 1748143691@qq.com  
 Forum: https://tieba.baidu.com/p/10089548149?pid=152690624513&cid=0#152690624513
+
 
 [h2]Compatibility[/h2]
 Conflicts may occur with other outfit MODs, especially those adding accessory headwear (e.g., fox ears may not display).
+
 If issues arise, try adjusting the MOD load order.
+
 
 [h2]Translations[/h2]
 Currently available in Chinese, English, Russian, French, Japanese, and Korean (all non-Chinese versions are AI translations). Better human translations are welcome.
 
+
 [h2]Acknowledgements[/h2]
-The fox ear model is adapted from a cat ear model originally created by others. The original Catnip Kings: Elder Kings 2 Edition (Outdated) MOD is from loverslab (stalindlrp), and the cat ear model was made by AmishCyborg.
+The fox ear model is adapted from an existing cat ear model. The original Catnip Kings: Elder Kings 2 Edition (Outdated) MOD is from loverslab (stalindlrp), and the cat ear model was created by AmishCyborg.
+
 Thanks to stalindlrp and AmishCyborg for their work!
 
-[h2]Changelog (v1.0.0)[/h2]
+Fox Spirit cultural DNA is based on the "Oriental Beauty" mod. Thanks to 雪里圣下 and other contributors.
 
-“Fox Spirit Cultivation” activities and event chain
 
-“Fox Spirit Dual Cultivation” interaction and event chain
+[h2]Changelog (v1.0.9)[/h2]
 
-“Fox Spirit Cultivation” trait
+Adjusted default Fox Spirit DNA, integrating genes from the "Oriental Beauty" mod
 
-“Remove Fox Spirit Bloodline Effects” decision
+Added a game rule for hairstyle selection (all vs Chinese-only)
 
-Fox Spirit culture adjustments, added “Fox Spirit Identity” tradition; fox spirit culture can now disinherit heirs and become adventurers
+Added more default Fox Spirit names and dynasties
 
-Fox spirit gene pool updated
+Slightly reduced Fox Spirit cultivation activity duration
 
-Added Persian fox spirit culture for testing
+Added default innovations for Fox Spirit culture
 
-“Fox Spirit Bloodline” is now a positive trait
-
-“Listen to a Story” decision can recruit an orientation-compatible fox spirit; character generation optimized
-
-Improved MOD memory usage and removed unnecessary content
+Improved localization in several languages
 
 
 

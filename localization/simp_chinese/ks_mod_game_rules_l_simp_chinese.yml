@@ -1,0 +1,9 @@
+﻿l_simp_chinese:
+ #DECISION_ON_COOLDOWN: "@warning_icon! #X $DECISION_NAME$不可用，直至[DATE.GetStringLong]#!"
+ rule_huxian_hairstyles: "狐仙种族发型"
+ setting_huxian_all_hairstyles: "所有发型"
+ setting_huxian_all_hairstyles_desc: "会平等地应用现存的所有发型，通常会带来更好的视觉体验。融合文化不受影响"
+ setting_huxian_chinese_hairstyles: "中华发型"
+ setting_huxian_chinese_hairstyles_desc: "仅使用中华发型，更接近原始设定，但美观度可能不如前者。融合文化不受影响"
+
+

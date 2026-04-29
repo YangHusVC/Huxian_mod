@@ -1,0 +1,7 @@
+﻿l_russian:
+ #DECISION_ON_COOLDOWN: "@warning_icon! #X $DECISION_NAME$ недоступно до [DATE.GetStringLong]#!"
+ rule_huxian_hairstyles: "Настройки причёсок Хусянь"
+ setting_huxian_all_hairstyles: "Все причёски"
+ setting_huxian_all_hairstyles_desc: "Равномерно применяет все существующие причёски, обычно обеспечивая лучший визуальный результат. Гибридные культуры не затрагиваются."
+ setting_huxian_chinese_hairstyles: "Китайские причёски"
+ setting_huxian_chinese_hairstyles_desc: "Используются только китайские причёски. Ближе к оригинальной задумке, но может выглядеть хуже, чем предыдущий вариант. Гибридные культуры не затрагиваются."

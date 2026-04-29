@@ -1,0 +1,116 @@
+﻿
+
+hairstyles_ksmod = {
+
+	usage = game
+	selection_behavior = weighted_random
+
+
+	huxian_all_hairstyles = { 
+		dna_modifiers = {
+			accessory = {
+				mode = add
+				gene = hairstyles
+				template = all_hairstyles #tgp_chinese_hairstyles
+				range = { 0 1 } # For the randomness to work correctly
+			}
+		}   
+		weight = {
+			base = 0
+			modifier = {
+				add = 150
+				OR = {
+					has_gene = {
+						category = gene_hair_type
+						template = hair_straight_thin_beard
+					}
+					has_gene = {
+						category = gene_hair_type
+						template = hair_straight
+					}
+					has_gene = {
+						category = gene_hair_type
+						template = hair_wavy
+					}
+				}
+				#portrait_fox_ears_trigger = {
+				#	CULTURE_FLAG = huxian
+				#}
+				scope:culture = culture:huxian
+				has_game_rule = huxian_all_hairstyles
+			}
+		}
+	}
+	
+	huxian_chinese_hairstyles = {
+		dna_modifiers = {
+			accessory = {
+				mode = add
+				gene = hairstyles
+				template = tgp_chinese_hairstyles
+				range = { 0 1 } # For the randomness to work correctly
+			}
+		}   
+		weight = {
+			base = 0
+			modifier = {
+				add = 150
+				OR = {
+					has_gene = {
+						category = gene_hair_type
+						template = hair_straight_thin_beard
+					}
+					has_gene = {
+						category = gene_hair_type
+						template = hair_straight
+					}
+					has_gene = {
+						category = gene_hair_type
+						template = hair_wavy
+					}
+				}
+				#portrait_fox_ears_trigger = {
+				#	CULTURE_FLAG = huxian
+				#}
+				scope:culture = culture:huxian
+				has_game_rule = huxian_chinese_hairstyles
+			}
+		}
+	}
+	
+	#huxian_japanese_hairstyles = {
+	#	dna_modifiers = {
+	#		accessory = {
+	#			mode = add
+	#			gene = hairstyles
+	#			template = tgp_japanese_high_nobility_hairstyles
+	#			range = { 0 1 } # For the randomness to work correctly
+	#		}
+	#	}   
+	#	weight = {
+	#		base = 0
+	#		modifier = {
+	#			add = 150
+	#			OR = {
+	#				has_gene = {
+	#					category = gene_hair_type
+	#					template = hair_straight_thin_beard
+	#				}
+	#				has_gene = {
+	#					category = gene_hair_type
+	#					template = hair_straight
+	#				}
+	#				has_gene = {
+	#					category = gene_hair_type
+	#					template = hair_wavy
+	#				}
+	#			}
+	#			portrait_fox_ears_trigger = {
+	#				CULTURE_FLAG = huxian
+	#			}
+	#			has_game_rule = huxian_japanese_hairstyles
+	#		}
+	#	}
+	#}
+
+}

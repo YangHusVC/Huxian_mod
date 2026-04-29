@@ -144,9 +144,27 @@ accessory_genes = {
 				girl = female
 
 			}
-		
-			fox_ears = {
+			
+			ccp5_bishop_mitre = {
 				index = 10
+				male = {
+					1 = m_headgear_ccp5_western_war_nob_crest_01
+					1 = m_headgear_ccp5_western_war_nob_crest_02
+					1 = m_headgear_ccp5_western_war_nob_crestEra3_01
+					1 = m_headgear_ccp5_western_war_nob_crestEra3_02
+				}
+				female = {
+					1 = f_headgear_ccp5_western_war_nob_crest_01
+					1 = f_headgear_ccp5_western_war_nob_crest_02
+					1 = f_headgear_ccp5_western_war_nob_crestEra3_01
+					1 = f_headgear_ccp5_western_war_nob_crestEra3_02
+				}
+				boy = male
+				girl = female
+			}
+			
+			fox_ears = {
+				index = 11
 				male = { 1 = fox_ears_m_01 }
 				female = { 1 = fox_ears_01 }
 				boy = male

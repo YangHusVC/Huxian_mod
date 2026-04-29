@@ -1,0 +1,9 @@
+﻿l_english:
+ #DECISION_ON_COOLDOWN: "@warning_icon! #X $DECISION_NAME$ is unavailable until [DATE.GetStringLong]#!"
+ rule_huxian_hairstyles: "Huxian Hairstyle Options"
+ setting_huxian_all_hairstyles: "All Hairstyles"
+ setting_huxian_all_hairstyles_desc: "Applies all existing hairstyles equally, usually resulting in a better visual experience. Hybrid cultures are not affected."
+ setting_huxian_chinese_hairstyles: "Chinese Hairstyles"
+ setting_huxian_chinese_hairstyles_desc: "Uses only Chinese hairstyles, closer to the original design, but may be less visually appealing than the former. Hybrid cultures are not affected."
+
+

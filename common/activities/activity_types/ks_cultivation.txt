@@ -551,7 +551,7 @@
 					limit = { this = scope:host }
 					scope:activity = {
 						#Phase progression
-						progress_activity_phase_after = { months = 3 }
+						progress_activity_phase_after = { days = 75 }
 						#Loc
 						activity_location = { save_scope_as = location }
 					}

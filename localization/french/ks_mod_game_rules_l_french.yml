@@ -1,0 +1,7 @@
+﻿l_french:
+ #DECISION_ON_COOLDOWN: "@warning_icon! #X $DECISION_NAME$ est indisponible jusqu’au [DATE.GetStringLong]#!"
+ rule_huxian_hairstyles: "Options de coiffures Huxian"
+ setting_huxian_all_hairstyles: "Toutes les coiffures"
+ setting_huxian_all_hairstyles_desc: "Applique équitablement toutes les coiffures existantes, offrant généralement une meilleure expérience visuelle. Les cultures hybrides ne sont pas affectées."
+ setting_huxian_chinese_hairstyles: "Coiffures chinoises"
+ setting_huxian_chinese_hairstyles_desc: "Utilise uniquement des coiffures chinoises, plus proches de la conception originale, mais potentiellement moins esthétiques que l’option précédente. Les cultures hybrides ne sont pas affectées."

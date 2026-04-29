@@ -1,0 +1,229 @@
+ks10 = {
+	template = "asian"
+	using = "huxian"
+
+	skin_color = { 100 = { 0.3 0.3 0.5 0.38 } } 
+	eye_color = {
+		# # Brown
+		# 60 = { 0.05 0.7 0.35 1.0 }
+		# Black
+		60 = { 0.05 0.95 0.35 1.0 }
+		 4 = { 1.0 0.3 1.0 0.3 }
+		 4 = { 0.0 0.3 0.0 0.3 }
+	}
+	hair_color = {
+		# Blonde
+		# 10 = { 0.25 0.2 0.75 0.55 }
+		# Brown
+		2 = { 0.65 0.7 0.9 1.0 }
+		# # Red
+		# 10 = { 0.85 0.0 1.0 0.5 }
+		# Black
+		98 = { 0.01 0.95 0.5 0.99 }
+		 8 = { 0.01 0.01 0.01 0.01 }
+	}
+
+    expression_forehead_wrinkles = {
+        10 = {  name = forehead_wrinkles_01             range = { 0.0 0.1 }     }
+        10 = {  name = forehead_wrinkles_02             range = { 0.0 0.1 }     }
+        10 = {  name = forehead_wrinkles_03             range = { 0.0 0.1 }     }
+    } 
+
+gene_chin_forward = { 10 = { name = chin_forward_pos range = { 0.70156 0.74156 } } }
+gene_chin_height = { 10 = { name = chin_height_neg range = { 0.21921 0.25921 } } }
+gene_chin_width = { 10 = { name = chin_width_pos range = { 0.57215 0.61215 } } }
+
+gene_eye_angle = { 10 = { name = eye_angle_neg range = { 0.48078 0.64078 } } } # 保持
+gene_eye_depth = { 10 = { name = eye_depth_pos range = { 0.19843 0.35843 } } } # 保持
+gene_eye_height = { 10 = { name = eye_height_pos range = { 0.37608 0.41608 } } }
+gene_eye_distance = { 10 = { name = eye_distance_pos range = { 0.51216 0.67216 } } } # 保持
+gene_eye_shut = { 10 = { name = eye_shut_pos range = { 0.66118 0.82118 } } } # 保持
+
+gene_forehead_angle = { 10 = { name = forehead_angle_pos range = { 0.69373 0.73373 } } }
+gene_forehead_brow_height = { 10 = { name = forehead_brow_height_pos range = { 0.15686 0.31373 } } } # 保持
+gene_forehead_roundness = { 10 = { name = forehead_roundness_pos range = { 0.82314 0.86314 } } }
+gene_forehead_width = { 10 = { name = forehead_width_pos range = { 0.48588 0.52588 } } }
+gene_forehead_height = { 10 = { name = forehead_height_neg range = { 0.54863 0.58863 } } }
+
+gene_head_height = { 10 = { name = head_height_pos range = { 0.72118 0.76118 } } }
+gene_head_width = { 10 = { name = head_width_neg range = { 0.48980 0.52980 } } }
+gene_head_profile = { 10 = { name = head_profile_neg range = { 0.19569 0.23569 } } }
+gene_head_top_height = { 10 = { name = head_top_height_neg range = { 0.40745 0.44745 } } }
+gene_head_top_width = { 10 = { name = head_top_width_pos range = { 0.45843 0.49843 } } }
+
+gene_jaw_angle = { 10 = { name = jaw_angle_neg range = { 0.89 0.93 } } }
+gene_jaw_forward = { 10 = { name = jaw_forward_neg range = { 0.30157 0.34157 } } }
+gene_jaw_height = { 10 = { name = jaw_height_pos range = { 0.25843 0.29843 } } }
+gene_jaw_width = { 10 = { name = jaw_width_pos range = { 0.39176 0.43176 } } }
+
+gene_mouth_corner_depth = { 10 = { name = mouth_corner_depth_neg range = { 0.26902 0.42902 } } } # 保持
+gene_mouth_corner_height = { 10 = { name = mouth_corner_height_neg range = { 0.43765 0.59765 } } } # 保持
+gene_mouth_forward = { 10 = { name = mouth_forward_neg range = { 0.33961 0.49961 } } } # 保持
+
+gene_mouth_height = { 10 = { name = mouth_height_neg range = { 0.41137 0.45137 } } }
+gene_mouth_width = { 10 = { name = mouth_width_neg range = { 0.29765 0.33765 } } }
+gene_mouth_upper_lip_size = { 10 = { name = mouth_upper_lip_size_pos range = { 0.41921 0.45921 } } }
+gene_mouth_lower_lip_size = { 10 = { name = mouth_lower_lip_size_pos range = { 0.57608 0.61608 } } }
+
+gene_mouth_open = { 10 = { name = mouth_open_pos range = { 0.0 0.2 } } } # 保持
+    gene_neck_length = {
+        20 = { name = neck_length_pos    range = { 0.43 0.51 }    }
+        50 = { name = neck_length_pos    range = { 0.51 0.68 }    }
+    }
+    gene_neck_width = {
+        10 = { name = neck_width_neg    range = { 0.06 0.11 }    }
+    }
+    gene_bs_cheek_forward = {
+        15 = { name = cheek_forward_neg    range = { 0.0 0.2 }    }
+        40 = { name = cheek_forward_pos    range = { 0.0 0.4 }    }
+        15 = { name = cheek_forward_pos    range = { 0.4 0.6 }    }
+    }
+    gene_bs_cheek_height = {
+        20 = { name = cheek_height_neg    range = { 0.0 0.7 }    }
+        20 = { name = cheek_height_pos    range = { 0.0 0.8 }    }
+    }
+    gene_bs_cheek_width = {
+        30 = { name = cheek_width_neg    range = { 0.0 0.2 }    }
+        60 = { name = cheek_width_pos    range = { 0.0 0.4 }    }
+        10 = { name = cheek_width_pos    range = { 0.4 0.5 }    }
+    }
+    gene_bs_ear_outward = {
+        10 = { name = ear_outward_pos    range = { 0.0 0.18 }    }     
+    }
+gene_bs_eye_corner_depth = { 10 = { name = eye_corner_depth_neg range = { 0.39451 0.55451 } } }
+gene_bs_eye_fold_shape = { 10 = { name = eye_fold_shape_neg range = { 0.81020 0.97020 } } }
+gene_bs_eye_size = { 10 = { name = eye_size_pos range = { 0.26118 0.42118 } } }
+gene_bs_eye_upper_lid_size = { 10 = { name = eye_upper_lid_size_neg range = { 0.26902 0.42902 } } }
+gene_bs_forehead_brow_curve = { 10 = { name = forehead_brow_curve_neg range = { 0.92000 1.00000 } } }
+gene_bs_forehead_brow_forward = { 10 = { name = forehead_brow_forward_neg range = { 0.00000 0.10745 } } }
+gene_bs_forehead_brow_inner_height = { 10 = { name = forehead_brow_inner_height_pos range = { 0.70039 0.86039 } } }
+gene_bs_forehead_brow_outer_height = { 10 = { name = forehead_brow_outer_height_pos range = { 0.73961 0.89961 } } }
+gene_bs_forehead_brow_width = { 10 = { name = forehead_brow_width_neg range = { 0.00000 0.14667 } } }
+gene_bs_jaw_def = { 10 = { name = jaw_def_neg range = { 0.4745 0.4745 } } }
+gene_bs_mouth_lower_lip_def = { 10 = { name = mouth_lower_lip_def_pos range = { 0.58667 0.74667 } } }
+gene_bs_mouth_lower_lip_full = { 10 = { name = mouth_lower_lip_full_neg range = { 0.00235 0.16235 } } }
+gene_bs_mouth_lower_lip_pad = { 10 = { name = mouth_lower_lip_pad_neg range = { 0.22980 0.38980 } } }
+gene_bs_mouth_lower_lip_width = { 10 = { name = mouth_lower_lip_width_pos range = { 0.55294 0.55294 } } }
+gene_bs_mouth_philtrum_def = { 10 = { name = mouth_philtrum_def_pos range = { 0.00000 0.08000 } } }
+gene_bs_mouth_philtrum_shape = { 10 = { name = mouth_philtrum_shape_pos range = { 0.01804 0.17804 } } }
+gene_bs_mouth_philtrum_width = { 10 = { name = mouth_philtrum_width_neg range = { 0.00000 0.10353 } } }
+gene_bs_mouth_upper_lip_def = { 10 = { name = mouth_upper_lip_def_pos range = { 0.75922 0.91922 } } }
+gene_bs_mouth_upper_lip_full = { 10 = { name = mouth_upper_lip_full_pos range = { 0.19843 0.35843 } } }
+gene_bs_mouth_upper_lip_profile = { 10 = { name = mouth_upper_lip_profile_pos range = { 0.00000 0.09961 } } }
+gene_bs_mouth_upper_lip_width = { 10 = { name = mouth_upper_lip_width_neg range = { 0.24549 0.40549 } } }
+gene_bs_nose_forward = { 10 = { name = nose_forward_pos range = { 0.04941 0.20941 } } }
+gene_bs_nose_height = { 10 = { name = nose_height_neg range = { 0.35686 0.35686 } } }
+gene_bs_nose_length = { 10 = { name = nose_length_pos range = { 0.66118 0.82118 } } }
+gene_bs_nose_nostril_height = { 10 = { name = nose_nostril_height_neg range = { 0.57490 0.73490 } } }
+gene_bs_nose_nostril_width = { 10 = { name = nose_nostril_width_neg range = { 0.00000 0.12314 } } }
+gene_bs_nose_profile = { 10 = { name = nose_profile_neg range = { 0.52000 0.68000 } } }
+gene_bs_nose_ridge_angle = { 10 = { name = nose_ridge_angle_neg range = { 0.00000 0.13098 } } }
+gene_bs_nose_ridge_width = { 10 = { name = nose_ridge_width_pos range = { 0.22980 0.38980 } } }
+gene_bs_nose_size = { 10 = { name = nose_size_neg range = { 0.42588 0.58588 } } }
+gene_bs_nose_tip_angle = { 10 = { name = nose_tip_angle_neg range = { 0.30824 0.46824 } } }
+gene_bs_nose_tip_forward = { 10 = { name = nose_tip_forward_neg range = { 0.47294 0.63294 } } }
+gene_bs_nose_tip_width = { 10 = { name = nose_tip_width_neg range = { 0.66902 0.82902 } } }
+    face_detail_cheek_def = {
+        50 = {  name = cheek_def_01             range = { 0.0 0.2 }     }
+        40 = {  name = cheek_def_01             range = { 0.2 0.4 }     }
+        10 = {  name = cheek_def_01             range = { 0.5 0.6 }     }
+        50 = {  name = cheek_def_02             range = { 0.0 0.2 }     }
+        40 = {  name = cheek_def_02             range = { 0.2 0.4 }     }
+        10 = {  name = cheek_def_02             range = { 0.5 0.6 }     }
+    }
+    face_detail_cheek_fat = {
+        3 = {  name = cheek_fat_01_pos             range = { 0.0 0.0 }     }
+        3 = {  name = cheek_fat_01_pos             range = { 0.0 0.1 }     }
+        2 = {  name = cheek_fat_01_pos             range = { 0.1 0.3 }     }
+        2 = {  name = cheek_fat_01_pos             range = { 0.3 0.4 }     }
+        3 = {  name = cheek_fat_02_pos             range = { 0.0 0.0 }     }
+        3 = {  name = cheek_fat_02_pos             range = { 0.0 0.1 }     }
+        2 = {  name = cheek_fat_02_pos             range = { 0.1 0.3 }     }
+        2 = {  name = cheek_fat_01_pos             range = { 0.3 0.4 }     }
+        3 = {  name = cheek_fat_03_pos             range = { 0.0 0.0 }     }
+        3 = {  name = cheek_fat_03_pos             range = { 0.0 0.1 }     }
+        2 = {  name = cheek_fat_03_pos             range = { 0.1 0.3 }     }
+        2 = {  name = cheek_fat_01_pos             range = { 0.3 0.4 }     }
+        3 = {  name = cheek_fat_04_pos             range = { 0.0 0.0 }     }
+        3 = {  name = cheek_fat_04_pos             range = { 0.0 0.1 }     }
+        2 = {  name = cheek_fat_04_pos             range = { 0.1 0.3 }     }
+        2 = {  name = cheek_fat_01_pos             range = { 0.3 0.4 }     }
+        3 = {  name = cheek_fat_01_neg             range = { 0.0 0.0 }     }
+        3 = {  name = cheek_fat_01_neg             range = { 0.0 0.1 }     }
+        2 = {  name = cheek_fat_01_neg             range = { 0.1 0.3 }     }
+        2 = {  name = cheek_fat_01_pos             range = { 0.3 0.4 }     }
+    }
+    face_detail_chin_cleft = {
+        10 = {  name = chin_dimple             range = { 0.0 0.0 }     }
+        10 = {  name = chin_dimple             range = { 0.0 0.1 }     }
+        10 = {  name = chin_dimple             range = { 0.1 0.5 }     }
+    }
+face_detail_chin_def = { 10 = { name = chin_def_neg range = { 0.52941 0.52941 } } }
+    face_detail_eye_lower_lid_def = {
+        5 = {  name = eye_lower_lid_def             range = { 0.0 4.0 }     }
+        5 = {  name = eye_lower_lid_def             range = { 0.6 1.0 }     }
+        5 = {  name = eye_lower_lid_def_02             range = { 0.0 4.0 }     }
+        5 = {  name = eye_lower_lid_def_02             range = { 0.6 1.0 }     }
+    }
+    face_detail_eye_socket = {
+        10 = {  name = eye_socket_01             range = { 0.0 0.5 }     }
+        10 = {  name = eye_socket_02             range = { 0.0 0.5 }     }
+        10 = {  name = eye_socket_03             range = { 0.0 0.5 }     }
+        10 = {  name = eye_socket_color_01             range = { 0.0 0.5 }     }
+        10 = {  name = eye_socket_color_02             range = { 0.0 0.5 }     }
+        10 = {  name = eye_socket_color_03             range = { 0.0 0.5 }     }
+    }
+face_detail_nasolabial = { 10 = { name = nasolabial_04 range = { 0.00000 0.00000 } } }
+face_detail_nose_ridge_def = { 10 = { name = nose_ridge_def_neg range = { 0.00000 0.00000 } } }
+face_detail_nose_tip_def = { 10 = { name = nose_tip_def range = { 0.00000 0.00000 } } }
+    face_detail_temple_def = {
+        40 = {  name = temple_def             range = { 0.0 0.0 }     }
+        30 = {  name = temple_def             range = { 0.0 0.3 }     }
+        20 = {  name = temple_def             range = { 0.3 0.5 }     }
+    }
+
+expression_other = { 10 = { name = cheek_wrinkles_both_01 range = { 0.00000 0.00000 } } }
+    complexion = {
+        10 = {  name = complexion_1             range = { 0.75 0.9 }     }
+        10 = {  name = complexion_2             range = { 0.75 0.9 }     }
+        10 = {  name = complexion_3             range = { 0.75 0.9 }     }
+        10 = {  name = complexion_5             range = { 0.75 0.9 }     }
+        10 = {  name = complexion_smooth_1             range = { 0.75 0.9 }     }
+    }
+gene_bs_body_type = { 10 = {  name = body_fat_head_fat_medium		range = { 0.47 0.47 } } }
+gene_bs_body_shape = { 10 = { name = body_shape_hourglass_full range = { 0.09804 0.09804 } } }
+gene_bs_bust = { 10 = { name = bust_default range = { 0.6 0.8 } } }
+    gene_age = {
+        10 = { name = old_1      range = { 0.0 1.0 } }
+        10 = { name = old_2      range = { 0.0 1.0 } }
+        5 = { name = old_3      range = { 0.0 1.0 } }
+        10 = { name = old_4      range = { 0.0 1.0 } }
+        10 = { name = old_beauty_1      range = { 0.0 1.0 } }
+    }
+    gene_eyebrows_shape = {
+        15 = {  name = avg_spacing_avg_thickness             range = { 0.6 1.0 }     }
+        5 = {  name = avg_spacing_high_thickness             range = { 0.6 1.0 }     }
+        20 = {  name = avg_spacing_low_thickness             range = { 0.6 1.0 }    }
+        20 = {  name = avg_spacing_lower_thickness             range = { 0.6 1.0 }    }
+        
+        15 = {  name = far_spacing_avg_thickness             range = { 0.6 1.0 }     }
+        5 = {  name = far_spacing_high_thickness             range = { 0.6 1.0 }     }
+        20 = {  name = far_spacing_low_thickness             range = { 0.6 1.0 }    }
+        20 = {  name = far_spacing_lower_thickness             range = { 0.6 1.0 }    }
+    }
+    gene_eyebrows_fullness = {
+        10 = {  name = layer_2_avg_thickness             range = { 0.25 0.5 }     }
+        15 = {  name = layer_2_avg_thickness             range = { 0.75 1.0 }     }
+        5 = {  name = layer_2_high_thickness             range = { 0.25 0.5 }     }
+        5 = {  name = layer_2_high_thickness             range = { 0.75 1.0 }     }
+        10 = {  name = layer_2_low_thickness             range = { 0.25 0.5 }     }
+        15 = {  name = layer_2_low_thickness             range = { 0.75 1.0 }     }
+        10 = {  name = layer_2_lower_thickness             range = { 0.25 0.5 }     }
+        15 = {  name = layer_2_lower_thickness             range = { 0.5 0.75 }     }
+    }
+    gene_body_hair = {
+        10 = {  name = body_hair_avg             range = { 0.55 0.75 }     }
+        10 = {  name = body_hair_avg_low_stubble             range = { 0.35 0.75 }     }
+        10 = {  name = body_hair_avg_lower_stubble             range = { 0.00 0.75 }     }
+    }
+}

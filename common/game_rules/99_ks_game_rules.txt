@@ -1,0 +1,15 @@
+﻿huxian_hairstyles = {
+	
+	categories = {
+		mod
+	}
+	
+	default = huxian_all_hairstyles
+
+	huxian_all_hairstyles = {}
+	
+	huxian_chinese_hairstyles = {}
+	
+	#huxian_japanese_hairstyles = {}
+}
+

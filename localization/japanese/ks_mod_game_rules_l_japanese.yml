@@ -1,0 +1,8 @@
+﻿l_japanese:
+ #DECISION_ON_COOLDOWN: "@warning_icon! #X $DECISION_NAME$は[DATE.GetStringLong]まで利用できません#!"
+ rule_huxian_hairstyles: "狐仙の髪型設定"
+ setting_huxian_all_hairstyles: "すべての髪型"
+ setting_huxian_all_hairstyles_desc: "既存のすべての髪型を均等に適用します。通常はより良い視覚体験をもたらします。融合文化には影響しません。"
+ setting_huxian_chinese_hairstyles: "中華風の髪型"
+ setting_huxian_chinese_hairstyles_desc: "中華風の髪型のみを使用します。元の設定により近いですが、見た目は前者ほど良くない場合があります。融合文化には影響しません。"
+

@@ -25,9 +25,34 @@
 	house_coa_frame = house_china
 	
 	ethnicities = {
-		5 = asian_han_chinese
-		4 = asian_tibetan
-		2 = asian_manchu_korean
-		2 = asian_japanese
+		#5 = asian_han_chinese
+		#4 = asian_tibetan
+		#2 = asian_manchu_korean
+		#2 = asian_japanese
+		10 = ks01
+		10 = ks02
+		10 = ks03
+		10 = ks04
+		10 = ks05
+		10 = ks06
+		10 = ks07
+		10 = ks08
+		10 = ks09
+		10 = ks10
+		10 = ks11
+		10 = ks12
+		10 = ks13
+		10 = ks14
+		10 = ks15
+		10 = ks16
+		10 = ks17
+		10 = ks18
+		10 = ks19
+		10 = ks20
+		10 = ks21
+		10 = ks22
+		10 = ks23
+		10 = ks24
+		10 = ks25
 	}
 }

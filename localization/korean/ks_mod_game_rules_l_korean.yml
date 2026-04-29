@@ -1,0 +1,8 @@
+﻿l_korean:
+ #DECISION_ON_COOLDOWN: "@warning_icon! #X $DECISION_NAME$은(는) [DATE.GetStringLong]까지 사용할 수 없습니다#!"
+ rule_huxian_hairstyles: "호선 헤어스타일 설정"
+ setting_huxian_all_hairstyles: "모든 헤어스타일"
+ setting_huxian_all_hairstyles_desc: "기존의 모든 헤어스타일을 균등하게 적용합니다. 일반적으로 더 나은 시각적 경험을 제공합니다. 혼합 문화에는 영향을 주지 않습니다."
+ setting_huxian_chinese_hairstyles: "중화풍 헤어스타일"
+ setting_huxian_chinese_hairstyles_desc: "중화풍 헤어스타일만 사용합니다. 원래 설정에 더 가깝지만, 시각적인 완성도는 앞선 옵션보다 떨어질 수 있습니다. 혼합 문화에는 영향을 주지 않습니다."
+
