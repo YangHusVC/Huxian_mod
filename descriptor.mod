@@ -1,9 +1,9 @@
-version="1.0.91"
+version="1.0.94"
 tags={
 	"Events"
 	"Portraits"
 	"Gameplay"
 }
-name="KHUSEN1092"
-supported_version="1.19.*"
+name="KHUSEN1094"
+supported_version="1.21.*"
 remote_file_id="3578221891"

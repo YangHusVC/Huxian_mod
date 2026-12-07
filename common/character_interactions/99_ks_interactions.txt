@@ -234,7 +234,7 @@ ks_challenge_to_2p_bed_interaction = {
 		# Stakes.
 		## Friendlies bet opinion & stress.
 		if = {
-			limit = { always = scope:bedgame_friendly }
+			limit = { always = yes }
 			show_as_tooltip = {
 				random_list = {
 					# You win.
@@ -297,13 +297,6 @@ ks_challenge_to_2p_bed_interaction = {
 		#	}
 		#}
 
-	}
-
-	# Wagers
-	## A friendly match
-	send_option = {
-		flag = bedgame_friendly
-		localization = "BEDGAME_FRIENDLY"
 	}
 
 	# AI
@@ -385,19 +378,19 @@ ks_challenge_to_2p_bed_interaction = {
 		modifier = {
 			add = 50
 			scope:recipient = { has_trait = huxian_blood }
-			always = scope:bedgame_friendly
+			always = yes
 			desc = KS_BG_OPINION_FRIENDLY_TRAIT_HUXIANBLOOD
 		}
 		modifier = {
 			add = 50
 			scope:recipient = { has_trait = huxian_cultivation }
-			always = scope:bedgame_friendly
+			always = yes
 			desc = KS_BG_OPINION_FRIENDLY_TRAIT_HUXIANCULTIVATION
 		}
 		modifier = {
 			add = 20
 			scope:recipient = { culture = { has_cultural_tradition=tradition_ks_huxian } }
-			always = scope:bedgame_friendly
+			always = yes
 			desc = KS_BG_OPINION_FRIENDLY_HUXIANCULTURE
 		}
 		# Apply tier differences.

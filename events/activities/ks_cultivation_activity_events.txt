@@ -189,7 +189,7 @@ ks_cultivation.1000 = {
 									ambitious = medium_stress_impact_gain
 									arrogant = medium_stress_impact_gain
 									diligent = medium_stress_impact_gain
-									scholar = major_stress_impact_gain
+									lifestyle_scholar = major_stress_impact_gain
 								}
 							}
 						}
@@ -277,7 +277,7 @@ ks_cultivation.1000 = {
 									ambitious = medium_stress_impact_gain
 									arrogant = medium_stress_impact_gain
 									diligent = medium_stress_impact_gain
-									scholar = major_stress_impact_gain
+									lifestyle_scholar = major_stress_impact_gain
 								}
 							}
 						}
@@ -425,7 +425,7 @@ ks_cultivation.1010 = {
 									ambitious = medium_stress_impact_gain
 									arrogant = medium_stress_impact_gain
 									diligent = medium_stress_impact_gain
-									scholar = major_stress_impact_gain
+									lifestyle_scholar = major_stress_impact_gain
 								}
 							}
 						}
@@ -514,7 +514,7 @@ ks_cultivation.1010 = {
 									ambitious = medium_stress_impact_gain
 									arrogant = medium_stress_impact_gain
 									diligent = medium_stress_impact_gain
-									scholar = major_stress_impact_gain
+									lifestyle_scholar = major_stress_impact_gain
 								}
 							}
 						}
@@ -657,7 +657,7 @@ ks_cultivation.1020 = {
 									ambitious = medium_stress_impact_gain
 									arrogant = medium_stress_impact_gain
 									diligent = medium_stress_impact_gain
-									scholar = major_stress_impact_gain
+									lifestyle_scholar = major_stress_impact_gain
 								}
 							}
 						}
@@ -747,7 +747,7 @@ ks_cultivation.1020 = {
 									ambitious = medium_stress_impact_gain
 									arrogant = medium_stress_impact_gain
 									diligent = medium_stress_impact_gain
-									scholar = major_stress_impact_gain
+									lifestyle_scholar = major_stress_impact_gain
 								}
 							}
 						}
@@ -890,7 +890,7 @@ ks_cultivation.1030 = {
 									ambitious = medium_stress_impact_gain
 									arrogant = medium_stress_impact_gain
 									diligent = medium_stress_impact_gain
-									scholar = major_stress_impact_gain
+									lifestyle_scholar = major_stress_impact_gain
 								}
 							}
 						}
@@ -2684,10 +2684,10 @@ ks_cultivation.1240 = {
 						if = {
 							limit = {
 										NOT = {
-											has_trait = scholar
+											has_trait = lifestyle_scholar
 										}
 									}
-								add_trait = scholar
+								add_trait = lifestyle_scholar
 							}
 					
 					}
@@ -2710,7 +2710,7 @@ ks_cultivation.1240 = {
 									ambitious = medium_stress_impact_gain
 									arrogant = medium_stress_impact_gain
 									diligent = medium_stress_impact_gain
-									scholar = major_stress_impact_gain
+									lifestyle_scholar = major_stress_impact_gain
 								}
 					}
 				}
