@@ -1,0 +1,39 @@
+pdxmesh = {
+	name = "ks_fox_tail_male_mesh"
+	file = "ks_fox_tail_male.mesh"
+
+	meshsettings = {
+		name = "ks_fox_tail_shape"
+		index = 0
+		texture_diffuse = "ks_fox_tail_diffuse.dds"
+		texture_normal = "ks_fox_tail_normal.dds"
+		texture_specular = "ks_fox_tail_properties.dds"
+		shader = "portrait_attachment_alpha_to_coverage"
+		shader_file = "gfx/FX/jomini/portrait.shader"
+	}
+}
+
+entity = {
+	name = "ks_fox_tail_male_entity"
+	pdxmesh = "ks_fox_tail_male_mesh"
+}
+
+pdxmesh = {
+	name = "ks_fox_tail_female_mesh"
+	file = "ks_fox_tail_female.mesh"
+
+	meshsettings = {
+		name = "ks_fox_tail_shape"
+		index = 0
+		texture_diffuse = "ks_fox_tail_diffuse.dds"
+		texture_normal = "ks_fox_tail_normal.dds"
+		texture_specular = "ks_fox_tail_properties.dds"
+		shader = "portrait_attachment_alpha_to_coverage"
+		shader_file = "gfx/FX/jomini/portrait.shader"
+	}
+}
+
+entity = {
+	name = "ks_fox_tail_female_entity"
+	pdxmesh = "ks_fox_tail_female_mesh"
+}
