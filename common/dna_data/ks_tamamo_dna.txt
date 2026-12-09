@@ -1,0 +1,8 @@
+﻿# When custom DNA is supplied, add it here under the ks_tamamo_dna key.
+# Use either the DNA string exported by the portrait editor or its portrait_info block.
+# Enable the history template in history/characters/ks_tamamo_dna_template.txt
+# and uncomment copy_inheritable_appearance_from in event ks_tamamo.0001.
+#
+# ks_tamamo_dna = {
+#     dna = "<DNA string>"
+# }

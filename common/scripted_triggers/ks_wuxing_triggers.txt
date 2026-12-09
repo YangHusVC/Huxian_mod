@@ -1,0 +1,115 @@
+﻿ks_is_huxian = {
+    OR = {
+        has_trait = huxian_blood
+        has_trait = huxian_cultivation
+        has_trait = ks_nine_tailed
+        culture = culture:huxian
+        culture = { has_cultural_tradition = tradition_ks_huxian }
+    }
+}
+
+ks_can_start_claim_war = {
+    NOT = { has_trait = ks_fivefold_attainment }
+}
+
+ks_can_seek_dao = {
+    ks_is_huxian = yes
+    is_available_adult = yes
+    NOT = { has_character_flag = ks_dao_dispersed }
+    OR = {
+        has_trait_xp = { trait = huxian_cultivation value >= 100 }
+        AND = {
+            has_trait_xp = { trait = huxian_cultivation value >= 30 }
+            OR = {
+                has_character_modifier = ks_seed_metal has_character_modifier = ks_seed_wood has_character_modifier = ks_seed_water has_character_modifier = ks_seed_fire has_character_modifier = ks_seed_earth
+            }
+        }
+    }
+    ks_has_all_dao_fruits = no
+}
+
+ks_has_all_dao_fruits = {
+    has_character_modifier = ks_fruit_metal
+    has_character_modifier = ks_fruit_wood
+    has_character_modifier = ks_fruit_water
+    has_character_modifier = ks_fruit_fire
+    has_character_modifier = ks_fruit_earth
+}
+
+ks_has_dao_fruit = {
+    OR = {
+        has_character_modifier = ks_fruit_metal has_character_modifier = ks_fruit_wood has_character_modifier = ks_fruit_water has_character_modifier = ks_fruit_fire has_character_modifier = ks_fruit_earth
+    }
+}
+
+ks_acute_dao_triangle = {
+    OR = {
+        AND = { has_character_modifier = ks_fruit_metal has_character_modifier = ks_fruit_water has_character_modifier = ks_fruit_earth }
+        AND = { has_character_modifier = ks_fruit_wood has_character_modifier = ks_fruit_fire has_character_modifier = ks_fruit_metal }
+        AND = { has_character_modifier = ks_fruit_water has_character_modifier = ks_fruit_earth has_character_modifier = ks_fruit_wood }
+        AND = { has_character_modifier = ks_fruit_fire has_character_modifier = ks_fruit_metal has_character_modifier = ks_fruit_water }
+        AND = { has_character_modifier = ks_fruit_earth has_character_modifier = ks_fruit_wood has_character_modifier = ks_fruit_fire }
+    }
+}
+
+ks_can_seek_element = {
+    ks_can_seek_dao = yes
+    NOT = { has_character_modifier = ks_fruit_$ELEMENT$ }
+    OR = {
+        has_character_modifier = ks_seed_$ELEMENT$
+        has_trait_xp = { trait = huxian_cultivation value >= 100 }
+    }
+}
+
+ks_can_transmit_dao_to = {
+    is_alive = yes
+    any_ancestor = { this = $TEACHER$ }
+    OR = {
+        has_trait = huxian_blood
+        has_trait = huxian_cultivation
+        has_trait = ks_nine_tailed
+        culture = { has_cultural_tradition = tradition_ks_huxian }
+    }
+    NOT = { has_character_flag = ks_dao_dispersed }
+}
+
+ks_can_offer_lifespan = {
+    is_adult = no
+    is_alive = yes
+    OR = {
+        is_courtier_of = $OFFERER$
+        imprisoner ?= $OFFERER$
+    }
+}
+
+ks_can_bless = {
+    is_adult = yes
+    has_character_modifier = ks_fruit_earth
+    NOT = { has_character_flag = ks_blessing_cooldown }
+    has_trait_xp = { trait = huxian_cultivation value >= 5 }
+}
+
+ks_can_usurp_lover = {
+    is_alive = yes
+    is_landed = yes
+    OR = {
+        has_relation_lover = $FOX$
+        has_relation_soulmate = $FOX$
+    }
+}
+
+ks_has_dao_heir = {
+    any_living_character = { ks_can_transmit_dao_to = { TEACHER = $TEACHER$ } }
+}
+
+ks_has_lifespan_candidate = {
+    OR = {
+        any_courtier = { ks_can_offer_lifespan = { OFFERER = prev } }
+        any_prisoner = { ks_can_offer_lifespan = { OFFERER = prev } }
+    }
+}
+
+# The Great Dream bookmarks use a shifted calendar (3850 and later).
+ks_uses_vanilla_timeline = {
+    game_start_date < 3000.1.1
+}

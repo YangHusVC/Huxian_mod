@@ -1,0 +1,50 @@
+﻿on_game_start = { on_actions = { ks_register_world_titles } }
+on_game_start_after_lobby = { on_actions = { ks_register_world_titles ks_migrate_wuxing_save } }
+
+ks_register_world_titles = {
+    effect = {
+        # Resolve vanilla empire scopes from their capital counties, so missing title IDs
+        # do not produce database errors on a total-conversion map.
+        if = {
+            limit = { ks_uses_vanilla_timeline = yes }
+            ks_register_empire_from_capital = { KEY = e_japan PROVINCE = 10603 }
+            ks_register_empire_from_capital = { KEY = e_goryeo PROVINCE = 9906 }
+            ks_register_empire_from_capital = { KEY = e_rajastan PROVINCE = 1356 }
+            ks_register_empire_from_capital = { KEY = e_bengal PROVINCE = 837 }
+            # Zhongyuan's designated capital changes when the title becomes Shang.
+            province:9822.county.duchy.kingdom.empire ?= {
+                set_global_variable = { name = ks_world_e_zhongyuan value = this }
+            }
+        }
+    }
+}
+
+yearly_global_pulse = { on_actions = { ks_migrate_wuxing_save } }
+
+ks_migrate_wuxing_save = {
+    trigger = { NOT = { has_global_variable = ks_ascension_migrated } }
+    effect = {
+        every_living_character = {
+            limit = {
+                OR = {
+                    has_trait = ks_seed_metal
+                    has_trait = ks_seed_wood
+                    has_trait = ks_seed_water
+                    has_trait = ks_seed_fire
+                    has_trait = ks_seed_earth
+                    has_trait = ks_fruit_metal
+                    has_trait = ks_fruit_wood
+                    has_trait = ks_fruit_water
+                    has_trait = ks_fruit_fire
+                    has_trait = ks_fruit_earth
+                    has_trait = ks_dao_dispersed
+                    has_trait = ks_lifespan_debt
+                    has_trait = ks_fivefold_attainment
+                    any_owned_story = { story_type = ks_dao_story }
+                }
+            }
+            ks_migrate_wuxing_character = yes
+        }
+        set_global_variable = { name = ks_ascension_migrated value = yes }
+    }
+}

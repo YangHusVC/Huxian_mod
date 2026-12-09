@@ -1,0 +1,46 @@
+﻿# Keep the original regiment key for existing regiments and scripted recruitment.
+warrior_monks = {
+    type = ks_warrior_monks_archetype
+
+    damage = 24
+    toughness = 16
+    pursuit = 0
+    screen = 20
+    control_value = 4
+
+    terrain_bonus = {
+        mountains = { toughness = 8 }
+        desert_mountains = { toughness = 8 }
+        hills = { toughness = 8 }
+        terraced_hills = { toughness = 8 }
+        plains = { damage = 8 }
+    }
+
+    counters = {
+        light_cavalry = 1
+        heavy_cavalry = 1
+        ks_demon_guard_archetype = 1
+    }
+
+    can_recruit = {
+        ks_uses_vanilla_timeline = yes
+        valid_for_maa_trigger = { PARAMETER = unlock_warrior_monk_units }
+    }
+    access_through_subject = { ks_uses_vanilla_timeline = yes }
+    should_show_when_unavailable = { ks_uses_vanilla_timeline = yes }
+
+    buy_cost = { piety = warrior_monks_piety_recruitment_cost }
+    low_maintenance_cost = { piety = warrior_monks_piety_low_maint_cost }
+    high_maintenance_cost = { piety = warrior_monks_piety_high_maint_cost }
+    provision_cost = 7
+
+    fallback_in_hired_troops_if_unlocked = yes
+    allowed_in_hired_troops = yes
+
+    stack = 100
+    ai_quality = {
+        value = 100
+        add = counter_synergy_ai_weight_pikemen
+    }
+    icon = warrior_monks
+}

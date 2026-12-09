@@ -1,0 +1,30 @@
+﻿ks_tamamo_exorcist = {
+    usage = game
+    priority = 7
+
+    shinto_priest = {
+        ignore_outfit_tags = yes
+        dna_modifiers = {
+            accessory = {
+                mode = add
+                gene = clothes
+                template = tgp_japanese_shinto_clothes
+                range = { 0 1 }
+            }
+            accessory = {
+                mode = add
+                gene = headgear
+                template = tgp_shinto_priest
+                range = { 0 1 }
+            }
+        }
+        weight = {
+            base = 0
+            modifier = {
+                add = 100
+                exists = this
+                has_character_flag = ks_tamamo_exorcist
+            }
+        }
+    }
+}

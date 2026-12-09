@@ -1,0 +1,92 @@
+﻿ks_steal_realm_cb = {
+    war_name = ks_steal_realm_cb_war
+    on_defeat_desc = ks_huxian_war_defeat
+    on_white_peace_desc = ks_huxian_war_white_peace
+
+    icon = claim_cb
+    group = invasion
+    target_titles = none
+    allow_hostages = no
+    cost = {}
+    on_invalidated_desc = msg_claim_war_invalidated_message
+    on_white_peace = { on_white_peace_effect = yes }
+    on_defeat = { on_defeat_aggressive_war_effect = yes }
+
+    allowed_for_character = {
+        exists = var:ks_usurp_target
+        ks_can_start_claim_war = yes
+    }
+    allowed_against_character = {
+        scope:attacker.var:ks_usurp_target ?= scope:defender
+        is_landed = yes
+        scope:attacker.top_liege != scope:defender.top_liege
+    }
+    on_declaration = {
+        on_declared_war = yes
+        if = {
+            limit = {
+                exists = scope:war
+                scope:defender = { exists = location }
+                has_ep3_dlc_trigger = yes
+            }
+            scope:war = { ks_add_exorcist_reinforcements = yes }
+        }
+        scope:attacker = { remove_variable = ks_usurp_target }
+    }
+    on_victory_desc = ks_steal_realm_cb_victory
+    on_victory = {
+        on_victory_aggressive_war_effect = yes
+        ks_take_realm = yes
+    }
+}
+
+ks_nine_tails_conquest_cb = {
+    war_name = ks_nine_tails_conquest_cb_war
+    on_defeat_desc = ks_huxian_war_defeat
+    on_white_peace_desc = ks_huxian_war_white_peace
+
+    icon = duchy_conquest_cb
+    group = invasion
+    target_titles = none
+    allow_hostages = no
+    cost = {}
+    on_invalidated_desc = msg_claim_war_invalidated_message
+    on_white_peace = { on_white_peace_effect = yes }
+    on_defeat = { on_defeat_aggressive_war_effect = yes }
+
+    allowed_for_character = { has_trait = ks_greatest_huxian is_landed = yes }
+    allowed_against_character = {
+        is_landed = yes
+        scope:attacker.top_liege != scope:defender.top_liege
+    }
+    on_declaration = { on_declared_war = yes }
+    on_victory_desc = ks_steal_realm_cb_victory
+    on_victory = {
+        on_victory_aggressive_war_effect = yes
+        ks_take_realm = yes
+    }
+}
+
+ks_exorcism_cb = {
+    war_name = ks_exorcism_cb_war
+    on_defeat_desc = ks_huxian_war_defeat
+    on_white_peace_desc = ks_huxian_war_white_peace
+
+    icon = religious_war
+    group = invasion
+    target_titles = none
+    allow_hostages = no
+    cost = {}
+    on_invalidated_desc = msg_claim_war_invalidated_message
+    on_white_peace = { on_white_peace_effect = yes }
+    on_defeat = { on_defeat_aggressive_war_effect = yes }
+
+    allowed_for_character = { has_character_flag = ks_exorcist_character is_landless_adventurer = yes }
+    allowed_against_character = { ks_is_huxian = yes ks_karma <= -60 }
+    on_declaration = { on_declared_war = yes }
+    on_victory_desc = ks_exorcism_cb_victory
+    on_victory = {
+        on_victory_aggressive_war_effect = yes
+        scope:defender = { depose_effect = { DEPOSER = scope:attacker } }
+    }
+}

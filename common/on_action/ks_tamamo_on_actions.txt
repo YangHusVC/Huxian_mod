@@ -1,0 +1,36 @@
+﻿yearly_global_pulse = { on_actions = { ks_tamamo_yearly } }
+on_game_start_after_lobby = { on_actions = { ks_tamamo_yearly } }
+
+ks_tamamo_yearly = {
+    effect = {
+        if = {
+            limit = { ks_uses_vanilla_timeline = yes NOT = { exists = global_var:ks_world_e_japan } }
+            ks_register_empire_from_capital = { KEY = e_japan PROVINCE = 10603 }
+        }
+        if = {
+            limit = {
+                has_game_rule = ks_tamamo_story_on
+                ks_uses_vanilla_timeline = yes
+                has_ep3_dlc_trigger = yes
+                current_year >= 1129
+                current_year <= 1156
+                NOT = { has_global_variable = ks_tamamo_spawned }
+                global_var:ks_world_e_japan ?= { holder ?= { is_adult = yes exists = location } }
+            }
+            random = {
+                chance = {
+                    value = 8
+                    if = { limit = { current_year >= 1155 } add = 92 }
+                }
+                global_var:ks_world_e_japan.holder = { trigger_event = ks_tamamo.0001 }
+            }
+        }
+        if = {
+            limit = {
+                global_var:ks_tamamo ?= { is_alive = yes is_ai = yes }
+                global_var:ks_world_e_japan ?= { holder = global_var:ks_tamamo }
+            }
+            global_var:ks_tamamo = { ks_tamamo_expand = yes }
+        }
+    }
+}

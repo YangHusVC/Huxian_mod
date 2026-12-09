@@ -26,7 +26,7 @@ ks_amulet_modifier = {
 	general_opinion = 15
 	clergy_opinion = 25
 	attraction_opinion = -40
-	tax_mult = -0.1
+	agricultural_tax_mult = -0.1
 }
 
 ks_ritual_modifier = {

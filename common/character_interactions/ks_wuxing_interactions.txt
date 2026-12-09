@@ -1,0 +1,15 @@
+﻿ks_bless_interaction = {
+    icon = icon_rite
+    category = interaction_category_friendly
+    desc = ks_bless_interaction_desc
+    auto_accept = yes
+    is_shown = {
+        scope:actor != scope:recipient
+
+        scope:actor = { has_character_modifier = ks_fruit_earth }
+        scope:recipient = { is_landed = yes in_diplomatic_range = scope:actor }
+
+    }
+    is_valid_showing_failures_only = { scope:actor = { ks_can_bless = yes } }
+    on_accept = { scope:actor = { if = { limit = { ks_can_bless = yes } ks_bless_character = { TARGET = scope:recipient } } } }
+}

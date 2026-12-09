@@ -1,0 +1,8 @@
+﻿ks_register_empire_from_capital = {
+    province:$PROVINCE$.county.duchy.kingdom.empire ?= {
+        if = {
+            limit = { title_capital_county = province:$PROVINCE$.county }
+            set_global_variable = { name = ks_world_$KEY$ value = this }
+        }
+    }
+}

@@ -1,0 +1,276 @@
+﻿ks_change_karma = {
+    save_temporary_scope_value_as = { name = ks_new_karma value = { value = ks_karma add = $AMOUNT$ min = -100 max = 100 } }
+    set_variable = {
+        name = ks_karma
+        value = scope:ks_new_karma
+    }
+    ks_refresh_karma = yes
+}
+
+ks_refresh_karma = {
+    ks_ensure_huxian_story = yes
+    every_owned_story = {
+        limit = { story_type = ks_huxian_story }
+        set_variable = { name = ks_karma value = story_owner.ks_karma }
+    }
+
+    remove_character_modifier = ks_karma_virtuous
+    remove_character_modifier = ks_karma_vile
+    if = {
+        limit = { ks_karma >= 40 }
+        add_character_modifier = ks_karma_virtuous
+    }
+    else_if = {
+        limit = { ks_karma <= -40 }
+        add_character_modifier = ks_karma_vile
+    }
+}
+
+ks_apply_karma_to_pair = {
+    if = {
+        limit = {
+            ks_is_huxian = yes
+            $OTHER$ = { NOT = { ks_is_huxian = yes } }
+        }
+        ks_change_karma = { AMOUNT = $AMOUNT$ }
+    }
+    else_if = {
+        limit = {
+            NOT = { ks_is_huxian = yes }
+            $OTHER$ = { ks_is_huxian = yes }
+        }
+        $OTHER$ = { ks_change_karma = { AMOUNT = $AMOUNT$ } }
+    }
+}
+
+ks_grant_dao_fruit = {
+    add_character_modifier = ks_fruit_$ELEMENT$
+    ks_ensure_huxian_story = yes
+    if = {
+        limit = { has_character_modifier = ks_seed_$ELEMENT$ }
+        remove_character_modifier = ks_seed_$ELEMENT$
+    }
+    if = {
+        limit = {
+            has_character_modifier = ks_fruit_wood
+            NOT = { has_character_flag = ks_longevity_started }
+        }
+        add_character_flag = ks_longevity_started
+        add_trait = ks_longevity
+        set_immortal_age = 25
+        add_character_modifier = { modifier = ks_longevity_pact years = 20 }
+        set_variable = { name = ks_longevity_days value = 7300 }
+    }
+}
+
+ks_attempt_dao = {
+    if = {
+        limit = { ks_can_seek_element = { ELEMENT = $ELEMENT$ } }
+        if = {
+            limit = { has_character_modifier = ks_seed_$ELEMENT$ }
+            add_trait_xp = { trait = huxian_cultivation value = -30 }
+            ks_grant_dao_fruit = { ELEMENT = $ELEMENT$ }
+            trigger_event = ks_wuxing.0002
+        }
+        else = {
+            add_trait_xp = { trait = huxian_cultivation value = -60 }
+            random = {
+                chance = ks_dao_chance
+                ks_grant_dao_fruit = { ELEMENT = $ELEMENT$ }
+            }
+            if = {
+                limit = { has_character_modifier = ks_fruit_$ELEMENT$ }
+                trigger_event = ks_wuxing.0002
+            }
+            else = {
+                add_character_modifier = ks_seed_$ELEMENT$
+                ks_ensure_huxian_story = yes
+                trigger_event = ks_wuxing.0003
+            }
+        }
+    }
+}
+
+ks_end_longevity = {
+    if = {
+        limit = { has_trait = ks_longevity }
+        remove_trait = ks_longevity
+    }
+    remove_character_modifier = ks_longevity_pact
+    if = { limit = { has_variable = ks_longevity_days } remove_variable = ks_longevity_days }
+}
+
+ks_end_ascension = {
+    remove_character_modifier = ks_fivefold_immortality
+    remove_trait = ks_fivefold_attainment
+}
+
+ks_offer_lifespan = {
+    $TARGET$ = {
+        death = { death_reason = death_sacrificed_to_gods killer = prev }
+    }
+    if = {
+        limit = { has_character_flag = ks_longevity_extended }
+        change_variable = { name = ks_longevity_days add = 1825 }
+    }
+    else = {
+        add_character_flag = ks_longevity_extended
+        change_variable = { name = ks_longevity_days add = 3650 }
+    }
+    remove_character_modifier = ks_longevity_pact
+    add_character_modifier = ks_longevity_pact
+    ks_migrate_lifespan_debt = yes
+    add_character_modifier = ks_lifespan_debt
+    ks_change_karma = { AMOUNT = -10 }
+}
+
+ks_migrate_lifespan_debt = {
+    if = {
+        limit = { has_trait = ks_lifespan_debt }
+        while = {
+            limit = { has_trait_xp = { trait = ks_lifespan_debt value >= 1 } }
+            add_character_modifier = ks_lifespan_debt
+            add_trait_xp = { trait = ks_lifespan_debt value = -1 }
+        }
+        remove_trait = ks_lifespan_debt
+    }
+}
+
+ks_transmit_dao = {
+    save_scope_as = ks_dao_teacher
+    save_scope_value_as = { name = ks_teacher_karma value = ks_karma }
+    if = {
+        limit = {
+            ks_has_dao_fruit = yes
+            NOT = { has_character_flag = ks_dao_dispersed }
+            $HEIR$ = { ks_can_transmit_dao_to = { TEACHER = scope:ks_dao_teacher } }
+        }
+        add_character_flag = ks_dao_dispersed
+        add_character_modifier = ks_dao_dispersed
+        $HEIR$ = {
+            save_scope_value_as = { name = ks_inherited_karma value = { value = ks_karma add = scope:ks_teacher_karma divide = 2 round = yes } }
+            set_variable = {
+                name = ks_karma
+                value = scope:ks_inherited_karma
+            }
+            ks_refresh_karma = yes
+        }
+        ks_pass_dao_element = { HEIR = $HEIR$ ELEMENT = metal }
+        ks_pass_dao_element = { HEIR = $HEIR$ ELEMENT = wood }
+        ks_pass_dao_element = { HEIR = $HEIR$ ELEMENT = water }
+        ks_pass_dao_element = { HEIR = $HEIR$ ELEMENT = fire }
+        ks_pass_dao_element = { HEIR = $HEIR$ ELEMENT = earth }
+        ks_clear_dao_fruits = yes
+        ks_end_longevity = yes
+        if = { limit = { has_trait = huxian_cultivation } remove_trait = huxian_cultivation }
+        if = {
+            limit = { has_trait = ks_fivefold_attainment }
+            ks_end_ascension = yes
+        }
+    }
+}
+
+ks_pass_dao_element = {
+    if = {
+        limit = {
+            has_character_modifier = ks_fruit_$ELEMENT$
+            $HEIR$ = { NOT = { has_character_modifier = ks_fruit_$ELEMENT$ } }
+        }
+        $HEIR$ = {
+            if = {
+                limit = {
+                    scope:ks_dao_teacher = { has_character_modifier = ks_fruit_water }
+                }
+                random = { chance = 25 ks_grant_dao_fruit = { ELEMENT = $ELEMENT$ } }
+            }
+            if = {
+                limit = { NOR = { has_character_modifier = ks_seed_$ELEMENT$ has_character_modifier = ks_fruit_$ELEMENT$ } }
+                add_character_modifier = ks_seed_$ELEMENT$
+            }
+        }
+    }
+    if = {
+        limit = { has_character_modifier = ks_seed_$ELEMENT$ }
+        remove_character_modifier = ks_seed_$ELEMENT$
+    }
+}
+
+ks_bless_character = {
+    add_trait_xp = { trait = huxian_cultivation value = -5 }
+    add_character_flag = { flag = ks_blessing_cooldown years = 2 }
+    $TARGET$ = {
+        add_character_modifier = { modifier = ks_blessed_ruler years = 2 }
+        every_held_county = {
+            add_county_modifier = { modifier = ks_blessed_county years = 2 }
+        }
+    }
+    if = {
+        limit = { $TARGET$ = { NOT = { ks_is_huxian = yes } } }
+        ks_change_karma = { AMOUNT = 5 }
+    }
+}
+
+ks_atone = {
+    add_piety = $PIETY$
+    ks_change_karma = { AMOUNT = $KARMA$ }
+}
+
+ks_clear_dao_fruits = {
+    if = { limit = { has_character_modifier = ks_fruit_metal } remove_character_modifier = ks_fruit_metal }
+    if = { limit = { has_character_modifier = ks_fruit_wood } remove_character_modifier = ks_fruit_wood }
+    if = { limit = { has_character_modifier = ks_fruit_water } remove_character_modifier = ks_fruit_water }
+    if = { limit = { has_character_modifier = ks_fruit_fire } remove_character_modifier = ks_fruit_fire }
+    if = { limit = { has_character_modifier = ks_fruit_earth } remove_character_modifier = ks_fruit_earth }
+}
+
+ks_ensure_huxian_story = {
+    if = {
+        limit = { NOT = { any_owned_story = { story_type = ks_huxian_story } } }
+        create_story = ks_huxian_story
+    }
+}
+
+ks_migrate_dao_element = {
+    if = {
+        limit = { has_trait = ks_seed_$ELEMENT$ }
+        remove_trait = ks_seed_$ELEMENT$
+        if = {
+            limit = { NOT = { has_character_modifier = ks_fruit_$ELEMENT$ } }
+            add_character_modifier = ks_seed_$ELEMENT$
+        }
+    }
+    if = {
+        limit = { has_trait = ks_fruit_$ELEMENT$ }
+        remove_trait = ks_fruit_$ELEMENT$
+        remove_character_modifier = ks_seed_$ELEMENT$
+        add_character_modifier = ks_fruit_$ELEMENT$
+        ks_ensure_huxian_story = yes
+    }
+}
+
+ks_migrate_wuxing_character = {
+    ks_migrate_dao_element = { ELEMENT = metal }
+    ks_migrate_dao_element = { ELEMENT = wood }
+    ks_migrate_dao_element = { ELEMENT = water }
+    ks_migrate_dao_element = { ELEMENT = fire }
+    ks_migrate_dao_element = { ELEMENT = earth }
+    if = {
+        limit = { has_trait = ks_dao_dispersed }
+        remove_trait = ks_dao_dispersed
+        add_character_flag = ks_dao_dispersed
+    }
+    if = {
+        limit = { has_character_flag = ks_dao_dispersed }
+        add_character_modifier = ks_dao_dispersed
+    }
+    ks_migrate_lifespan_debt = yes
+    if = {
+        limit = { has_trait = ks_fivefold_attainment }
+        add_character_modifier = ks_fivefold_immortality
+    }
+    ks_ensure_huxian_story = yes
+    every_owned_story = {
+        limit = { story_type = ks_dao_story }
+        end_story = yes
+    }
+}

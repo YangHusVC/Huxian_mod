@@ -1,0 +1,31 @@
+﻿ks_tamamo_expand = {
+    if = {
+        limit = { is_at_war = no NOT = { has_character_flag = ks_tamamo_expansion_pause } }
+        add_character_flag = { flag = ks_tamamo_expansion_pause years = 4 }
+        if = {
+            limit = { global_var:ks_world_e_goryeo.holder ?= { is_alive = yes top_liege != root.top_liege } }
+            ks_tamamo_try_war = { TARGET = global_var:ks_world_e_goryeo.holder }
+        }
+        else_if = {
+            limit = { title:h_china.holder ?= { is_alive = yes top_liege != root.top_liege } }
+            ks_tamamo_try_war = { TARGET = title:h_china.holder }
+        }
+        else_if = {
+            limit = { global_var:ks_world_e_rajastan.holder ?= { is_alive = yes top_liege != root.top_liege } }
+            ks_tamamo_try_war = { TARGET = global_var:ks_world_e_rajastan.holder }
+        }
+        else_if = {
+            limit = { global_var:ks_world_e_bengal.holder ?= { is_alive = yes top_liege != root.top_liege } }
+            ks_tamamo_try_war = { TARGET = global_var:ks_world_e_bengal.holder }
+        }
+    }
+}
+
+ks_tamamo_try_war = {
+    if = {
+        limit = {
+            can_declare_war = { defender = $TARGET$ casus_belli = ks_nine_tails_conquest_cb }
+        }
+        start_war = { casus_belli = ks_nine_tails_conquest_cb target = $TARGET$ }
+    }
+}

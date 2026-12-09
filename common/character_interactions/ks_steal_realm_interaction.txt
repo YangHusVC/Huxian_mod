@@ -1,0 +1,29 @@
+﻿ks_steal_realm_interaction = {
+    icon = icon_scheme_claim_throne
+    category = interaction_category_hostile
+    scheme = ks_steal_realm
+    send_name = START_SCHEME
+    auto_accept = yes
+    ignores_pending_interaction_block = yes
+    is_shown = {
+        scope:actor != scope:recipient
+        scope:actor = { has_character_modifier = ks_fruit_fire }
+        scope:recipient = { is_landed = yes }
+    }
+    is_valid_showing_failures_only = {
+        scope:recipient = {
+            custom_tooltip = {
+                text = ks_steal_realm_requires_lover_tt
+                OR = {
+                    has_relation_lover = scope:actor
+                    has_relation_soulmate = scope:actor
+                }
+            }
+            in_diplomatic_range = scope:actor
+        }
+        scope:actor = { can_start_scheme = { type = ks_steal_realm target_character = scope:recipient } }
+    }
+    on_accept = {
+        scope:actor = { start_scheme = { type = ks_steal_realm target_character = scope:recipient } }
+    }
+}

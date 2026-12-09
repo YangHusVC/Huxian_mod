@@ -8,7 +8,7 @@
 	decision_group_type = courtier
 
 	is_shown = {
-		is_landed_or_landless_administrative = yes
+		is_playable_character = yes
 	}
 
 	is_valid_showing_failures_only = {

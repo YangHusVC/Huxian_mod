@@ -1,0 +1,123 @@
+﻿namespace = ks_tamamo
+
+ks_tamamo.0001 = {
+    type = character_event
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { NOT = { has_global_variable = ks_tamamo_spawned } }
+            set_global_variable = { name = ks_tamamo_spawned value = yes }
+            create_character = {
+                name = ks_tamamo_name
+                age = 22
+                gender = female
+                dynasty = generate
+                culture = root.culture
+                faith = root.faith
+                location = root.location
+                diplomacy = 17
+                martial = 20
+                stewardship = 16
+                intrigue = 29
+                learning = 21
+                prowess = 20
+                trait = huxian_blood
+                trait = huxian_cultivation
+                trait = beauty_good_3
+                save_scope_as = ks_tamamo
+            }
+            scope:ks_tamamo = {
+                # Uncomment after installing the custom DNA and its history template.
+                # copy_inheritable_appearance_from = character:ks_tamamo_dna_template
+                create_landless_adventurer_title_effect = { REASON = flag:runaway_allowed FLAVOR_CHAR = root }
+                add_character_flag = ks_tamamo_historical
+                set_relation_lover = { target = root reason = lover_seduced }
+                add_trait_xp = { trait = huxian_cultivation value = 100 }
+                ks_grant_dao_fruit = { ELEMENT = fire }
+                ks_grant_dao_fruit = { ELEMENT = metal }
+                ks_grant_dao_fruit = { ELEMENT = wood }
+                ks_become_nine_tailed = { STACKS = root.ks_tamamo_initial_demon_guard_stacks }
+                ks_change_karma = { AMOUNT = -65 }
+                trigger_event = { id = ks_tamamo.0003 years = 1 }
+            }
+            set_global_variable = { name = ks_tamamo value = scope:ks_tamamo }
+            every_player = { trigger_event = ks_tamamo.0002 }
+        }
+    }
+}
+
+ks_tamamo.0002 = {
+    type = character_event
+    theme = intrigue
+    override_background = { reference = tgp_japan_throne_room }
+    title = ks_tamamo.0002.t
+    desc = ks_tamamo.0002.desc
+    left_portrait = { character = scope:ks_tamamo }
+    option = {
+        name = ks_tamamo.0002.a
+        trigger = { scope:ks_tamamo ?= { is_ai = yes is_alive = yes is_playable_character = yes } }
+        set_player_character = scope:ks_tamamo
+        scope:ks_tamamo = { add_character_flag = ks_tamamo_selected_by_player }
+    }
+    option = { name = ks_wuxing_acknowledge }
+}
+
+ks_tamamo.0003 = {
+    type = character_event
+    hidden = yes
+    trigger = {
+        this = global_var:ks_tamamo
+        is_alive = yes
+        global_var:ks_world_e_japan.holder ?= { is_alive = yes this != root }
+    }
+    immediate = {
+        global_var:ks_world_e_japan.holder = { save_scope_as = ks_japan_ruler }
+        if = {
+            limit = { is_ai = yes }
+            set_variable = { name = ks_usurp_target value = scope:ks_japan_ruler years = 10 }
+            add_pressed_claim = global_var:ks_world_e_japan
+            if = {
+                limit = { is_at_war = no ks_can_start_claim_war = yes }
+                start_war = { casus_belli = ks_steal_realm_cb target = scope:ks_japan_ruler }
+            }
+        }
+        else_if = {
+            limit = { has_character_flag = ks_tamamo_selected_by_player }
+            trigger_event = ks_tamamo.0004
+        }
+    }
+}
+
+ks_tamamo.0004 = {
+    type = character_event
+    theme = intrigue
+    override_background = { reference = tgp_japan_throne_room }
+    title = ks_tamamo.0004.t
+    desc = ks_tamamo.0004.desc
+    trigger = {
+        ks_uses_vanilla_timeline = yes
+        is_ai = no
+        this = global_var:ks_tamamo
+        has_character_flag = ks_tamamo_selected_by_player
+        NOT = { has_character_flag = ks_tamamo_claim_received }
+        global_var:ks_world_e_japan.holder ?= { is_alive = yes this != root }
+    }
+    immediate = {
+        global_var:ks_world_e_japan.holder = { save_scope_as = ks_japan_ruler }
+        save_scope_as = ks_tamamo_at_court
+    }
+    option = {
+        name = ks_tamamo.0004.a
+        trigger = {
+            is_ai = no
+            this = global_var:ks_tamamo
+            has_character_flag = ks_tamamo_selected_by_player
+            NOT = { has_character_flag = ks_tamamo_claim_received }
+            scope:ks_japan_ruler ?= { is_alive = yes this = global_var:ks_world_e_japan.holder }
+        }
+        add_character_flag = ks_tamamo_claim_received
+        add_pressed_claim = global_var:ks_world_e_japan
+        set_variable = { name = ks_usurp_target value = scope:ks_japan_ruler years = 10 }
+    }
+    option = { name = ks_wuxing_cancel }
+}

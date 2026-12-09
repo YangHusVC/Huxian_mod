@@ -1,0 +1,33 @@
+﻿ks_demon_guard = {
+    type = ks_demon_guard_archetype
+    damage = 58
+    toughness = 53
+    pursuit = 18
+    screen = 18
+    stack = 100
+    illustration = { reference = heavy_infantry_asia }
+    can_recruit = { has_character_modifier = ks_fruit_metal }
+    counters = {
+        skirmishers = 1
+        archers = 1
+        pikemen = 1
+        heavy_infantry = 1
+        light_cavalry = 1
+        heavy_cavalry = 1
+        archer_cavalry = 1
+        camel_cavalry = 1
+        elephant_cavalry = 1
+        gunpowder = 1
+        siege_weapon = 1
+        nomadic_horde = 1
+        peasant_militia = 1
+        dmqbz_yeren = 1
+        dmqbz_guoren = 1
+        dmqbz_yishou = 1
+        dmqbz_zhanchebing = 1
+        dmqbz_accolade_zhanche = 1
+    }
+    buy_cost = { piety = 150 }
+    low_maintenance_cost = { piety = 0.35 }
+    high_maintenance_cost = { piety = 1.2 }
+}

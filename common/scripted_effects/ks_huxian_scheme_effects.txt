@@ -1,0 +1,71 @@
+﻿ks_resolve_devour = {
+    save_scope_as = ks_scheme
+    scheme_target_character = { save_scope_as = ks_scheme_target }
+    scheme_owner = { save_scope_as = ks_scheme_owner }
+    random = {
+        chance = scheme_success_chance
+        save_scope_value_as = { name = ks_devour_success value = yes }
+    }
+    if = {
+        limit = { scope:ks_devour_success ?= yes }
+        if = {
+            limit = { is_scheme_exposed = yes }
+            save_scope_value_as = { name = ks_devour_exposed value = yes }
+        }
+        else = {
+            random = {
+                chance = { value = 100 subtract = scheme_secrecy }
+                save_scope_value_as = { name = ks_devour_exposed value = yes }
+            }
+        }
+        scope:ks_scheme_owner = {
+            if = {
+                limit = { NOT = { has_trait = huxian_cultivation } }
+                add_trait = huxian_cultivation
+            }
+            add_trait_xp = { trait = huxian_cultivation value = 20 }
+            if = {
+                limit = { scope:ks_devour_exposed ?= yes }
+                ks_change_karma = { AMOUNT = -20 }
+                add_trait = murderer
+            }
+            else = { ks_change_karma = { AMOUNT = -5 } }
+            trigger_event = ks_huxian_wars.0010
+        }
+        end_scheme = yes
+        scope:ks_scheme_target ?= {
+            if = {
+                limit = { scope:ks_devour_exposed ?= yes }
+                death = { death_reason = death_murder killer = scope:ks_scheme_owner }
+            }
+            else = { death = { death_reason = death_mysterious } }
+        }
+    }
+    else = {
+        scope:ks_scheme_owner = {
+            ks_change_karma = { AMOUNT = -10 }
+            trigger_event = ks_huxian_wars.0011
+        }
+        end_scheme = yes
+    }
+}
+
+ks_resolve_steal_realm = {
+    scheme_target_character = { save_scope_as = ks_usurp_target }
+    scheme_owner = { save_scope_as = ks_usurp_actor }
+    if = {
+        limit = { scope:ks_usurp_target ?= { ks_can_usurp_lover = { FOX = scope:ks_usurp_actor } } }
+        random = {
+            chance = scheme_success_chance
+            scope:ks_usurp_actor = {
+                set_variable = { name = ks_usurp_target value = scope:ks_usurp_target years = 10 }
+                trigger_event = ks_huxian_wars.0012
+            }
+        }
+        if = {
+            limit = { NOT = { scope:ks_usurp_actor.var:ks_usurp_target ?= scope:ks_usurp_target } }
+            scope:ks_usurp_actor = { trigger_event = ks_huxian_wars.0013 }
+        }
+    }
+    end_scheme = yes
+}

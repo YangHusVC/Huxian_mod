@@ -1,21 +1,15 @@
 ﻿activity_ks_cultivation = {
 	is_shown = {
 		#has_bp2_dlc_trigger = yes
-		highest_held_title_tier > tier_barony
 		is_playable_character = yes
-		OR={
-			culture = culture:huxian
-			culture = { has_cultural_tradition=tradition_ks_huxian }
-			has_trait = huxian_blood
-			has_trait = huxian_cultivation
-		}
+		ks_is_huxian = yes
 		trigger_if = {
 			limit = {
 				is_ai = yes
 			}
 			is_adult = yes
 			is_at_war = no
-			gold >= 1000#funeral_activity_cost
+			gold >= 150
 			#They should not always do this
 			NOT = { has_variable = conqueror }
 			trigger_if = { # Throttle Counts
@@ -757,7 +751,7 @@
 	# GRAPHICS
 	###################
 
-	header_background = "gfx/interface/illustrations/activity_header_backgrounds/activity_debate.dds"
+	header_background = "gfx/interface/illustrations/activity_header_backgrounds/activity_ks_cultivation.dds"
 
 	# Travel
 	background = { # Bridge

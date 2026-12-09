@@ -5,3 +5,11 @@
 ks_fox_tail_female = {
 	entity = { required_tags = "" shared_pose_entity = torso entity = "ks_fox_tail_female_entity" }
 }
+
+ks_nine_fox_tails_male = {
+	entity = { required_tags = "" shared_pose_entity = torso entity = "ks_nine_fox_tails_male_entity" }
+}
+
+ks_nine_fox_tails_female = {
+	entity = { required_tags = "" shared_pose_entity = torso entity = "ks_nine_fox_tails_female_entity" }
+}

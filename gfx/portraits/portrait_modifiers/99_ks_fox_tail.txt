@@ -2,6 +2,26 @@
 	usage = game
 	priority = 1
 
+	nine_tails = {
+		ignore_outfit_tags = yes
+		dna_modifiers = {
+			accessory = {
+				mode = add
+				gene = ks_fox_tail
+				template = ks_nine_fox_tails
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 100
+				exists = this
+				OR = { has_trait = ks_nine_tailed has_trait = ks_fivefold_attainment }
+			}
+		}
+	}
+
 	huxian_tail = {
 		ignore_outfit_tags = yes
 		dna_modifiers = {
@@ -17,6 +37,7 @@
 			modifier = {
 				add = 100
 				exists = this
+				NOR = { has_trait = ks_nine_tailed has_trait = ks_fivefold_attainment }
 				portrait_fox_ears_trigger = { CULTURE_FLAG = huxian }
 			}
 		}

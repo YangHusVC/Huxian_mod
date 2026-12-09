@@ -868,6 +868,19 @@ ks_bg_loser_end_result_tooltip_effect = {
 }
 
 ks_perk_interaction_0122_apply_effects_effect = {
+	scope:ks_bg_victor = {
+		if = {
+			limit = { ks_is_huxian = yes scope:ks_bg_loser = { NOT = { ks_is_huxian = yes } } }
+			ks_change_karma = { AMOUNT = -2 }
+		}
+	}
+	scope:ks_bg_loser = {
+		if = {
+			limit = { ks_is_huxian = yes scope:ks_bg_victor = { NOT = { ks_is_huxian = yes } } }
+			ks_change_karma = { AMOUNT = 2 }
+		}
+	}
+
 	ks_bg_stake_friendly_effect = {
 			VICTOR = scope:ks_bg_victor
 			LOSER = scope:ks_bg_loser

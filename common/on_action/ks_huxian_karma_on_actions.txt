@@ -1,0 +1,94 @@
+﻿on_marriage = { on_actions = { ks_karma_on_marriage } }
+ks_karma_on_marriage = {
+    trigger = { exists = scope:spouse }
+    effect = { ks_apply_karma_to_pair = { OTHER = scope:spouse AMOUNT = 10 } }
+}
+
+on_divorce = { on_actions = { ks_karma_on_divorce } }
+ks_karma_on_divorce = {
+    trigger = { exists = scope:spouse }
+    effect = { ks_apply_karma_to_pair = { OTHER = scope:spouse AMOUNT = -10 } }
+}
+
+on_set_relation_soulmate = { on_actions = { ks_karma_on_set_relation_soulmate } }
+ks_karma_on_set_relation_soulmate = {
+    trigger = { exists = scope:target }
+    effect = { ks_apply_karma_to_pair = { OTHER = scope:target AMOUNT = 20 } }
+}
+
+on_set_relation_lover = { on_actions = { ks_karma_on_set_relation_lover } }
+ks_karma_on_set_relation_lover = {
+    trigger = { exists = scope:target }
+    effect = { ks_apply_karma_to_pair = { OTHER = scope:target AMOUNT = 10 } }
+}
+
+on_set_relation_friend = { on_actions = { ks_karma_on_set_relation_friend } }
+ks_karma_on_set_relation_friend = {
+    trigger = { exists = scope:target }
+    effect = { ks_apply_karma_to_pair = { OTHER = scope:target AMOUNT = 5 } }
+}
+
+on_set_relation_rival = { on_actions = { ks_karma_on_set_relation_rival } }
+ks_karma_on_set_relation_rival = {
+    trigger = { exists = scope:target }
+    effect = { ks_apply_karma_to_pair = { OTHER = scope:target AMOUNT = -5 } }
+}
+
+on_birth_child = { on_actions = { ks_huxian_birth } }
+ks_huxian_birth = {
+    effect = {
+        if = {
+            limit = {
+                NOT = { ks_is_huxian = yes }
+                OR = {
+                    has_game_rule = ks_huxian_birth_rare
+                    has_game_rule = ks_huxian_birth_normal
+                    has_game_rule = ks_huxian_birth_frequent
+                }
+            }
+            random = {
+                chance = ks_fox_birth_chance
+                add_trait = huxian_blood
+            }
+        }
+        if = {
+            limit = {
+                ks_is_huxian = yes
+                OR = {
+                    mother ?= { has_variable = ks_karma }
+                    father ?= { has_variable = ks_karma }
+                }
+            }
+            set_variable = {
+                name = ks_karma
+                value = {
+                    value = 0
+                    if = { limit = { mother ?= { has_variable = ks_karma } } add = mother.var:ks_karma }
+                    if = { limit = { father ?= { has_variable = ks_karma } } add = father.var:ks_karma }
+                    divide = 2
+                    round = yes
+                }
+            }
+            ks_refresh_karma = yes
+        }
+    }
+}
+
+on_character_created = { on_actions = { ks_huxian_natural_creation } }
+
+ks_huxian_natural_creation = {
+    trigger = {
+        OR = {
+            scope:creation_reason = flag:pool
+            scope:creation_reason = flag:guests
+            scope:creation_reason = flag:court_populator
+        }
+        NOT = { has_trait = huxian_blood }
+    }
+    effect = {
+        random = {
+            chance = ks_fox_birth_chance
+            add_trait = huxian_blood
+        }
+    }
+}

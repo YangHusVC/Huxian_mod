@@ -1,0 +1,43 @@
+﻿namespace = ks_huxian_wars
+
+ks_huxian_wars.0001 = {
+    type = character_event
+    hidden = yes
+    immediate = { ks_start_exorcism = yes }
+}
+
+ks_huxian_wars.0010 = {
+    type = character_event
+    theme = intrigue
+    override_background = { reference = dungeon }
+    title = ks_huxian_wars.0010.t
+    desc = ks_huxian_wars.0010.desc
+    option = { name = ks_wuxing_acknowledge }
+}
+
+ks_huxian_wars.0011 = {
+    type = character_event
+    theme = intrigue
+    override_background = { reference = dungeon }
+    title = ks_huxian_wars.0011.t
+    desc = ks_huxian_wars.0011.desc
+    option = { name = ks_wuxing_acknowledge }
+}
+
+ks_huxian_wars.0012 = {
+    type = character_event
+    theme = intrigue
+    override_background = { reference = tgp_chinese_corridor_night }
+    title = ks_huxian_wars.0012.t
+    desc = ks_huxian_wars.0012.desc
+    option = { name = ks_wuxing_acknowledge }
+}
+
+ks_huxian_wars.0013 = {
+    type = character_event
+    theme = intrigue
+    override_background = { reference = tgp_chinese_corridor_night }
+    title = ks_huxian_wars.0013.t
+    desc = ks_huxian_wars.0013.desc
+    option = { name = ks_wuxing_acknowledge }
+}

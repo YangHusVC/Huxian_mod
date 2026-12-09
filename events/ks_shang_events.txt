@@ -1,0 +1,34 @@
+﻿namespace = ks_shang
+
+ks_shang.0001 = {
+    type = character_event
+    hidden = yes
+    trigger = {
+        ks_uses_vanilla_timeline = yes
+        global_var:ks_world_e_zhongyuan ?= {
+            holder = root
+            has_variable = ks_shang_capital_pending
+        }
+        province:10355.county.holder ?= {
+            OR = { this = root is_vassal_or_below_of = root }
+        }
+    }
+    immediate = {
+        # Wei represents the area of Chaoge on the vanilla map. Move to its county seat.
+        province:10355.county = { save_scope_as = ks_chaoge }
+        if = {
+            limit = { scope:ks_chaoge.holder != root }
+            create_title_and_vassal_change = { type = returned save_scope_as = ks_chaoge_transfer }
+            scope:ks_chaoge = {
+                change_title_holder = { holder = root change = scope:ks_chaoge_transfer }
+            }
+            resolve_title_and_vassal_change = scope:ks_chaoge_transfer
+        }
+        if = {
+            limit = { scope:ks_chaoge.holder = root }
+            scope:ks_chaoge = { set_title_name = ks_chaoge }
+            set_realm_capital = scope:ks_chaoge
+            global_var:ks_world_e_zhongyuan = { remove_variable = ks_shang_capital_pending }
+        }
+    }
+}

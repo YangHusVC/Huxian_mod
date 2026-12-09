@@ -1,0 +1,47 @@
+﻿ks_karma = {
+    value = 0
+    if = {
+        limit = { has_variable = ks_karma }
+        add = var:ks_karma
+    }
+    min = -100
+    max = 100
+}
+
+ks_tamamo_initial_demon_guard_stacks = {
+    value = max_military_strength
+    divide = 100 # Soldiers per stack of ks_demon_guard.
+    ceiling = yes
+    min = 4
+}
+
+ks_exorcist_base_stacks = {
+    value = highest_held_title_tier
+    multiply = 3
+    min = 3
+}
+
+ks_exorcism_bonus_stacks = {
+    value = 0
+    if = {
+        limit = { ks_karma = -100 }
+        add = ks_exorcist_base_stacks
+        divide = 2
+        ceiling = yes
+    }
+}
+
+ks_dao_chance = {
+    value = 55
+    if = {
+        limit = { has_character_modifier = ks_fruit_water }
+        add = 20
+    }
+}
+
+ks_fox_birth_chance = {
+    value = 0
+    if = { limit = { has_game_rule = ks_huxian_birth_rare } add = 0.025 }
+    else_if = { limit = { has_game_rule = ks_huxian_birth_normal } add = 0.10 }
+    else_if = { limit = { has_game_rule = ks_huxian_birth_frequent } add = 0.50 }
+}

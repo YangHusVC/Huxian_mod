@@ -1,0 +1,85 @@
+﻿ks_longevity_pact = { icon = health_positive }
+ks_fivefold_immortality = { icon = health_positive }
+ks_lifespan_debt = {
+    icon = health_negative
+    stacking = yes
+    health = -1
+}
+ks_karma_virtuous = {
+    icon = character_positive
+    general_opinion = 20
+    attraction_opinion = 10
+    owned_personal_scheme_success_chance_add = 15
+}
+ks_karma_vile = {
+    icon = character_negative
+    general_opinion = -30
+    attraction_opinion = -25
+    owned_personal_scheme_success_chance_add = -15
+    owned_hostile_scheme_success_chance_add = -12
+}
+ks_blessed_ruler = {
+    icon = stewardship_positive
+    monthly_income_mult = 0.10
+    character_capital_monthly_county_fertility_growth_add = 0.10
+}
+ks_blessed_county = {
+    icon = county_modifier_development_positive
+    agricultural_tax_mult = 0.15
+    trade_category_food_production_mult = 0.15
+    county_fertility_growth_add = 0.20
+    popular_opinion_add = 15
+}
+
+ks_seed_metal = {
+    icon = martial_positive
+}
+
+ks_fruit_metal = {
+    icon = martial_positive
+    martial = 4
+    prowess = 5
+    men_at_arms_maintenance = -0.15
+    heavy_infantry_damage_add = 8
+}
+
+ks_seed_wood = {
+    icon = health_positive
+}
+
+ks_fruit_wood = {
+    icon = health_positive
+    learning = 1
+    health = 0.4
+}
+
+ks_seed_water = {
+    icon = learning_positive
+}
+
+ks_fruit_water = {
+    icon = learning_positive
+    learning = 5
+}
+
+ks_seed_fire = {
+    icon = intrigue_positive
+}
+
+ks_fruit_fire = {
+    icon = intrigue_positive
+    intrigue = 5
+}
+
+ks_seed_earth = {
+    icon = stewardship_positive
+}
+
+ks_fruit_earth = {
+    icon = stewardship_positive
+    stewardship = 3
+    monthly_income_mult = 0.15
+    trade_category_all_production_mult = 0.10
+}
+
+ks_dao_dispersed = { icon = health_negative }

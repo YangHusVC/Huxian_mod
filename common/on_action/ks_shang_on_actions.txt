@@ -1,0 +1,46 @@
+﻿on_title_gain = { on_actions = { ks_shang_on_title_gain } }
+
+ks_shang_on_title_gain = {
+    trigger = {
+        ks_uses_vanilla_timeline = yes
+        exists = global_var:ks_world_e_zhongyuan
+        OR = {
+            AND = {
+                scope:title = global_var:ks_world_e_zhongyuan
+                has_trait = ks_greatest_huxian
+                OR = {
+                    scope:transfer_type = flag:conquest
+                    scope:transfer_type = flag:conquest_claim
+                    scope:transfer_type = flag:conquest_holy_war
+                    scope:transfer_type = flag:conquest_populist
+                }
+                NOT = { scope:title = { has_variable = ks_shang_renamed } }
+            }
+            AND = {
+                OR = {
+                    scope:title = province:10355.county
+                    scope:title = global_var:ks_world_e_zhongyuan
+                }
+                global_var:ks_world_e_zhongyuan = { has_variable = ks_shang_capital_pending }
+            }
+        }
+    }
+    effect = {
+        if = {
+            limit = {
+                scope:title = global_var:ks_world_e_zhongyuan
+                NOT = { scope:title = { has_variable = ks_shang_renamed } }
+            }
+            scope:title = {
+                set_title_name = ks_shang
+                set_capital_county = province:10355.county
+                set_variable = ks_shang_renamed
+                set_variable = ks_shang_capital_pending
+            }
+        }
+        # Wait until the title and vassal transfer has finished before moving the realm capital.
+        global_var:ks_world_e_zhongyuan.holder ?= {
+            trigger_event = { id = ks_shang.0001 days = 1 }
+        }
+    }
+}

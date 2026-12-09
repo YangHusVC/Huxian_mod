@@ -1,0 +1,13 @@
+﻿ks_huxian_birth = {
+    default = ks_huxian_birth_normal
+    ks_huxian_birth_disabled = {}
+    ks_huxian_birth_rare = {}
+    ks_huxian_birth_normal = {}
+    ks_huxian_birth_frequent = {}
+}
+
+ks_tamamo_story = {
+    default = ks_tamamo_story_on
+    ks_tamamo_story_on = {}
+    ks_tamamo_story_off = {}
+}

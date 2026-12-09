@@ -1,0 +1,165 @@
+﻿namespace = ks_wuxing
+
+ks_wuxing.0001 = {
+    type = character_event
+    theme = learning
+    override_background = { reference = tgp_study_asia }
+    title = ks_wuxing.0001.t
+    desc = ks_wuxing.0001.desc
+    option = {
+        name = {
+            trigger = { has_character_modifier = ks_seed_metal }
+            text = ks_retry_metal_option
+        }
+        name = {
+            trigger = { NOT = { has_character_modifier = ks_seed_metal } }
+            text = ks_dao_metal_option
+        }
+        trigger = { ks_can_seek_element = { ELEMENT = metal } }
+        ks_attempt_dao = { ELEMENT = metal }
+    }
+    option = {
+        name = {
+            trigger = { has_character_modifier = ks_seed_wood }
+            text = ks_retry_wood_option
+        }
+        name = {
+            trigger = { NOT = { has_character_modifier = ks_seed_wood } }
+            text = ks_dao_wood_option
+        }
+        trigger = { ks_can_seek_element = { ELEMENT = wood } }
+        ks_attempt_dao = { ELEMENT = wood }
+    }
+    option = {
+        name = {
+            trigger = { has_character_modifier = ks_seed_water }
+            text = ks_retry_water_option
+        }
+        name = {
+            trigger = { NOT = { has_character_modifier = ks_seed_water } }
+            text = ks_dao_water_option
+        }
+        trigger = { ks_can_seek_element = { ELEMENT = water } }
+        ks_attempt_dao = { ELEMENT = water }
+    }
+    option = {
+        name = {
+            trigger = { has_character_modifier = ks_seed_fire }
+            text = ks_retry_fire_option
+        }
+        name = {
+            trigger = { NOT = { has_character_modifier = ks_seed_fire } }
+            text = ks_dao_fire_option
+        }
+        trigger = { ks_can_seek_element = { ELEMENT = fire } }
+        ks_attempt_dao = { ELEMENT = fire }
+    }
+    option = {
+        name = {
+            trigger = { has_character_modifier = ks_seed_earth }
+            text = ks_retry_earth_option
+        }
+        name = {
+            trigger = { NOT = { has_character_modifier = ks_seed_earth } }
+            text = ks_dao_earth_option
+        }
+        trigger = { ks_can_seek_element = { ELEMENT = earth } }
+        ks_attempt_dao = { ELEMENT = earth }
+    }
+    option = { name = ks_wuxing_cancel }
+}
+
+ks_wuxing.0002 = {
+    type = character_event
+    theme = learning
+    override_background = { reference = tgp_study_asia }
+    title = ks_wuxing.0002.t
+    desc = ks_wuxing.0002.desc
+    option = { name = ks_wuxing_acknowledge }
+}
+
+ks_wuxing.0003 = {
+    type = character_event
+    theme = learning
+    override_background = { reference = tgp_study_asia }
+    title = ks_wuxing.0003.t
+    desc = ks_wuxing.0003.desc
+    option = { name = ks_wuxing_acknowledge }
+}
+
+ks_wuxing.0006 = {
+    type = character_event
+    theme = learning
+    override_background = { reference = wilderness_mountains }
+    title = ks_wuxing.0006.t
+    desc = ks_wuxing.0006.desc
+    option = { name = ks_wuxing_acknowledge }
+}
+
+ks_wuxing.0004 = {
+    type = character_event
+    theme = learning
+    title = ks_wuxing.0004.t
+    desc = ks_wuxing.0004.desc
+
+    trigger = { scope:ks_dao_heir ?= { ks_can_transmit_dao_to = { TEACHER = root } } }
+
+    option = {
+        name = ks_wuxing.0004.a
+        trigger = { scope:ks_dao_heir ?= { ks_can_transmit_dao_to = { TEACHER = root } } }
+        ks_transmit_dao = { HEIR = scope:ks_dao_heir }
+    }
+    option = { name = ks_wuxing_cancel }
+
+}
+
+ks_wuxing.0005 = {
+    type = character_event
+    theme = learning
+    override_background = { reference = dungeon }
+    title = ks_wuxing.0005.t
+    desc = ks_wuxing.0005.desc
+
+    trigger = { scope:ks_lifespan_offering ?= { ks_can_offer_lifespan = { OFFERER = root } } }
+
+    option = {
+        name = ks_wuxing.0005.a
+        trigger = {
+            has_trait = ks_longevity
+            has_character_modifier = ks_longevity_pact
+            scope:ks_lifespan_offering ?= { ks_can_offer_lifespan = { OFFERER = root } }
+        }
+        ks_offer_lifespan = { TARGET = scope:ks_lifespan_offering }
+    }
+    option = { name = ks_wuxing_cancel }
+
+}
+
+ks_wuxing.0007 = {
+    type = character_event
+    theme = learning
+    title = ks_wuxing.0007.t
+    desc = ks_wuxing.0007.desc
+    option = {
+        name = ks_atone_10
+        trigger = { has_trait_xp = { trait = huxian_cultivation value >= 10 } }
+        custom_tooltip = ks_atone_cost_10_tt
+        hidden_effect = { add_trait_xp = { trait = huxian_cultivation value = -10 } }
+        ks_atone = { PIETY = 50 KARMA = 5 }
+    }
+    option = {
+        name = ks_atone_20
+        trigger = { has_trait_xp = { trait = huxian_cultivation value >= 20 } }
+        custom_tooltip = ks_atone_cost_20_tt
+        hidden_effect = { add_trait_xp = { trait = huxian_cultivation value = -20 } }
+        ks_atone = { PIETY = 100 KARMA = 10 }
+    }
+    option = {
+        name = ks_atone_50
+        trigger = { has_trait_xp = { trait = huxian_cultivation value >= 50 } }
+        custom_tooltip = ks_atone_cost_50_tt
+        hidden_effect = { add_trait_xp = { trait = huxian_cultivation value = -50 } }
+        ks_atone = { PIETY = 250 KARMA = 25 }
+    }
+    option = { name = ks_wuxing_cancel }
+}

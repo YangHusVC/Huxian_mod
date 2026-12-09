@@ -1,6 +1,6 @@
 ﻿huxian_blood = {
-	birth=0.1
-	random_creation=0.1
+	birth=0
+	random_creation=0
 
 	intrigue = 3
 	

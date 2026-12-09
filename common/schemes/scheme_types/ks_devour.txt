@@ -1,0 +1,60 @@
+﻿ks_devour = {
+    skill = intrigue
+    desc = ks_devour_desc_general
+    success_desc = ks_devour_success_desc
+    discovery_desc = ks_devour_discovery_desc
+    icon = icon_scheme_murder
+    illustration = "gfx/interface/illustrations/event_scenes/dungeon.dds"
+    category = hostile
+    target_type = character
+    is_secret = yes
+    maximum_breaches = 5
+    cooldown = { years = 5 }
+    speed_per_skill_point = t2_spsp_owner_value
+    speed_per_target_skill_point = t2_spsp_target_value
+    base_progress_goal = t2_base_phase_length_value
+    maximum_secrecy = 95
+    base_maximum_success = t2_base_max_success_value
+    phases_per_agent_charge = 1
+    success_chance_growth_per_skill_point = t2_scgpsp_value
+    allow = { is_available_adult = yes ks_is_huxian = yes NOT = { has_character_flag = ks_devour_cooldown } }
+    valid = {
+        is_incapable = no
+        this != scope:target
+        ks_is_huxian = yes
+        scope:target = { is_adult = yes }
+    }
+    agent_leave_threshold = -25
+    agent_join_chance = {
+        base = 0
+        ai_agent_join_chance_basic_suite_modifier = yes
+        ai_agent_join_chance_hostile_grievous_modifier = yes
+    }
+    agent_groups_owner_perspective = { courtiers guests scripted_relations puppets }
+    agent_groups_target_character_perspective = { courtiers vassals }
+    valid_agent = { is_valid_agent_standard_trigger = yes }
+    odds_prediction = {
+        add = hostile_scheme_base_odds_prediction_target_is_char_value
+        add = odds_skill_contribution_intrigue_value
+        min = 0
+    }
+    base_success_chance = {
+        base = 0
+        scheme_type_skill_success_chance_modifier = { SKILL = INTRIGUE }
+        hostile_scheme_base_chance_modifier = yes
+        apply_calculated_scheme_success_chance_adjustments_modifier = yes
+    }
+    base_secrecy = { add = 80 }
+    on_start = {
+        set_variable = { name = ks_completed_phases value = 0 }
+        add_agent_slot = agent_assassin
+        add_agent_slot = agent_infiltrator
+        add_agent_slot = agent_alibi
+        scheme_owner = { add_character_flag = { flag = ks_devour_cooldown years = 5 } }
+    }
+    on_monthly = { hostile_scheme_monthly_discovery_chance_effect = yes }
+    on_phase_completed = {
+        change_variable = { name = ks_completed_phases add = 1 }
+        if = { limit = { var:ks_completed_phases >= 3 } ks_resolve_devour = yes }
+    }
+}

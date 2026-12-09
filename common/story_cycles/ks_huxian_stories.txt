@@ -1,0 +1,68 @@
+﻿ks_huxian_story = {
+    visible = yes
+    icon = { reference = "gfx/interface/icons/traits/huxian_blood.dds" }
+    visualization = {
+        tug_of_war_counter = {
+            variable_name = "ks_karma"
+            min = -100
+            max = 100
+            label = "ks_karma_label"
+            min_label = "ks_karma_evil"
+            max_label = "ks_karma_good"
+        }
+        decisions = { ks_seek_dao_decision ks_transmit_dao_decision ks_nine_tails_decision ks_fivefold_attainment_decision ks_atone_decision }
+        modifiers = {
+            ks_karma_virtuous ks_karma_vile ks_longevity_pact ks_fivefold_immortality ks_lifespan_debt ks_dao_dispersed
+            ks_seed_metal ks_seed_wood ks_seed_water ks_seed_fire ks_seed_earth
+            ks_fruit_metal ks_fruit_wood ks_fruit_water ks_fruit_fire ks_fruit_earth
+        }
+        traits = { huxian_blood huxian_cultivation ks_nine_tailed ks_greatest_huxian ks_fivefold_attainment }
+    }
+    on_setup = {
+        set_variable = { name = ks_karma value = story_owner.ks_karma }
+    }
+    on_owner_death = { end_story = yes }
+    effect_group = {
+        years = { 8 12 }
+        trigger = {
+            story_owner = {
+                ks_is_huxian = yes
+                ks_karma <= -60
+                is_landed = yes
+                is_independent_ruler = yes
+                is_at_war = no
+            }
+        }
+        triggered_effect = { effect = { story_owner = { trigger_event = ks_huxian_wars.0001 } } }
+    }
+    effect_group = {
+        days = 30
+        trigger = { story_owner = { has_trait = ks_lifespan_debt } }
+        triggered_effect = { effect = { story_owner = { ks_migrate_lifespan_debt = yes } } }
+    }
+    effect_group = {
+        days = 30
+        trigger = { story_owner = { has_trait = ks_longevity } }
+        triggered_effect = {
+            effect = {
+                story_owner = {
+                    if = {
+                        limit = { var:ks_longevity_days <= 30 }
+                        ks_end_longevity = yes
+                    }
+                    else = { change_variable = { name = ks_longevity_days subtract = 30 } }
+                }
+            }
+        }
+    }
+    effect_group = {
+        years = 5
+        trigger = { story_owner = { has_trait = ks_greatest_huxian is_landed = yes } }
+        triggered_effect = { effect = { story_owner = { ks_spawn_demon_guard = { STACKS = 4 } } } }
+    }
+}
+
+# Retain the old non-visible key so existing saves can migrate its owners.
+ks_dao_story = {
+    on_owner_death = { end_story = yes }
+}
