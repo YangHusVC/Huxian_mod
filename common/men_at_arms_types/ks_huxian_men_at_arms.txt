@@ -5,7 +5,7 @@
     pursuit = 18
     screen = 18
     stack = 100
-    illustration = { reference = heavy_infantry_asia }
+    # CK3 uses the regiment key for the icon and both illustration sizes.
     can_recruit = { has_character_modifier = ks_fruit_metal }
     counters = {
         skirmishers = 1

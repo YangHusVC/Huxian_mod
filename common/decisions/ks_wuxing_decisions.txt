@@ -152,7 +152,7 @@ ks_transmit_dao_decision = {
 
 ks_nine_tails_decision = {
     decision_group_type = major
-    picture = { reference = "gfx/interface/illustrations/decisions/decision_legend.dds" }
+    picture = { reference = "gfx/interface/illustrations/decisions/ks_nine_tails_bronze.dds" }
     desc = ks_nine_tails_decision_desc
     selection_tooltip = ks_nine_tails_decision_tooltip
     ai_check_interval = 36

@@ -100,7 +100,7 @@ ks_nine_tailed = {
 }
 
 ks_greatest_huxian = {
-    icon = "ks_nine_tailed.dds"
+    icon = "ks_greatest_huxian.dds"
     category = fame
     ruler_designer_cost = -1
     martial = 5

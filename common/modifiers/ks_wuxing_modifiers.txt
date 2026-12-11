@@ -32,11 +32,11 @@ ks_blessed_county = {
 }
 
 ks_seed_metal = {
-    icon = martial_positive
+    icon = ks_seed_metal
 }
 
 ks_fruit_metal = {
-    icon = martial_positive
+    icon = ks_fruit_metal
     martial = 4
     prowess = 5
     men_at_arms_maintenance = -0.15
@@ -44,39 +44,39 @@ ks_fruit_metal = {
 }
 
 ks_seed_wood = {
-    icon = health_positive
+    icon = ks_seed_wood
 }
 
 ks_fruit_wood = {
-    icon = health_positive
+    icon = ks_fruit_wood
     learning = 1
     health = 0.4
 }
 
 ks_seed_water = {
-    icon = learning_positive
+    icon = ks_seed_water
 }
 
 ks_fruit_water = {
-    icon = learning_positive
+    icon = ks_fruit_water
     learning = 5
 }
 
 ks_seed_fire = {
-    icon = intrigue_positive
+    icon = ks_seed_fire
 }
 
 ks_fruit_fire = {
-    icon = intrigue_positive
+    icon = ks_fruit_fire
     intrigue = 5
 }
 
 ks_seed_earth = {
-    icon = stewardship_positive
+    icon = ks_seed_earth
 }
 
 ks_fruit_earth = {
-    icon = stewardship_positive
+    icon = ks_fruit_earth
     stewardship = 3
     monthly_income_mult = 0.15
     trade_category_all_production_mult = 0.10

@@ -6,7 +6,7 @@
  ks_mod_listen_a_story_decision_tooltip: "世界各地的传说中存在着各种神奇的生物，你或许会想听一听有关他们的故事，甚至会想在现实中寻找他/她，与其一同创造故事本身"
  CHOOSE_STORY_BUTTON:0 "就决定是它了"
  listen_story_fox_decision: "听关于狐狸精的故事"
- listen_story_fox_decision_tooltip: "听一个关于狐狸精的故事
+ listen_story_fox_decision_tooltip: "听一个关于狐狸精的故事"
  listen_story_fox_decision_desc: "听一个关于狐狸精的故事"
  recruit_fox_cooldown_tt: "你最近已经听过这个故事了"
  ks_mod_events.0001.t: "狐狸精的传说"

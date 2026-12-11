@@ -17,7 +17,7 @@
  ks_unmatched_gender_and_sexuality_tt: "性取向不匹配"
  #EVENTS
  ks_bed_games.0000.t: "狐仙双修"
- ks_bed_games.0001.t: "$ks_bed_games.0000.t$
+ ks_bed_games.0001.t: "$ks_bed_games.0000.t$"
  ks_bed_games.0001.desc.intro.opening.defender: "[ks_bg_opponent.GetTitledFirstName]坐在床边，等待着一会儿将开始的活动，[ks_bg_opponent.GetHerHis]边坐边等，面容上明显露出了#color_blue_gray 兴奋和期待#!。"
  ks_bed_games.0001.desc.intro.opening.attacker: "[ks_bg_opponent.GetTitledFirstName]坐到我的身边。我们的狐仙双修即将开始，而[ks_bg_opponent.GetHerHis]向我靠过来，"
  ks_bed_games.0001.desc.intro.subsequent: "狐仙双修继续进行着，四周弥漫着淫靡的气息，[ks_bg_opponent.GetFirstName]接着发动了攻势，"

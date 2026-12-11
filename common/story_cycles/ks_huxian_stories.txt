@@ -1,6 +1,7 @@
 ﻿ks_huxian_story = {
     visible = yes
-    icon = { reference = "gfx/interface/icons/traits/huxian_blood.dds" }
+    icon = { reference = "gfx/interface/icons/story_cycles/ks_huxian_story.dds" }
+    background = { reference = "gfx/interface/illustrations/story_cycles/ks_huxian_story.dds" }
     visualization = {
         tug_of_war_counter = {
             variable_name = "ks_karma"

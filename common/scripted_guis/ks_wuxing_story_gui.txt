@@ -1,0 +1,70 @@
+﻿ks_wuxing_story_panel_visible = {
+    scope = character
+    saved_scopes = { story }
+    is_shown = { scope:story = { story_type = ks_huxian_story } }
+}
+
+ks_wuxing_show_metal_fruit = {
+    scope = character
+    is_shown = { has_character_modifier = ks_fruit_metal }
+}
+
+ks_wuxing_show_metal_seed = {
+    scope = character
+    is_shown = {
+        has_character_modifier = ks_seed_metal
+        NOT = { has_character_modifier = ks_fruit_metal }
+    }
+}
+
+ks_wuxing_show_wood_fruit = {
+    scope = character
+    is_shown = { has_character_modifier = ks_fruit_wood }
+}
+
+ks_wuxing_show_wood_seed = {
+    scope = character
+    is_shown = {
+        has_character_modifier = ks_seed_wood
+        NOT = { has_character_modifier = ks_fruit_wood }
+    }
+}
+
+ks_wuxing_show_water_fruit = {
+    scope = character
+    is_shown = { has_character_modifier = ks_fruit_water }
+}
+
+ks_wuxing_show_water_seed = {
+    scope = character
+    is_shown = {
+        has_character_modifier = ks_seed_water
+        NOT = { has_character_modifier = ks_fruit_water }
+    }
+}
+
+ks_wuxing_show_fire_fruit = {
+    scope = character
+    is_shown = { has_character_modifier = ks_fruit_fire }
+}
+
+ks_wuxing_show_fire_seed = {
+    scope = character
+    is_shown = {
+        has_character_modifier = ks_seed_fire
+        NOT = { has_character_modifier = ks_fruit_fire }
+    }
+}
+
+ks_wuxing_show_earth_fruit = {
+    scope = character
+    is_shown = { has_character_modifier = ks_fruit_earth }
+}
+
+ks_wuxing_show_earth_seed = {
+    scope = character
+    is_shown = {
+        has_character_modifier = ks_seed_earth
+        NOT = { has_character_modifier = ks_fruit_earth }
+    }
+}
