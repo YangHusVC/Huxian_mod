@@ -58,7 +58,6 @@ ks_grant_dao_fruit = {
         add_character_flag = ks_longevity_started
         add_trait = ks_longevity
         set_immortal_age = 25
-        add_character_modifier = { modifier = ks_longevity_pact years = 20 }
         set_variable = { name = ks_longevity_days value = 7300 }
     }
 }
@@ -96,7 +95,6 @@ ks_end_longevity = {
         limit = { has_trait = ks_longevity }
         remove_trait = ks_longevity
     }
-    remove_character_modifier = ks_longevity_pact
     if = { limit = { has_variable = ks_longevity_days } remove_variable = ks_longevity_days }
 }
 
@@ -117,8 +115,6 @@ ks_offer_lifespan = {
         add_character_flag = ks_longevity_extended
         change_variable = { name = ks_longevity_days add = 3650 }
     }
-    remove_character_modifier = ks_longevity_pact
-    add_character_modifier = ks_longevity_pact
     ks_migrate_lifespan_debt = yes
     add_character_modifier = ks_lifespan_debt
     ks_change_karma = { AMOUNT = -10 }

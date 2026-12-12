@@ -80,7 +80,7 @@ ks_offer_lifespan_decision = {
     desc = ks_offer_lifespan_decision_desc
     selection_tooltip = ks_offer_lifespan_decision_tooltip
     ai_check_interval = 0
-    is_shown = { has_trait = ks_longevity has_character_modifier = ks_longevity_pact }
+    is_shown = { ks_has_active_longevity = yes }
     is_valid = {
         is_available_adult = yes
         ks_has_lifespan_candidate = yes

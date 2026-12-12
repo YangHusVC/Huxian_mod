@@ -751,7 +751,7 @@
 	# GRAPHICS
 	###################
 
-	header_background = "gfx/interface/illustrations/activity_header_backgrounds/activity_ks_cultivation.dds"
+	header_background = "gfx/interface/illustrations/activity_header_backgrounds/activity_debate.dds"
 
 	# Travel
 	background = { # Bridge

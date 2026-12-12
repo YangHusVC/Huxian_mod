@@ -64,7 +64,7 @@ ks_fruit_earth = {
     ruler_designer_cost = -1
 }
 ks_longevity = {
-    icon = "huxian_cultivation_4.dds"
+    icon = "ks_longevity.dds"
     category = fame
     ruler_designer_cost = -1
     immortal = yes
@@ -112,7 +112,7 @@ ks_greatest_huxian = {
 }
 
 ks_fivefold_attainment = {
-    icon = "ks_fivefold_attainment.dds"
+    icon = "ks_fivefold_attainment_cloud_relief_teal.dds"
     category = fame
     ruler_designer_cost = -1
     immortal = yes

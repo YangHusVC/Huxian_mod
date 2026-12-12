@@ -1,24 +1,23 @@
-狐仙 (ver. 1.0.9)
+狐仙 (ver. 1.2.0)
 
 [h1]为CK3的世界引入了一种新的幻想种族——狐仙/狐狸精[/h1]
 
 
-[h1]V1.1更新——狐仙外观重置：[/h1]
+[h1]V1.2更新——大重置：[/h1]
 
-[h2]V1.0.9 update[/h2]
-此版本适配了CK3 1.19，重置了狐仙的外观，及进行了一些平衡调整。
+此版本适配了CK3 1.21，增加了狐尾和风味决议、事件。
 
-调整了狐仙的默认角色DNA，内置了"东亚女性美化"MOD的基因（已征得作者同意），使得默认角色更好看
+现在狐仙与狐尾绑定，通过特殊决议可以获得九尾的特殊装饰
 
-设置了一个游戏规则选项，可以选择狐仙角色是采用随机任何发型还是中华发型
+增加了“证道”系列决议，将狐仙修炼的经验转化为金木水火土五个方面的能力：招募妖物兵士、永葆青春、以美色窃国等等
 
-增加了一些狐仙文化默认的家族名和名字
+狐仙故事系统，专注于修炼与狐仙在人们心中的善恶评判
 
-待完成：
+通过“散功传道”，将修行的果实在家族间流传，让修行成为家族的志业
 
-狐狸尾巴的模型，已经在做了。我打算使用P社马的模型改一下，不过这样我能先得到一个马尾巴和马耳的模型，如果有人想要马娘模组，欢迎在评论区告诉我
+在证道达到一定阶段后成为强大的九尾狐，开始王道征途
 
-一个小决议，可以花费狐仙修炼的经验来换取增益，不过也请小心走火入魔
+12世纪末，名为“玉藻前”的妖狐将尝试夺取日本皇位，并与天皇和阴阳师的大军交战。可以选择扮演玉藻前。
 
 
 [h2]特色：[/h2]
@@ -26,7 +25,7 @@
 
 （2）新的活动、人物交互、数个决议、数十个事件，涉及获得狐仙廷臣、进行修炼、像狐仙一样附身异性角色并吸取精气等
 
-（3）加入了新的头饰——狐狸耳朵，和狐仙文化/特质的人物绑定，其它正常角色也可在理发器中佩戴
+（3）加入了新的狐狸耳朵和狐狸尾巴，以及美化的狐仙DNA
 
 [h2]Q&A[/h2]
 [h3]1.我该如何获得一个狐仙[/h3]
@@ -43,15 +42,15 @@
 [h3]4.关于融合狐仙文化[/h3]
 务必融合了“狐仙认同”的文化传统，以保证融合后的文化拥有狐仙文化的所有特色（例：狐耳、修炼活动）。“狐仙认同”只能通过融合有该传统的文化获得
 
-[h3]5.为什么狐仙修炼特质最高是“八尾”[/h3]
-因为“九尾”代表着极为强大的狐仙，在未来版本中将允许你踏上更为艰巨的成为九尾狐仙之路
+[h3]5.如何修炼和成为“九尾”[/h3]
+通过角色交互中的“狐仙双修”“食人肝髓”，以及活动“狐仙修炼”来提升狐仙修炼经验
+狐仙修炼经验达到100后，可以进行五行证道，取得均衡的三项以上的证道结果后（至少三个属性能排列成对称的锐角等腰三角形），点击重要决议即可使你和后代成为九尾狐
 
 [h3]S1.我遇到了问题，并希望帮助MOD改进，但不知道该怎么做/在评论区难以准确描述问题[/h3]
 感谢！如果评论区难以描述你遇到的问题，您可以发送：报错的详细描述，图片，同时启用的MOD，以及~\Documents\Paradox Interactive\Crusader Kings III\logs下的相关文件（最后一项非常推荐）
 
 [h3]S2.联系作者和讨论[/h3]
 邮箱：1748143691@qq.com
-论坛：https://tieba.baidu.com/p/10089548149?pid=152690624513&cid=0#152690624513
 
 [h2]兼容性[/h2]
 和其它服饰MOD，特别是增加了附属头饰的MOD会出现附属头饰的覆盖（例：狐耳不能显示）
@@ -66,200 +65,171 @@
 感谢stalindlrp和AmishCyborg的工作！
 狐仙文化的基因组来自[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3035543804 ]东亚女性美化Oriental Beauty[/url]模组，感谢雪里圣下和其它贡献者
 
-[h2]更新内容(v1.0.9)[/h2]
-调整了狐仙的默认角色DNA，内置了"东亚女性美化"MOD的基因
-设置了一个游戏规则选项，可以选择狐仙角色是采用随机任何发型还是中华发型
-增加了一些狐仙文化默认的家族名和名字
-略微缩短了狐仙修炼活动的时间
-为狐仙文化添加了默认科技
+[h2]更新内容(v1.2.0)[/h2]
+增加狐尾、九尾的配饰，与狐仙绑定
+增加了“证道”系列决议
+增加狐仙故事循环，将狐仙的行为与善恶值关联
+增加“散功传道”决议
+增加成为九尾狐和逍遥登仙的重要决议，获得关键特质
+增加“食人肝髓”“狐仙赐福”的角色交互
+增加魑魅魍魉兵士和退魔冒险者事件
+增加“玉藻前”事件链
 优化了部分语言的本地化
 
 
-Fox Spirit (ver. 1.0.9)
+Fox Spirit (ver. 1.2.0)
 
-[h1]Introduces a New Fantasy Race to CK3 — Fox Spirits/Huxian[/h1]
-
-
-[h1]V1.1 Update — Fox Spirit Appearance Rework:[/h1]
-
-[h2]V1.0.9 update[/h2]
-This version is compatible with CK3 1.19. It reworks the appearance of Fox Spirits and includes several balance adjustments.
-
-The default Fox Spirit DNA has been adjusted, integrating genes from the "Oriental Beauty" mod (used with permission), making default characters more visually appealing.
-
-A new game rule has been added, allowing you to choose whether Fox Spirit characters use all hairstyles randomly or only Chinese hairstyles.
-
-Additional default dynasty names and given names have been added for Fox Spirit culture.
-
-To be completed:
-
-Fox tail model — currently in development. I plan to modify Paradox horse models, which will initially result in horse tails and ears. If anyone is interested in a “horse girl/Umamusume” mod, mention it in the comments, please.
-
-A minor decision that allows you to spend Fox Spirit Cultivation experience for bonuses — but beware of cultivation deviation.
+[h1]A new fantasy race for CK3 — Fox Spirits (Huxian)[/h1]
 
 
-[h2]Features:[/h2]
+[h1]V1.2 Update — Major Overhaul[/h1]
 
-Adds the Fox Spirit, a legendary creature from Chinese/East Asian mythology, including Fox Spirit culture and unique traits.
+This release is compatible with CK3 1.21 and adds fox tails, new flavor decisions, and events.
 
-New activities, character interactions, several decisions, and dozens of events covering recruitment of Fox Spirit courtiers, cultivation, and possession of opposite-sex characters to absorb vital energy.
+Fox spirits now have fox tails. A special decision unlocks a distinctive nine-tail accessory.
 
-Adds a new head accessory — fox ears — bound to characters with Fox Spirit culture/traits, but also wearable by normal characters via the barber interface.
+The new “Dao of the Five Elements” decisions turn cultivation experience into powers associated with Metal, Wood, Water, Fire, and Earth. Recruit demon regiments, remain forever young, or use your charms to usurp a realm.
 
+A new Fox Spirit story follows your cultivation and tracks whether people see your deeds as good or evil.
+
+“Relinquish Cultivation and Pass on the Dao” lets you pass the fruits of your practice down through your family, making cultivation a family calling.
+
+Advance far enough along the Dao to become a mighty Nine-Tailed Fox and set out to build your own realm.
+
+In the late 12th century, a fox spirit named Tamamo-no-Mae will attempt to seize the Japanese throne and face the armies of the Emperor and the onmyōji. You can choose to play as Tamamo-no-Mae.
+
+
+[h2]Features[/h2]
+(1) Fox spirits, legendary beings from Chinese and East Asian mythology, join CK3 with their own culture and unique traits.
+
+(2) New activities, character interactions, several decisions, and dozens of events let you recruit fox spirit courtiers, cultivate your powers, and possess characters of the opposite sex to absorb their vital energy.
+
+(3) Adds fox ears, fox tails, and refined DNA presets for fox spirits.
 
 [h2]Q&A[/h2]
+[h3]1. How do I find a fox spirit?[/h3]
+Open the Decisions panel and select “Listen to a Story” to start the event.
 
-[h3]1. How do I obtain a Fox Spirit?[/h3]
-Look for the “Listen to a Story” decision; clicking it will trigger the relevant event.
+[h3]2. How can my descendants become fox spirits?[/h3]
+The quickest way is to have children with a character who has the “Fox Spirit Bloodline” trait, usually a fox spirit. Your children have a chance to inherit it. Those who do can adopt Fox Spirit culture through a decision.
 
-[h3]2. How do I make my offspring Fox Spirits?[/h3]
-The fastest method in the current version is to have children with a character who has the “Fox Spirit Bloodline” trait (usually a Fox Spirit). Offspring have a chance to inherit the trait, and children with “Fox Spirit Bloodline” can use a decision to convert their culture.
+[h3]3. Can I cultivate if I have a fox spirit trait but haven’t adopted Fox Spirit culture?[/h3]
+Yes. The “Fox Spirit Cultivation” trait unlocks all Fox Spirit activities and interactions, though obtaining it can be harder without the culture.
+If a fox spirit initiates “Fox Spirit Dual Cultivation” with you, you receive the “Fox Spirit Cultivation” trait at the end of the minigame.
+You can also take the “Attempt to Suppress Fox Spirit Blood” decision and choose to do nothing. There is a small chance of a follow-up event that grants the trait.
 
-[h3]3. I have Fox Spirit traits but haven’t converted to Fox Spirit culture. Can I cultivate?[/h3]
-Yes! As long as you have the “Fox Spirit Cultivation” trait, you can engage in all Fox Spirit activities and interactions, though it may be more challenging.
+[h3]4. What should I know about hybridizing with Fox Spirit culture?[/h3]
+Keep the “Fox Spirit Identity” tradition in your hybrid culture to retain all Fox Spirit features, including fox ears and the cultivation activity. You can only obtain this tradition by hybridizing with a culture that already has it.
 
-When a Fox Spirit uses the “Dual Cultivation” interaction on you, completing the mini-game grants the “Fox Spirit Cultivation” trait.
+[h3]5. How do I cultivate and become a Nine-Tailed Fox?[/h3]
+Gain cultivation experience through the “Fox Spirit Dual Cultivation” and “Devour Liver and Marrow” interactions, or through the “Fox Spirit Cultivation” activity.
+At 100 cultivation experience, you can pursue the Dao of the Five Elements. Attain at least three elements whose positions on the Five Elements diagram form an acute isosceles triangle. You can then take the major decision that makes you and your descendants Nine-Tailed Foxes.
 
-Additionally, using the “Attempt to Remove Fox Spirit Bloodline Effects” decision and choosing to do nothing has a small chance to trigger a follow-up event granting the “Fox Spirit Cultivation” trait.
+[h3]S1. I ran into a problem and want to help improve the mod. What should I send if it’s hard to explain in the comments?[/h3]
+Thank you! Please send a detailed description of the error, screenshots, a list of enabled mods, and, if possible, the relevant files from ~\Documents\Paradox Interactive\Crusader Kings III\logs. Including the logs is highly recommended.
 
-[h3]4. About hybrid Fox Spirit cultures[/h3]
-Make sure to include the “Fox Spirit Identity” cultural tradition to ensure the hybrid culture retains all features of Fox Spirit culture (e.g., fox ears, cultivation activities). This tradition can only be obtained by hybridizing with a culture that already has it.
-
-[h3]5. Why is “Eight Tails” the maximum for the Fox Spirit cultivation trait?[/h3]
-Because “Nine Tails” represents an extremely powerful Fox Spirit. Future versions will allow players to pursue the more challenging path to become a Nine-Tailed Fox Spirit.
-
-[h3]S1. I encountered an issue and want to help improve the MOD, but can’t describe it clearly[/h3]
-Thank you! If the issue is difficult to describe in comments, please provide: a detailed description of the error, screenshots, active MODs, and relevant files from ~\Documents\Paradox Interactive\Crusader Kings III\logs (highly recommended).
-
-[h3]S2. Contact and Discussion[/h3]
-Email: 1748143691@qq.com  
-Forum: https://tieba.baidu.com/p/10089548149?pid=152690624513&cid=0#152690624513
-
+[h3]S2. Contact and discussion[/h3]
+Email: 1748143691@qq.com
 
 [h2]Compatibility[/h2]
-Conflicts may occur with other outfit MODs, especially those adding accessory headwear (e.g., fox ears may not display).
-
-If issues arise, try adjusting the MOD load order.
+Other clothing mods, especially those that add accessory headgear, may override accessories and hide fox ears.
+If you run into a conflict with another mod, try adjusting your load order.
 
 
 [h2]Translations[/h2]
-Currently available in Chinese, English, Russian, French, Japanese, and Korean (all non-Chinese versions are AI translations). Better human translations are welcome.
-
+Available in Chinese, English, Russian, French, Japanese, and Korean. All translations from Chinese are AI-generated. Contributions from human translators are welcome.
 
 [h2]Acknowledgements[/h2]
-The fox ear model is adapted from an existing cat ear model. The original Catnip Kings: Elder Kings 2 Edition (Outdated) MOD is from loverslab (stalindlrp), and the cat ear model was created by AmishCyborg.
-
+The fox ears were adapted from the cat ear model in the Steam Workshop mod Catnip Kings: Elder Kings 2 Edition (Outdated). The mod comes from stalindlrp on LoversLab, and the cat ear model was made by AmishCyborg.
 Thanks to stalindlrp and AmishCyborg for their work!
+The Fox Spirit culture DNA comes from the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3035543804 ]Oriental Beauty[/url] mod. Thanks to 雪里圣下 and the other contributors.
 
-Fox Spirit cultural DNA is based on the "Oriental Beauty" mod. Thanks to 雪里圣下 and other contributors.
-
-
-[h2]Changelog (v1.0.9)[/h2]
-
-Adjusted default Fox Spirit DNA, integrating genes from the "Oriental Beauty" mod
-
-Added a game rule for hairstyle selection (all vs Chinese-only)
-
-Added more default Fox Spirit names and dynasties
-
-Slightly reduced Fox Spirit cultivation activity duration
-
-Added default innovations for Fox Spirit culture
-
-Improved localization in several languages
+[h2]Changelog (v1.2.0)[/h2]
+Added fox tail and nine-tail accessories tied to fox spirits.
+Added the Dao cultivation decisions.
+Added a Fox Spirit story cycle that ties your actions to a good-and-evil score.
+Added “Relinquish Cultivation and Pass on the Dao.”
+Added the major decisions “The Nine Tails Appear” and “Ascend Beyond the World,” which grant key traits.
+Added the “Devour Liver and Marrow” and “Fox Spirit’s Blessing” character interactions.
+Added the Demon Host men-at-arms and events featuring exorcist adventurers.
+Added the Tamamo-no-Mae event chain.
+Improved localization in several languages.
 
 
+Лисьи духи (вер. 1.2.0)
+
+[h1]Новая фантастическая раса в CK3 — лисьи духи (хули-цзин)[/h1]
 
 
+[h1]Обновление V1.2 — масштабная переработка[/h1]
 
-Лисий Дух (ver. 1.0.0) — Перевод ChatGPT
-[h1]Вводит новую фантастическую расу в CK3 — Лисьи духи / Кицунэ[/h1]
+Эта версия совместима с CK3 1.21. В ней появились лисьи хвосты, новые тематические решения и события.
 
-[h1]Обновление V1.0 — Культивация лисьего духа:[/h1]
+У лисьих духов теперь есть хвосты. Особое решение открывает украшение с девятью хвостами.
 
-[h2]Обновление V1.0.0[/h2]
-В этой версии введена механика культивации лисьего духа, добавлены новые действия, взаимодействия и события для лисьих духов и персонажей с гибридными культурами.
+Новые решения о постижении Дао превращают опыт практики в способности пяти стихий: металла, дерева, воды, огня и земли. Нанимайте отряды демонов, сохраняйте вечную молодость или используйте своё обаяние, чтобы захватить чужую державу.
 
-Амбициозные игроки, стремящиеся стать могущественными лисьими духами, могут получать значительные бонусы к способностям, репутации и здоровью через культивацию и совместную культивацию с другими лисьими духами.
+Новое сказание о лисьем духе отражает ваш путь практики и показывает, считают ли люди ваши поступки добрыми или злыми.
 
-Игроки, ориентированные на ролевую игру и стабильный опыт, смогут легче создавать гибридную культуру лисьего духа, сохраняя все культурные особенности лисьего духа и расширяя свободу действий.
+Решение «Оставить практику и передать Дао» позволяет передать плоды практики потомкам и сделать её призванием всей семьи.
 
-Кроме того, взаимодействие «Совместная культивация лисьего духа» может быть применено к любому персонажу с совместимой ориентацией, позволяя овладеть конкретными персонажами и участвовать в мини-игре в кровати.
+Продвинувшись достаточно далеко в постижении Дао, вы сможете стать могущественной девятихвостой лисой и начать борьбу за собственную державу.
 
-Для игроков, которые хотят лишь сохранить черты лисьей крови без изменения культуры, доступны новые решения, частично компенсирующие негативные эффекты наследия лисьей крови.
+В конце XII века лисица-оборотень Тамамо-но Маэ попытается захватить японский престол и вступит в бой с войсками императора и оммёдзи. Вы можете выбрать игру за Тамамо-но Маэ.
 
-[h2]Особенности:[/h2]
 
-Добавлена раса лисьих духов, легендарное существо из китайской/восточноазиатской мифологии, с культурой лисьего духа и уникальными чертами.
+[h2]Особенности[/h2]
+(1) В CK3 появляются лисьи духи — легендарные существа китайской и восточноазиатской мифологии, со своей культурой и особыми чертами.
 
-Новые действия, взаимодействия с персонажами, несколько решений и десятки событий, включая набор придворных лисьих духов, культивацию и овладение персонажами противоположного пола для поглощения жизненной энергии.
+(2) Новые занятия, взаимодействия с персонажами, несколько решений и десятки событий позволяют приглашать лисьих духов ко двору, заниматься практикой и вселяться в персонажей противоположного пола, чтобы поглощать их жизненную энергию.
 
-Добавлен новый аксессуар для головы — лисьи уши, привязанный к персонажам с культурой/чертой лисьего духа, также доступный для обычных персонажей через интерфейс парикмахера.
+(3) Добавлены лисьи уши, хвосты и улучшенные наборы ДНК для внешности лисьих духов.
 
-[h2]Вопросы и ответы:[/h2]
+[h2]Вопросы и ответы[/h2]
+[h3]1. Как найти лисьего духа?[/h3]
+Откройте меню решений и выберите «Послушать историю», чтобы запустить нужное событие.
 
-[h3]1. Как получить лисьего духа?[/h3]
-Найдите решение «Послушать историю»; нажатие на него запускает соответствующее событие.
+[h3]2. Как сделать своих потомков лисьими духами?[/h3]
+Быстрее всего завести детей с персонажем, у которого есть черта «Кровь лисьего духа». Обычно это лисий дух. Дети могут унаследовать эту черту, а те, кому она досталась, смогут принять культуру лисьих духов через решение.
 
-[h3]2. Как сделать моих потомков лисьими духами?[/h3]
-В текущей версии самый быстрый способ — иметь детей с персонажем, обладающим чертой «Наследие лисьего духа» (обычно это лисьий дух). Потомки могут унаследовать черту, а дети с «Наследием лисьего духа» могут использовать решение для смены культуры.
+[h3]3. У меня есть черта лисьего духа, но я не принял его культуру. Могу ли я заниматься практикой?[/h3]
+Да. Черта «Практика лисьего духа» открывает все связанные занятия и взаимодействия, хотя без соответствующей культуры получить её сложнее.
+Если лисий дух начнёт с вами «Парную практику лисьего духа», по окончании мини-игры вы получите черту «Практика лисьего духа».
+Можно также принять решение «Попытаться устранить влияние крови лисьего духа» и выбрать вариант «Ничего не делать». С небольшой вероятностью последует событие, которое даст эту черту.
 
-[h3]3. У меня есть черта лисьего духа, но я не сменил культуру. Могу ли я культивировать?[/h3]
-Да! Если у вас есть черта «Культивация лисьего духа», вы можете участвовать во всех соответствующих действиях и взаимодействиях, хотя это может быть сложнее для вашей ситуации.
-Если лисьий дух использует на вас взаимодействие «Совместная культивация», завершение мини-игры дает черту «Культивация лисьего духа».
-Кроме того, использование решения «Попытка убрать влияние наследия лисьей крови» и выбор «ничего не делать» имеет небольшой шанс запустить последующее событие с наградой чертой «Культивация лисьего духа».
+[h3]4. Что важно при создании гибридной культуры с лисьими духами?[/h3]
+Сохраните традицию «Самосознание лисьих духов», чтобы гибридная культура унаследовала все особенности лисьих духов, в том числе лисьи уши и занятие практикой. Получить эту традицию можно только при объединении с культурой, у которой она уже есть.
 
-[h3]4. О гибридных культурах лисьих духов[/h3]
-Обязательно включите культурную традицию «Идентичность лисьего духа», чтобы гибридная культура сохранила все особенности лисьей культуры (например, лисьи уши, действия по культивации). «Идентичность лисьего духа» можно получить только путем слияния культур с этой традицией.
+[h3]5. Как развивать практику и стать девятихвостой лисой?[/h3]
+Опыт дают взаимодействия «Парная практика лисьего духа» и «Пожрать печень и костный мозг», а также занятие «Практика лисьего духа».
+Набрав 100 опыта практики, вы сможете начать постигать Дао пяти стихий. Постигните как минимум три стихии, расположенные на схеме так, чтобы образовался остроугольный равнобедренный треугольник. После этого важное решение позволит вам и вашим потомкам стать девятихвостыми лисами.
 
-[h3]5. Почему максимальное значение черты культивации — «Восемь хвостов»?[/h3]
-Потому что «Девять хвостов» представляет крайне могущественного лисьего духа. В будущих версиях будет доступен более сложный путь, чтобы стать Девятихвостым лисьим духом.
+[h3]S1. Я столкнулся с проблемой и хочу помочь улучшить мод. Что прислать, если её трудно описать в комментариях?[/h3]
+Спасибо! Пришлите подробное описание ошибки, скриншоты, список включённых модов и, по возможности, соответствующие файлы из ~\Documents\Paradox Interactive\Crusader Kings III\logs. Особенно полезно приложить журналы игры.
 
-[h3]S1. Будет ли MOD продолжать обновляться?[/h3]
-MOD продолжит добавлять новый контент, включая как минимум два крупных обновления:
-
-Версия 1.1.0 уточнит отношения между вами (в том числе как человеком) и лисьими духами, позволяя романтические отношения между людьми и демонами через свидания и другие активности.
-
-Версия 1.2.0 позволит вам стать «Величайшим лисом» — Девятихвостым лисом, а также представит легендарного завоевателя-лисьего духа, активного во времена CK3.
-Кроме того, MOD продолжит расширение контента, тонкую настройку и эстетические улучшения, включая множество лисьих ушей, хвостов и эксклюзивный генетический пул лисьего духа.
-
-[h3]S2. Я столкнулся с проблемой и хочу помочь улучшить MOD, но не знаю, как точно её описать[/h3]
-Спасибо! Если проблему сложно описать в комментариях, вы можете отправить: подробное описание ошибки, скриншоты, активные MODы и соответствующие файлы из ~\Documents\Paradox Interactive\Crusader Kings III\logs (очень рекомендуется).
-
-[h3]S3. Контакты и обсуждение[/h3]
+[h3]S2. Связь с автором и обсуждение[/h3]
 Эл. почта: 1748143691@qq.com
 
-Форум: https://tieba.baidu.com/p/10089548149?pid=152690624513&cid=0#152690624513
-
 [h2]Совместимость[/h2]
-Могут возникнуть конфликты с другими MODами костюмов, особенно с теми, которые добавляют аксессуары для головы (например, лисьи уши могут не отображаться).
-Если возникают проблемы, попробуйте изменить порядок загрузки MODов.
+Другие моды на одежду, особенно добавляющие аксессуары для головы, могут переопределять аксессуары, из-за чего лисьи уши не будут отображаться.
+При конфликте с другим модом попробуйте изменить порядок загрузки.
+
 
 [h2]Переводы[/h2]
-В настоящее время доступны на китайском, английском, русском, французском, японском и корейском (все версии, кроме китайской, являются переводами AI). Любые улучшенные человеческие переводы приветствуются.
+Мод доступен на китайском, английском, русском, французском, японском и корейском языках. Все переводы с китайского сделаны с помощью ИИ. Будем рады помощи переводчиков.
 
 [h2]Благодарности[/h2]
-Модель лисьих ушей адаптирована из модели кошачьих ушей, созданной другими. Оригинальный мод Catnip Kings: Elder Kings 2 Edition (Outdated) предоставлен loverslab (stalindlrp), модель кошачьих ушей создана AmishCyborg.
+Лисьи уши сделаны на основе модели кошачьих ушей из мода Catnip Kings: Elder Kings 2 Edition (Outdated) в Мастерской Steam. Этот мод предоставил stalindlrp с LoversLab, а модель кошачьих ушей создал AmishCyborg.
 Спасибо stalindlrp и AmishCyborg за их работу!
+ДНК для культуры лисьих духов взята из мода [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3035543804 ]Oriental Beauty[/url]. Спасибо 雪里圣下 и другим участникам проекта.
 
-[h2]Список изменений (v1.0.0)[/h2]
-
-Деятельности и цепочка событий «Культивация лисьего духа»
-
-Взаимодействие и цепочка событий «Совместная культивация лисьего духа»
-
-Черта «Культивация лисьего духа»
-
-Решение «Убрать влияние наследия лисьей крови»
-
-Настройка культуры лисьего духа, добавление традиции «Идентичность лисьего духа», возможность лишения наследников и становления авантюристом
-
-Обновлен генетический пул лисьего духа
-
-Добавлена персидская культура лисьего духа для тестирования
-
-«Наследие лисьего духа» теперь является положительной чертой
-
-Решение «Послушать историю» позволяет набрать персонажа-лисьего духа с подходящей ориентацией; оптимизирован генератор персонажей
-
-Оптимизировано использование памяти MOD и удалены ненужные элементы
+[h2]Список изменений (v1.2.0)[/h2]
+Добавлены аксессуары с лисьим хвостом и девятью хвостами для лисьих духов.
+Добавлена серия решений о постижении Дао.
+Добавлен цикл сказаний о лисьем духе, в котором поступки влияют на показатель добра и зла.
+Добавлено решение «Оставить практику и передать Дао».
+Добавлены важные решения «Явление девяти хвостов» и «Вознестись над миром», дающие ключевые черты.
+Добавлены взаимодействия «Пожрать печень и костный мозг» и «Благословение лисьего духа».
+Добавлены профессиональные воины «Сонм демонов» и события со странниками-экзорцистами.
+Добавлена цепочка событий Тамамо-но Маэ.
+Улучшена локализация на нескольких языках.

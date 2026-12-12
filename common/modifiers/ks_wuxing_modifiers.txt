@@ -1,5 +1,4 @@
-﻿ks_longevity_pact = { icon = health_positive }
-ks_fivefold_immortality = { icon = health_positive }
+﻿ks_fivefold_immortality = { icon = health_positive }
 ks_lifespan_debt = {
     icon = health_negative
     stacking = yes

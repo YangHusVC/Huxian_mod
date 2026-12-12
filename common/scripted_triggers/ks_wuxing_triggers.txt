@@ -73,6 +73,12 @@ ks_can_transmit_dao_to = {
     NOT = { has_character_flag = ks_dao_dispersed }
 }
 
+ks_has_active_longevity = {
+    has_trait = ks_longevity
+    has_variable = ks_longevity_days
+    var:ks_longevity_days > 0
+}
+
 ks_can_offer_lifespan = {
     is_adult = no
     is_alive = yes

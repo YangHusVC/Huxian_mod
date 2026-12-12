@@ -125,8 +125,7 @@ ks_wuxing.0005 = {
     option = {
         name = ks_wuxing.0005.a
         trigger = {
-            has_trait = ks_longevity
-            has_character_modifier = ks_longevity_pact
+            ks_has_active_longevity = yes
             scope:ks_lifespan_offering ?= { ks_can_offer_lifespan = { OFFERER = root } }
         }
         ks_offer_lifespan = { TARGET = scope:ks_lifespan_offering }
